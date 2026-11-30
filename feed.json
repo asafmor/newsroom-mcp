@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:00:54.112Z",
+  "generatedAt": "2026-11-30T12:03:06.158Z",
   "stories": [
     {
       "id": "0ab21844-728a-41ff-8b43-4676c964edd9",
@@ -1233,6 +1233,27 @@
       "tags": []
     },
     {
+      "id": "08cbde3c-213e-4841-9fba-59abbc4db9e2",
+      "title": "Grace Huckins' book \"The Prediction Revolution\" asks what scientists can learn from AI",
+      "summary": "MIT Technology Review published an excerpt from AI reporter Grace Huckins' book \"The Prediction Revolution: AI and the Future of Science,\" which examines how AI is fundamentally changing science and what researchers can learn from it. The book comes out December 3 in the US.",
+      "importanceScore": 0.25,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-11-30T12:02:58.850Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T12:02:58.850Z",
+      "sources": [
+        {
+          "providerName": "MIT AI",
+          "title": "AI learns from us. How can we learn from AI?",
+          "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+          "publishedAt": "2026-11-30T10:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
       "id": "d4ff23f0-3b81-41dc-b426-e5377e9e23a7",
       "title": "Germany's Q.ANT is building photonic chips that run AI models with light to cut energy use",
       "summary": "German company Q.ANT is developing a new breed of chip that uses waves of light to perform the toughest calculations in AI models, aiming to cut the energy required to run them, per WIRED.",
@@ -1549,6 +1570,25 @@
       "tags": []
     },
     {
+      "id": "263cf147-a4c4-44d3-9435-ae87b57cff57",
+      "title": "Arm publishes \"Edge AI in wonderland\" on the Hugging Face blog",
+      "summary": "Arm published \"Edge AI in wonderland,\" a post on the Hugging Face blog about running AI at the edge. The feed carried no further detail on its contents.",
+      "importanceScore": 0.15,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-11-30T12:03:00.500Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T12:03:00.500Z",
+      "sources": [
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "Edge AI in wonderland",
+          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+          "publishedAt": "2026-11-30T11:16:32.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "3cb9260b-ccfc-4989-afaa-6f5d53cf0313",
       "title": "Prosecutors say the OpenAI employee charged with secretly recording meetings was allegedly affiliated with the Saudi government",
       "summary": "Prosecutors allege the OpenAI employee charged with planting a recording device in company meetings was affiliated with the Saudi government, and say the employee also uploaded files to Dropbox and photographed confidential documents.",
@@ -1658,35 +1698,6 @@
       ],
       "tags": [
         "product-launch"
-      ]
-    },
-    {
-      "id": "a9acfa6a-5c16-46b0-8b70-a7ffff51a088",
-      "title": "Oregon and Virginia sue SpaceX and other Musk companies over Grok sexual deepfakes",
-      "summary": "The attorneys general of Oregon and Virginia are suing several of Elon Musk's companies, including SpaceX, alleging they implemented weak safeguards against Grok being used to generate sexualized imagery of real people, including children.",
-      "importanceScore": 0.68,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-11-23T11:57:47.279Z",
-      "lastMeaningfulUpdateAt": "2026-11-23T11:57:47.279Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "States Sue SpaceX Over Grok Deepfakes",
-          "url": "https://www.wired.com/story/states-sue-spacex-over-grok-deepfakes/",
-          "publishedAt": "2026-11-23T11:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "CNET AI",
-          "title": "SpaceX Sued by 2 States Over Grok’s Sexualized Images of Women and Children",
-          "url": "https://www.cnet.com/tech/services-and-software/oregon-virginia-sue-spacex-grok-ai-images/",
-          "publishedAt": "2026-11-24T01:17:16.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "regulation",
-        "safety"
       ]
     },
     {
@@ -2214,27 +2225,8 @@
       "tags": [
         "product-launch"
       ]
-    },
-    {
-      "id": "3a04b5ef-e68a-46e1-9dd2-37c6b55d2d8e",
-      "title": "Ai2 looks at where scientists draw the line on AI agents",
-      "summary": "Ai2 published a Hugging Face blog post, \"Where scientists draw the line on AI agents,\" on the limits scientists set for AI agents.",
-      "importanceScore": 0.25,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-11-25T20:46:05.834Z",
-      "lastMeaningfulUpdateAt": "2026-11-25T20:46:05.834Z",
-      "sources": [
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "Where scientists draw the line on AI agents",
-          "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-          "publishedAt": "2026-11-25T18:52:55.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 71,
+  "totalCount": 70,
   "hasMore": true
 }
