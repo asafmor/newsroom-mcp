@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-11-30T05:57:28.480Z",
+  "generatedAt": "2026-11-30T07:59:23.915Z",
   "stories": [
+    {
+      "id": "651dc356-d9d4-421c-b5fe-1125dad2059a",
+      "title": "People addicted to Claude and ChatGPT are turning to 12-step programs to quit",
+      "summary": "WIRED reports that experts are seeing a new wave of people addicted to chatbots like Claude and ChatGPT joining 12-step programs to break the habit. Staying sober is getting harder as the world is increasingly built around the technology.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-11-30T07:59:08.762Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T07:59:08.762Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
+          "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+          "publishedAt": "2026-11-30T07:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
     {
       "id": "5508024d-5b35-4dcb-a8f1-bb0063babac9",
       "title": "Export-banned Nvidia chips power China's top AI models, and now turn up at a data center tied to Alice Huang",
@@ -1108,6 +1129,27 @@
       ]
     },
     {
+      "id": "5739244a-4c01-46f7-b139-18c38f71fcdf",
+      "title": "Google Antigravity adds six AI models, letting users pick separate models to plan and run tasks",
+      "summary": "Google's Antigravity software-development platform now offers six AI models and an updated orchestrator, pushing it beyond app building, per Geeky Gadgets.\n\n- Users can choose one model to plan a task and a different one to carry it out\n- It can also organize files and update spreadsheets, not just build apps\n- In one demo it researched 30 companies and drafted Gmail messages in about 15 minutes\n- Running work in parallel uses a lot of quota",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-11-30T07:59:11.559Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T07:59:11.559Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Google Antigravity Adds 6 AI Models to Plan and Run Your Tasks",
+          "url": "https://www.geeky-gadgets.com/google-antigravity-new-ai-models/",
+          "publishedAt": "2026-11-30T07:47:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
+      ]
+    },
+    {
       "id": "b8700e4c-c96d-4dd0-855c-4d02650d9e2e",
       "title": "FCC approves SpaceX's plan to deploy 1 million satellites for an AI data center in orbit",
       "summary": "The FCC granted SpaceX's request to deploy 1 million satellites to build an AI data center in orbit, clearing a regulatory hurdle for one of the most ambitious bets yet on space-based AI compute.",
@@ -2197,48 +2239,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "710ebb6b-c272-4a7f-b5aa-53fa0c607489",
-      "title": "Amateur astronomers use Codex and GPT-6 Astra to flag potential exoplanets in NASA telescope data",
-      "summary": "OpenAI profiles two amateur astronomers who used Codex and Astra to find potential exoplanets in public data from NASA's Kepler and TESS space telescopes. The candidates are described as potential finds, not confirmed planets.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-11-24T20:25:44.041Z",
-      "lastMeaningfulUpdateAt": "2026-11-24T20:25:44.041Z",
-      "sources": [
-        {
-          "providerName": "OpenAI News",
-          "title": "Searching for distant planets with Astra",
-          "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-          "publishedAt": "2026-11-24T11:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "research"
-      ]
-    },
-    {
-      "id": "f3b496f9-6b27-47d7-8c5b-7d5fa0c1724d",
-      "title": "Nvidia shows a sim-to-real obstacle-avoidance workflow for the Microduck robot with Isaac Lab and Newton",
-      "summary": "Nvidia published a Hugging Face blog post on a sim-to-real workflow that trains obstacle avoidance for the Microduck robot using its Isaac Lab robot-learning framework and the Newton physics engine. The feed item carried no description, so details on the method and results aren't available yet.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-11-24T18:24:03.287Z",
-      "lastMeaningfulUpdateAt": "2026-11-24T18:24:03.287Z",
-      "sources": [
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-          "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-          "publishedAt": "2026-11-24T16:34:13.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 72,
+  "totalCount": 71,
   "hasMore": true
 }
