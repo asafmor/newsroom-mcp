@@ -1,6 +1,48 @@
 {
-  "generatedAt": "2026-11-30T07:59:23.915Z",
+  "generatedAt": "2026-11-30T10:00:54.112Z",
   "stories": [
+    {
+      "id": "0ab21844-728a-41ff-8b43-4676c964edd9",
+      "title": "Bel-0 arrives as the first LLM with fully homomorphic encryption, though it's slow and limited",
+      "summary": "Bel-0, released as a research preview, is the first large language model to offer fully homomorphic encryption, making it a genuinely end-to-end encrypted chatbot. It is comically slow and has limited capabilities, but WIRED reports it may point to a new way forward for fully private AI tools.",
+      "importanceScore": 0.5,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-11-30T10:00:44.321Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T10:00:44.321Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "publishedAt": "2026-11-30T08:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "1a5902b9-1983-415f-8e6b-aad971b2a966",
+      "title": "Claude's advisor setup lets a smaller model call a larger one for help, cutting agentic task costs",
+      "summary": "Anthropic's advisor configuration for Claude lets a smaller model such as Sonnet do the work and consult a larger one such as Opus only when needed. Anthropic reports an 11.9% lower cost per agentic task for the Sonnet-with-Opus pairing; developers can cap advisor calls, and each model's work is billed at its own rates.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-11-30T10:00:47.070Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T10:00:47.070Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "New Claude Advisor Tool Lets Small AI Ask Larger Models for Help",
+          "url": "https://www.geeky-gadgets.com/anthropic-claude-advisor-mode-costs/",
+          "publishedAt": "2026-11-30T09:13:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
+      ]
+    },
     {
       "id": "651dc356-d9d4-421c-b5fe-1125dad2059a",
       "title": "People addicted to Claude and ChatGPT are turning to 12-step programs to quit",
@@ -1940,35 +1982,6 @@
       ]
     },
     {
-      "id": "1c8f89de-866a-4a0c-8df5-f93e4cd4eec5",
-      "title": "Microsoft's Copilot Autopilot agents get their own email and Entra identity as they roll out after Ignite",
-      "summary": "Microsoft's Copilot Autopilot lets users build no-code personal AI agents that run in the cloud and keep working while their device is off.\n\n- Agents follow conversations, monitor projects and handle recurring work toward assigned goals without repeated prompting\n- Announced at Ignite 2026: each Autopilot agent has its own memory, email address, computer and Entra identity, and can run scheduled routines\n- Rolling out through Copilot Frontier; requires a paid Microsoft 365 Copilot license plus usage credits",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-11-19T12:29:10.403Z",
-      "lastMeaningfulUpdateAt": "2026-11-23T09:55:56.745Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Microsoft Copilot Autopilot Works While Your Laptop is Off",
-          "url": "https://www.geeky-gadgets.com/microsoft-autopilot-features/",
-          "publishedAt": "2026-11-19T11:17:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Microsoft Copilot Autopilot Gets Its Own Email and Entra Account",
-          "url": "https://www.geeky-gadgets.com/microsoft-365-2026-ignite-announcements/",
-          "publishedAt": "2026-11-23T08:47:00.000Z",
-          "contribution": "meaningful-update"
-        }
-      ],
-      "tags": [
-        "product-launch",
-        "enterprise-adoption"
-      ]
-    },
-    {
       "id": "4a4bc1b6-8045-437c-ae2a-ea876884e801",
       "title": "Google DeepMind uses agent teams and formal verification to find faster quantum algorithms",
       "summary": "Google DeepMind says it used teams of AI agents, checked by formal verification, to improve quantum algorithms for fusion and chemistry problems. The source item carries only a brief description, so the specific speedups aren't available yet.",
@@ -2216,25 +2229,6 @@
           "title": "Where scientists draw the line on AI agents",
           "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
           "publishedAt": "2026-11-25T18:52:55.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "e767be46-b0e8-48cc-9054-31063fc10a56",
-      "title": "CNET's grocery test finds Meta's Muse and ChatGPT Dots agents aren't ready to save you money yet",
-      "summary": "CNET tried using Meta's Muse and OpenAI's ChatGPT Dots agents to build the cheapest possible grocery order and found they showed a startling lack of curiosity and autonomous thinking.",
-      "importanceScore": 0.25,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-11-25T20:46:04.192Z",
-      "lastMeaningfulUpdateAt": "2026-11-25T20:46:04.192Z",
-      "sources": [
-        {
-          "providerName": "CNET AI",
-          "title": "I Tried Using Meta Muse and ChatGPT Dots to Save on Groceries. They’re Not Quite There Yet",
-          "url": "https://www.cnet.com/tech/services-and-software/meta-muse-and-chatgpt-dots-ai-agents-save-groceries/",
-          "publishedAt": "2026-11-25T18:14:33.000Z",
           "contribution": "supporting"
         }
       ],
