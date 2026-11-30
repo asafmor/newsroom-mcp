@@ -1,133 +1,14 @@
 {
-  "generatedAt": "2026-11-30T16:06:34.362Z",
+  "generatedAt": "2026-11-30T18:07:59.463Z",
   "stories": [
-    {
-      "id": "0ab21844-728a-41ff-8b43-4676c964edd9",
-      "title": "Bel-0 arrives as the first LLM with fully homomorphic encryption, though it's slow and limited",
-      "summary": "Bel-0, released as a research preview, is the first large language model to offer fully homomorphic encryption, making it a genuinely end-to-end encrypted chatbot. It is comically slow and has limited capabilities, but WIRED reports it may point to a new way forward for fully private AI tools.",
-      "importanceScore": 0.5,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-11-30T10:00:44.321Z",
-      "lastMeaningfulUpdateAt": "2026-11-30T10:00:44.321Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-          "publishedAt": "2026-11-30T08:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "research"
-      ]
-    },
-    {
-      "id": "1a5902b9-1983-415f-8e6b-aad971b2a966",
-      "title": "Claude's advisor setup lets a smaller model call a larger one for help, cutting agentic task costs",
-      "summary": "Anthropic's advisor configuration for Claude lets a smaller model such as Sonnet do the work and consult a larger one such as Opus only when needed. Anthropic reports an 11.9% lower cost per agentic task for the Sonnet-with-Opus pairing; developers can cap advisor calls, and each model's work is billed at its own rates.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-11-30T10:00:47.070Z",
-      "lastMeaningfulUpdateAt": "2026-11-30T10:00:47.070Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "New Claude Advisor Tool Lets Small AI Ask Larger Models for Help",
-          "url": "https://www.geeky-gadgets.com/anthropic-claude-advisor-mode-costs/",
-          "publishedAt": "2026-11-30T09:13:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
-    },
-    {
-      "id": "651dc356-d9d4-421c-b5fe-1125dad2059a",
-      "title": "People addicted to Claude and ChatGPT are turning to 12-step programs to quit",
-      "summary": "WIRED reports that experts are seeing a new wave of people addicted to chatbots like Claude and ChatGPT joining 12-step programs to break the habit. Staying sober is getting harder as the world is increasingly built around the technology.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-11-30T07:59:08.762Z",
-      "lastMeaningfulUpdateAt": "2026-11-30T07:59:08.762Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
-          "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-          "publishedAt": "2026-11-30T07:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
-    },
-    {
-      "id": "943e7629-a506-4e74-9aef-d0f5e64d0c53",
-      "title": "IBM releases Granite Docling V2, compact vision-language models for end-to-end document conversion",
-      "summary": "IBM's Granite team introduced Granite Docling V2 on the Hugging Face blog: a family of compact vision-language models built to convert documents end to end in a single model, rather than through a multi-stage OCR and layout pipeline.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-11-30T16:06:26.729Z",
-      "lastMeaningfulUpdateAt": "2026-11-30T16:06:26.729Z",
-      "sources": [
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-          "publishedAt": "2026-11-30T15:10:01.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "model-release"
-      ]
-    },
-    {
-      "id": "5508024d-5b35-4dcb-a8f1-bb0063babac9",
-      "title": "Export-banned Nvidia chips power China's top AI models, and now turn up at a data center tied to Alice Huang",
-      "summary": "Evidence keeps mounting that export controls failed to keep Nvidia's top chips out of Chinese AI labs.\n\n- New research reported by TechCrunch finds China's most advanced AI models were trained on export-banned Nvidia chips\n- A Bloomberg investigation mapped a network of Chinese AI companies using smuggled Nvidia chips, with Alice Huang at its center\n- Nvidia's advanced AI chips have now turned up at the Yangtze River Delta Project, a Chinese data center with ties to Megaspeed and Alice Huang, Gizmodo reports",
-      "importanceScore": 0.7,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-11-13T14:55:39.582Z",
-      "lastMeaningfulUpdateAt": "2026-11-27T13:19:57.137Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "Bloomberg details web of Chinese AI companies with smuggled NVIDIA chips linked to Alice Huang",
-          "url": "https://www.engadget.com/2315710/bloomberg-details-web-of-chinese-ai-companies-with-smuggled-nvidia-chips-linked-to-alice-huang/",
-          "publishedAt": "2026-11-13T12:58:10.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "TechCrunch AI",
-          "title": "Export-banned Nvidia chips are behind China’s most powerful AI models—uh oh, Jensen!",
-          "url": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/",
-          "publishedAt": "2026-11-13T18:40:30.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Nvidia’s advanced AI chips being used at Chinese data center tied to Alice Huang",
-          "url": "https://gizmodo.com/nvidias-advanced-ai-chips-being-used-at-chinese-data-center-tied-to-alice-huang-2000846169",
-          "publishedAt": "2026-11-27T13:02:55.000Z",
-          "contribution": "meaningful-update"
-        }
-      ],
-      "tags": [
-        "regulation"
-      ]
-    },
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
       "title": "Nvidia reinstates Jensen Huang as CEO after Trump personally intervenes, a week after his ouster",
-      "summary": "Nvidia's board unanimously reinstated Jensen Huang as CEO, a little more than a week after he resigned amid allegations of multiple affairs, including one with a woman US intelligence links to a Chinese spy plot.\n\n- New: The Pentagon reportedly drew up a plan to use the Defense Production Act to make Nvidia rehire Huang; it's unclear how it would have worked (Gizmodo)\n- The board had rejected calls for his return until Trump called it; its statement cites \"input from senior levels of the United States government.\" Trump has publicly taken credit and says pardoning Huang is \"always an option\"\n- In his first all-hands since returning, Huang apologized to employees, admitting he violated Nvidia's code of conduct and made \"very serious personal mistakes\" (WIRED)\n- The NYT says the woman is a Chinese Ministry of State Security recruit and a top executive at a Singapore AI cloud firm accused of illegally selling Nvidia chips to China; the relationship reportedly helped route $7.5B in chips to Chinese firms\n- WIRED's sources said the board's main problem was Huang's \"lack of candor,\" including an alleged affair with a direct report; CFO Colette Kress served as interim CEO in the meantime\n- Huang agreed to testify before Congress, Democrats opened a second investigation into Nvidia's China sales and what they call his \"scheme\" with Trump, and investors proposed a class action as the stock slid",
+      "summary": "Nvidia's board unanimously reinstated Jensen Huang as CEO, a little more than a week after he resigned amid allegations of multiple affairs, including one with a woman US intelligence links to a Chinese spy plot.\n\n- New: As Congress prepares to grill Huang this week, Nvidia is expanding its national security programs to get ahead of the scrutiny (Gizmodo)\n- The board had rejected calls for his return until Trump called it, and its statement cites \"input from senior levels of the United States government.\" Trump has taken credit and says pardoning Huang is \"always an option,\" and the Pentagon reportedly planned to use the Defense Production Act to force a rehire\n- In his first all-hands since returning, Huang apologized to employees, admitting he violated Nvidia's code of conduct and made \"very serious personal mistakes\" (WIRED)\n- The NYT says the woman is a Chinese Ministry of State Security recruit and a top executive at a Singapore AI cloud firm accused of illegally selling Nvidia chips to China; the relationship reportedly helped route $7.5B in chips to Chinese firms\n- WIRED's sources said the board's main problem was Huang's \"lack of candor,\" including an alleged affair with a direct report; CFO Colette Kress served as interim CEO in the meantime\n- Huang agreed to testify before Congress, Democrats opened a second investigation into Nvidia's China sales and what they call his \"scheme\" with Trump, and investors proposed a class action as the stock slid",
       "importanceScore": 0.95,
       "relevanceScore": 0.8,
       "firstSeenAt": "2026-10-29T16:29:51.111Z",
-      "lastMeaningfulUpdateAt": "2026-11-26T04:51:26.139Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T18:07:45.702Z",
       "sources": [
         {
           "providerName": "Gizmodo AI",
@@ -701,6 +582,182 @@
           "title": "The Pentagon Reportedly Had a Weird Plan to Make Nvidia Rehire Jensen Huang",
           "url": "https://gizmodo.com/the-pentagon-reportedly-had-a-weird-plan-to-make-nvidia-rehire-jensen-huang-2000845732",
           "publishedAt": "2026-11-26T03:14:45.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Nvidia Tries to Get Ahead of Jensen Huang’s Week From Hell in Washington",
+          "url": "https://gizmodo.com/nvidia-tries-to-get-ahead-of-jensen-huangs-week-from-hell-in-washington-2000846829",
+          "publishedAt": "2026-11-30T17:20:48.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "0fd8a160-93ac-4065-8905-602f2507fe34",
+      "title": "Anthropic's rumored encryption breakthrough likely threatens post-quantum schemes, not today's encryption",
+      "summary": "Rumors that a frontier lab has made a mathematical breakthrough threatening encryption have centered on Anthropic's forthcoming research.\n\n- The rumor, as MIT Technology Review explains it, is that the breakthrough makes factoring large numbers far easier than thought, which would undermine widely used encryption\n- WIRED reports Anthropic probably didn't break today's encryption: its research appears to affect lattice-based systems that could power post-quantum cryptography instead\n- That could still pose a threat to the post-quantum schemes meant to replace today's encryption",
+      "importanceScore": 0.7,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-11-30T18:07:49.253Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T18:07:49.253Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+          "publishedAt": "2026-11-30T18:02:03.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "MIT AI",
+          "title": "Here’s what you need to know about AI’s potential threat to encryption",
+          "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+          "publishedAt": "2026-11-30T16:40:30.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "0ab21844-728a-41ff-8b43-4676c964edd9",
+      "title": "Bel-0 arrives as the first LLM with fully homomorphic encryption, though it's slow and limited",
+      "summary": "Bel-0, released as a research preview, is the first large language model to offer fully homomorphic encryption, making it a genuinely end-to-end encrypted chatbot. It is comically slow and has limited capabilities, but WIRED reports it may point to a new way forward for fully private AI tools.",
+      "importanceScore": 0.5,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-11-30T10:00:44.321Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T10:00:44.321Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "publishedAt": "2026-11-30T08:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "182446b1-d322-402b-881f-ed70835586f5",
+      "title": "Ai2 introduces Olmicro, small and efficient hybrid models built in the open",
+      "summary": "Ai2 introduced Olmicro, a family of small, efficient hybrid models built in the open, announced on the Hugging Face blog.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-11-30T18:07:51.105Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T18:07:51.105Z",
+      "sources": [
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "url": "https://huggingface.co/blog/allenai/olmicro",
+          "publishedAt": "2026-11-30T16:17:39.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "model-release",
+        "open-source"
+      ]
+    },
+    {
+      "id": "1a5902b9-1983-415f-8e6b-aad971b2a966",
+      "title": "Claude's advisor setup lets a smaller model call a larger one for help, cutting agentic task costs",
+      "summary": "Anthropic's advisor configuration for Claude lets a smaller model such as Sonnet do the work and consult a larger one such as Opus only when needed. Anthropic reports an 11.9% lower cost per agentic task for the Sonnet-with-Opus pairing; developers can cap advisor calls, and each model's work is billed at its own rates.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-11-30T10:00:47.070Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T10:00:47.070Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "New Claude Advisor Tool Lets Small AI Ask Larger Models for Help",
+          "url": "https://www.geeky-gadgets.com/anthropic-claude-advisor-mode-costs/",
+          "publishedAt": "2026-11-30T09:13:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
+      ]
+    },
+    {
+      "id": "651dc356-d9d4-421c-b5fe-1125dad2059a",
+      "title": "People addicted to Claude and ChatGPT are turning to 12-step programs to quit",
+      "summary": "WIRED reports that experts are seeing a new wave of people addicted to chatbots like Claude and ChatGPT joining 12-step programs to break the habit. Staying sober is getting harder as the world is increasingly built around the technology.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-11-30T07:59:08.762Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T07:59:08.762Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
+          "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+          "publishedAt": "2026-11-30T07:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "943e7629-a506-4e74-9aef-d0f5e64d0c53",
+      "title": "IBM releases Granite Docling V2, compact vision-language models for end-to-end document conversion",
+      "summary": "IBM's Granite team introduced Granite Docling V2 on the Hugging Face blog: a family of compact vision-language models built to convert documents end to end in a single model, rather than through a multi-stage OCR and layout pipeline.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-11-30T16:06:26.729Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T16:06:26.729Z",
+      "sources": [
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "publishedAt": "2026-11-30T15:10:01.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "model-release"
+      ]
+    },
+    {
+      "id": "5508024d-5b35-4dcb-a8f1-bb0063babac9",
+      "title": "Export-banned Nvidia chips power China's top AI models, and now turn up at a data center tied to Alice Huang",
+      "summary": "Evidence keeps mounting that export controls failed to keep Nvidia's top chips out of Chinese AI labs.\n\n- New research reported by TechCrunch finds China's most advanced AI models were trained on export-banned Nvidia chips\n- A Bloomberg investigation mapped a network of Chinese AI companies using smuggled Nvidia chips, with Alice Huang at its center\n- Nvidia's advanced AI chips have now turned up at the Yangtze River Delta Project, a Chinese data center with ties to Megaspeed and Alice Huang, Gizmodo reports",
+      "importanceScore": 0.7,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-11-13T14:55:39.582Z",
+      "lastMeaningfulUpdateAt": "2026-11-27T13:19:57.137Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Bloomberg details web of Chinese AI companies with smuggled NVIDIA chips linked to Alice Huang",
+          "url": "https://www.engadget.com/2315710/bloomberg-details-web-of-chinese-ai-companies-with-smuggled-nvidia-chips-linked-to-alice-huang/",
+          "publishedAt": "2026-11-13T12:58:10.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "TechCrunch AI",
+          "title": "Export-banned Nvidia chips are behind China’s most powerful AI models—uh oh, Jensen!",
+          "url": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/",
+          "publishedAt": "2026-11-13T18:40:30.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Nvidia’s advanced AI chips being used at Chinese data center tied to Alice Huang",
+          "url": "https://gizmodo.com/nvidias-advanced-ai-chips-being-used-at-chinese-data-center-tied-to-alice-huang-2000846169",
+          "publishedAt": "2026-11-27T13:02:55.000Z",
           "contribution": "meaningful-update"
         }
       ],
@@ -2115,27 +2172,6 @@
       ]
     },
     {
-      "id": "4a4bc1b6-8045-437c-ae2a-ea876884e801",
-      "title": "Google DeepMind uses agent teams and formal verification to find faster quantum algorithms",
-      "summary": "Google DeepMind says it used teams of AI agents, checked by formal verification, to improve quantum algorithms for fusion and chemistry problems. The source item carries only a brief description, so the specific speedups aren't available yet.",
-      "importanceScore": 0.55,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-11-23T18:04:01.133Z",
-      "lastMeaningfulUpdateAt": "2026-11-23T18:04:01.133Z",
-      "sources": [
-        {
-          "providerName": "Google DeepMind",
-          "title": "Finding faster quantum algorithms with agents and formal verification",
-          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-          "publishedAt": "2026-11-23T16:59:40.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "research"
-      ]
-    },
-    {
       "id": "386fe8b9-ff7a-4bee-b519-cf90db730cc8",
       "title": "Nvidia details open data, fine-tuning, and faster inference for Nemotron 3.5 Parse",
       "summary": "Nvidia posted a Hugging Face blog entry on building with Nemotron 3.5 Parse, covering its open data, fine-tuning, and faster inference. The feed included no further details.",
@@ -2197,25 +2233,6 @@
       "tags": [
         "safety"
       ]
-    },
-    {
-      "id": "fc5a4318-b122-44b2-bc17-72d6972618b0",
-      "title": "AI is straining America's open records systems, down to small-town clerks",
-      "summary": "MIT Technology Review reports that AI is putting a strain on America's public records systems. It opens with Panton, Vermont (population 660), where one town clerk handles budgets, property tax disputes, zoning, and elections, and also fields public records requests during morning office hours.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-11-25T10:35:47.206Z",
-      "lastMeaningfulUpdateAt": "2026-11-25T10:35:47.206Z",
-      "sources": [
-        {
-          "providerName": "MIT AI",
-          "title": "AI is straining America’s open records systems",
-          "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-          "publishedAt": "2026-11-25T10:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
   "totalCount": 73,
