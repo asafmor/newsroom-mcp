@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T18:07:59.463Z",
+  "generatedAt": "2026-11-30T20:10:19.834Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -597,6 +597,34 @@
       ]
     },
     {
+      "id": "b6c7d0f7-c615-4d60-8efd-a08324c5b416",
+      "title": "Anthropic delays training its next AI model as users' \"sabotage\" allegations swirl",
+      "summary": "Anthropic is delaying training of its next AI model and says it's putting safety ahead of speed, Gizmodo reports.\n\n- The delay comes as sabotage allegations swirl around the company\n- Critics question whether Anthropic's safeguards also protect its competitive interests\n- Two days earlier, Gizmodo reported that many users call one AI company's model \"overcaution\" a form of \"sabotage\"",
+      "importanceScore": 0.7,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-11-28T19:38:47.430Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T20:10:01.352Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "One AI Company’s ‘Overcaution’ Seems to Be Many Users’ ‘Sabotage’",
+          "url": "https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414",
+          "publishedAt": "2026-11-28T18:00:21.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Anthropic Delays Next AI Model Training as Sabotage Allegations Swirl",
+          "url": "https://gizmodo.com/anthropic-delays-next-ai-model-training-as-sabotage-allegations-swirl-2000846921",
+          "publishedAt": "2026-11-30T18:10:19.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
+    {
       "id": "0fd8a160-93ac-4065-8905-602f2507fe34",
       "title": "Anthropic's rumored encryption breakthrough likely threatens post-quantum schemes, not today's encryption",
       "summary": "Rumors that a frontier lab has made a mathematical breakthrough threatening encryption have centered on Anthropic's forthcoming research.\n\n- The rumor, as MIT Technology Review explains it, is that the breakthrough makes factoring large numbers far easier than thought, which would undermine widely used encryption\n- WIRED reports Anthropic probably didn't break today's encryption: its research appears to affect lattice-based systems that could power post-quantum cryptography instead\n- That could still pose a threat to the post-quantum schemes meant to replace today's encryption",
@@ -622,6 +650,48 @@
       ],
       "tags": [
         "research"
+      ]
+    },
+    {
+      "id": "94917427-d6f3-4fdd-a378-bee4667f4010",
+      "title": "OpenAI proposes shared AI safety standards so people stay in control as AI grows more capable",
+      "summary": "In \"People must remain in control of the future,\" OpenAI proposes a starting point for AI safety standards shared across the industry, meant to keep people in control as AI becomes more capable.",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-11-30T20:10:05.320Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T20:10:05.320Z",
+      "sources": [
+        {
+          "providerName": "OpenAI News",
+          "title": "People must remain in control of the future",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "publishedAt": "2026-11-30T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "07a718aa-6998-4593-a141-e26f05c426d0",
+      "title": "Perplexity hit with class action lawsuit over Comet browser's privacy lapse",
+      "summary": "Perplexity faces a class action lawsuit over its AI browser Comet. The suit centers on whether Comet's Browsing History Access Setting toggle actually worked as promised.",
+      "importanceScore": 0.55,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-11-30T20:10:03.359Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T20:10:03.359Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Perplexity hit with class action lawsuit over Comet browser's privacy lapse",
+          "url": "https://www.engadget.com/2331356/perplexity-hit-with-class-action-lawsuit-over-comet-brower-privacy-lapse/",
+          "publishedAt": "2026-11-30T19:33:48.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
       ]
     },
     {
@@ -1374,6 +1444,27 @@
       ]
     },
     {
+      "id": "f1023b1a-158b-4c52-aaad-2bf3754dd2d9",
+      "title": "OpenAI case study: Netomi's Agentic Digital Experience Studio adapts brand sites to each visitor",
+      "summary": "In an OpenAI customer story, Netomi says its Agentic Digital Experience Studio uses OpenAI models to reshape a brand's digital experience as each customer browses it. It's a vendor case study, and the excerpt gives no metrics.",
+      "importanceScore": 0.2,
+      "relevanceScore": 0.55,
+      "firstSeenAt": "2026-11-30T20:10:07.555Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T20:10:07.555Z",
+      "sources": [
+        {
+          "providerName": "OpenAI News",
+          "title": "Netomi unlocks the agentic web for the enterprise",
+          "url": "https://openai.com/business/customer-stories/netomi-2026",
+          "publishedAt": "2026-11-30T08:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "enterprise-adoption"
+      ]
+    },
+    {
       "id": "d4ff23f0-3b81-41dc-b426-e5377e9e23a7",
       "title": "Germany's Q.ANT is building photonic chips that run AI models with light to cut energy use",
       "summary": "German company Q.ANT is developing a new breed of chip that uses waves of light to perform the toughest calculations in AI models, aiming to cut the energy required to run them, per WIRED.",
@@ -1599,27 +1690,6 @@
       ]
     },
     {
-      "id": "b6c7d0f7-c615-4d60-8efd-a08324c5b416",
-      "title": "Users call one AI company's model \"overcaution\" sabotage, Gizmodo reports",
-      "summary": "Gizmodo reports that behavior one AI company describes as its model's \"overcaution\" is what many users are calling \"sabotage.\" The source item doesn't name the company or describe the specific behavior.",
-      "importanceScore": 0.25,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-11-28T19:38:47.430Z",
-      "lastMeaningfulUpdateAt": "2026-11-28T19:38:47.430Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "One AI Company’s ‘Overcaution’ Seems to Be Many Users’ ‘Sabotage’",
-          "url": "https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414",
-          "publishedAt": "2026-11-28T18:00:21.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
-    },
-    {
       "id": "2535a2b4-9c74-4b05-a0b4-9247b786a81c",
       "title": "OpenAI and Anthropic employees reportedly clash with company leaders over AI safety",
       "summary": "Employees at OpenAI and Anthropic are reportedly clashing with their companies' leadership over AI safety, Gizmodo reports.",
@@ -1704,10 +1774,38 @@
           "url": "https://www.cnet.com/tech/services-and-software/human-and-ai-solved-riemann-hypothesis/",
           "publishedAt": "2026-11-24T23:00:30.000Z",
           "contribution": "supporting"
+        },
+        {
+          "providerName": "MIT AI",
+          "title": "AI has helped crack the No. 1 problem in math. What now?",
+          "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+          "publishedAt": "2026-11-30T18:19:07.000Z",
+          "contribution": "background"
         }
       ],
       "tags": [
         "research"
+      ]
+    },
+    {
+      "id": "eb6d6740-bf33-49da-9bfa-995aa2901f65",
+      "title": "OpenAI case study: Smart Biz iT uses a Dot agent to run its small team while building a cyber coach",
+      "summary": "In an OpenAI customer story, Smart Biz iT founder Shawn Thornton says his Dot agent coordinates tasks and follow-ups and catches issues. That helps his small team serve clients while building SecuriNav, a cybersecurity coach for small businesses. It's a vendor case study with no metrics in the excerpt.",
+      "importanceScore": 0.15,
+      "relevanceScore": 0.5,
+      "firstSeenAt": "2026-11-30T20:10:09.905Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T20:10:09.905Z",
+      "sources": [
+        {
+          "providerName": "OpenAI News",
+          "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+          "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+          "publishedAt": "2026-11-30T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "enterprise-adoption"
       ]
     },
     {
@@ -2149,92 +2247,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "10bf3f15-4b73-4225-ba39-ca723e5ef166",
-      "title": "Google DeepMind releases Mass Spec Skills so Antigravity can identify molecules from tandem mass spectra",
-      "summary": "Google DeepMind introduced Mass Spec Skills for Google Antigravity, which help scientists interpret tandem mass spectra to work out molecular structures. It follows the Cheminformatics Skills DeepMind released for Antigravity earlier this month.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-11-25T18:43:56.689Z",
-      "lastMeaningfulUpdateAt": "2026-11-25T18:43:56.689Z",
-      "sources": [
-        {
-          "providerName": "Google DeepMind",
-          "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-          "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-          "publishedAt": "2026-11-24T13:07:53.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "research"
-      ]
-    },
-    {
-      "id": "386fe8b9-ff7a-4bee-b519-cf90db730cc8",
-      "title": "Nvidia details open data, fine-tuning, and faster inference for Nemotron 3.5 Parse",
-      "summary": "Nvidia posted a Hugging Face blog entry on building with Nemotron 3.5 Parse, covering its open data, fine-tuning, and faster inference. The feed included no further details.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-11-26T06:53:40.570Z",
-      "lastMeaningfulUpdateAt": "2026-11-26T06:53:40.570Z",
-      "sources": [
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-          "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-          "publishedAt": "2026-11-26T05:05:36.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "open-source"
-      ]
-    },
-    {
-      "id": "0894100e-f299-41b7-9401-385134eef704",
-      "title": "Crowdsourced data and machine learning could soon make airplane turbulence predictable",
-      "summary": "Turbulence, called the \"hardest remaining problem in classical physics,\" is notoriously hard to predict and avoid, but terabytes of crowdsourced data and new ways of applying machine learning and AI are giving forecasters a boost, Wired reports.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-11-25T12:37:50.558Z",
-      "lastMeaningfulUpdateAt": "2026-11-25T12:37:50.558Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
-          "url": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
-          "publishedAt": "2026-11-25T11:30:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "research"
-      ]
-    },
-    {
-      "id": "bfc9c0e7-ba81-4cb5-9a54-ad4e0330ac63",
-      "title": "Researchers find 1,122 public copies of Claude Code's local settings file containing secrets",
-      "summary": "Researchers found 1,122 publicly exposed copies of Claude Code's local settings file containing secrets, Geeky Gadgets reports. The advice is to keep credentials out of local settings, check configured commands and permissions for unexpected activity, and audit for exposure.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-11-25T10:35:49.456Z",
-      "lastMeaningfulUpdateAt": "2026-11-25T10:35:49.456Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "How to Secure Claude Code Configurations Against Backdoor Malware",
-          "url": "https://www.geeky-gadgets.com/anthropic-claude-code-configuration-exploits/",
-          "publishedAt": "2026-11-25T09:15:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
     }
   ],
-  "totalCount": 73,
+  "totalCount": 77,
   "hasMore": true
 }
