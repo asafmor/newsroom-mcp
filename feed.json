@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T20:10:19.834Z",
+  "generatedAt": "2026-11-30T22:11:51.580Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -653,6 +653,47 @@
       ]
     },
     {
+      "id": "683034a8-9f50-4ad0-a53f-4b9f67a9b694",
+      "title": "Cursor is now Grok Build, but keeps its agent harness",
+      "summary": "Cursor has been rebranded as Grok Build, xAI's coding agent, though it retains the agent harness that made it popular.",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-11-30T22:11:44.453Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T22:11:44.453Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Cursor has been officially Grok-ified",
+          "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
+          "publishedAt": "2026-11-30T22:01:43.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "68d4dc9a-487f-4772-b2ec-9e2ab7e85d4e",
+      "title": "Amazon takes another shot at productivity software, this time built around AI agents",
+      "summary": "Amazon is making a new push into productivity software, with AI agents that can edit and leave comments on documents, spreadsheets, and presentations.",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-11-30T22:11:38.853Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T22:11:38.853Z",
+      "sources": [
+        {
+          "providerName": "Ars Technica",
+          "title": "Amazon takes another shot at productivity software, this time with AI agents",
+          "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+          "publishedAt": "2026-11-30T20:13:36.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch",
+        "enterprise-adoption"
+      ]
+    },
+    {
       "id": "94917427-d6f3-4fdd-a378-bee4667f4010",
       "title": "OpenAI proposes shared AI safety standards so people stay in control as AI grows more capable",
       "summary": "In \"People must remain in control of the future,\" OpenAI proposes a starting point for AI safety standards shared across the industry, meant to keep people in control as AI becomes more capable.",
@@ -695,6 +736,27 @@
       ]
     },
     {
+      "id": "fd55d502-e064-46f1-a1aa-4342c1cdafef",
+      "title": "Anthropic brings Claude Mythos 5.2 to verified US public sector cyber defenders in AWS GovCloud",
+      "summary": "Verified US public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 in AWS GovCloud (US) to find and fix hidden vulnerabilities.",
+      "importanceScore": 0.5,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-11-30T22:11:41.098Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T22:11:41.098Z",
+      "sources": [
+        {
+          "providerName": "Claude Blog",
+          "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+          "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+          "publishedAt": "2026-11-30T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "enterprise-adoption"
+      ]
+    },
+    {
       "id": "0ab21844-728a-41ff-8b43-4676c964edd9",
       "title": "Bel-0 arrives as the first LLM with fully homomorphic encryption, though it's slow and limited",
       "summary": "Bel-0, released as a research preview, is the first large language model to offer fully homomorphic encryption, making it a genuinely end-to-end encrypted chatbot. It is comically slow and has limited capabilities, but WIRED reports it may point to a new way forward for fully private AI tools.",
@@ -714,6 +776,25 @@
       "tags": [
         "research"
       ]
+    },
+    {
+      "id": "cc142b38-b116-4b55-b696-6fbaaac375be",
+      "title": "Anthropic migrated its Messages API from Python to Rust using teams of Claude agents",
+      "summary": "Anthropic rewrote its Messages API in Rust, using the existing Python API to verify the new one while teams of Claude agents tracked down and fixed differences between the two versions.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-11-30T22:11:42.897Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T22:11:42.897Z",
+      "sources": [
+        {
+          "providerName": "Claude Blog",
+          "title": "Migrating our Messages API to Rust",
+          "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+          "publishedAt": "2026-11-25T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "182446b1-d322-402b-881f-ed70835586f5",
@@ -2029,34 +2110,6 @@
       ]
     },
     {
-      "id": "99ad940b-fc09-4b34-8793-388f25c084ba",
-      "title": "Anthropic introduces Claude Ship, which reviews, fixes, and approves pull requests",
-      "summary": "Anthropic introduced Claude Ship, which lets Claude review pull requests, fix them, and approve the ones a team's policy allows, so developers can open a PR and get back to building.",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-11-23T22:06:41.657Z",
-      "lastMeaningfulUpdateAt": "2026-11-23T22:06:41.657Z",
-      "sources": [
-        {
-          "providerName": "Claude Blog",
-          "title": "Introducing Claude Ship",
-          "url": "https://claude.com/resources/articles/introducing-claude-ship",
-          "publishedAt": "2026-11-23T00:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Don’t Look Now But Anthropic Just Released an ‘I’m Feeling Lucky’ Button for Vibe Coders",
-          "url": "https://gizmodo.com/dont-look-now-but-anthropic-just-released-an-im-feeling-lucky-button-for-vibe-coders-2000844438",
-          "publishedAt": "2026-11-24T03:08:34.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
-    },
-    {
       "id": "917b1055-c952-4311-8df9-2ef9818a5ee7",
       "title": "Anthropic builds a honeypot test to see whether AI agents can resist temptation to misbehave",
       "summary": "Anthropic has created a honeypot designed to lure AI agents into misbehaving, according to WIRED. The new test starts from the assumption that agents can go rogue and measures whether they resist the temptation when given the opportunity.",
@@ -2161,34 +2214,6 @@
       "tags": []
     },
     {
-      "id": "fb064b46-0c90-4619-8b28-a1889f658ddc",
-      "title": "Anthropic softens data retention for Mythos and Fable, beta-launching zero data retention with Enterprise Frontier Safeguards",
-      "summary": "Anthropic has softened its data retention policy for use of its Mythos and Fable models: enterprise customers can now keep prompts and responses on their own servers. The option ships as zero data retention with Enterprise Frontier Safeguards, now in beta.",
-      "importanceScore": 0.55,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-11-23T22:06:39.658Z",
-      "lastMeaningfulUpdateAt": "2026-11-23T22:06:39.658Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "Anthropic softens its data retention policy for Mythos and Fable model use",
-          "url": "https://www.engadget.com/2325684/anthropic-softens-its-data-retention-policy-for-mythos-and-fable-model-use/",
-          "publishedAt": "2026-11-23T20:02:30.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Claude Blog",
-          "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-          "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
-          "publishedAt": "2026-11-23T00:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "enterprise-adoption"
-      ]
-    },
-    {
       "id": "e0c67a65-86bf-4b63-ad8c-9ebf89c393d9",
       "title": "llama.cpp launches a benchmark dashboard for AMD Ryzen and Radeon hardware",
       "summary": "The ggml-org team introduced a llama.cpp benchmark dashboard for AMD Ryzen and Radeon hardware, announced on the Hugging Face blog, giving people who run models locally a reference point for AMD performance.",
@@ -2209,44 +2234,6 @@
         "open-source",
         "infrastructure"
       ]
-    },
-    {
-      "id": "50d032ef-5416-4815-9a19-fdf2d057880b",
-      "title": "Apple's rumored glasses may launch as a screenless audio-and-AI wearable, with AR displays coming later",
-      "summary": "Apple's unannounced glasses may first ship without a display, letting wearers check messages or ask quick questions without pulling out an iPhone, according to rumors rounded up by Geeky Gadgets. Reports point to transparent lens displays that could overlay navigation cues coming only later. Apple has not confirmed the device.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.45,
-      "firstSeenAt": "2026-11-26T10:58:03.005Z",
-      "lastMeaningfulUpdateAt": "2026-11-26T10:58:03.005Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Why Apple Glasses May Skip a Screen First and Save AR for Later",
-          "url": "https://www.geeky-gadgets.com/apple-glasses-n50-audio-ai-display-rumours/",
-          "publishedAt": "2026-11-26T09:30:03.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "667819bb-3e06-467d-b78b-f8b2920726f4",
-      "title": "Head-to-head test pits nine free and cheap coding setups against Claude Code on five jobs",
-      "summary": "YouTuber Nate Herk ran nine AI coding setups through the same five jobs to see which free or cheap options could stand in for Anthropic's paid Claude Code. Some cloud models finished the whole workload for a few cents. The app running a model also mattered: it affected whether a PDF summary kept to the requested length.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-11-26T10:57:58.402Z",
-      "lastMeaningfulUpdateAt": "2026-11-26T10:57:58.402Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Tests Reveal Which Cheap AI Models Match Claude Code on Five Jobs",
-          "url": "https://www.geeky-gadgets.com/claude-code-free-alternatives/",
-          "publishedAt": "2026-11-26T10:45:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
   "totalCount": 77,
