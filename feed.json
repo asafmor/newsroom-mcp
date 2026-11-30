@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:03:06.158Z",
+  "generatedAt": "2026-11-30T14:04:55.947Z",
   "stories": [
     {
       "id": "0ab21844-728a-41ff-8b43-4676c964edd9",
@@ -1171,6 +1171,27 @@
       ]
     },
     {
+      "id": "b483143b-ee0d-48fa-9168-cf15c18c297a",
+      "title": "Zurich's Enact Intelligence raises $30M pre-seed, backed by Yann LeCun, to give robots a sense of touch",
+      "summary": "Zurich-based physical-AI startup Enact Intelligence closed a $30 million pre-seed round backed by Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. It is betting on tactile sensing so robots can judge how firmly to grip objects, not just recognize them. The news comes via sponsored content from the Greater Zurich Area in MIT Technology Review.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-11-30T14:04:42.291Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T14:04:42.291Z",
+      "sources": [
+        {
+          "providerName": "MIT AI",
+          "title": "Greater Zurich: A frontier lab for physical AI",
+          "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+          "publishedAt": "2026-11-30T13:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
       "id": "5739244a-4c01-46f7-b139-18c38f71fcdf",
       "title": "Google Antigravity adds six AI models, letting users pick separate models to plan and run tasks",
       "summary": "Google's Antigravity software-development platform now offers six AI models and an updated orchestrator, pushing it beyond app building, per Geeky Gadgets.\n\n- Users can choose one model to plan a task and a different one to carry it out\n- It can also organize files and update spreadsheets, not just build apps\n- In one demo it researched 30 companies and drafted Gmail messages in about 15 minutes\n- Running work in parallel uses a lot of quota",
@@ -1231,6 +1252,27 @@
         }
       ],
       "tags": []
+    },
+    {
+      "id": "2f17f9be-844e-4324-ba71-d3ea73bf6c1c",
+      "title": "Nvidia introduces AutoFA, an approach to targeted AI model improvement",
+      "summary": "Nvidia published AutoFA on the Hugging Face blog, billed as a step toward targeted AI improvement. The feed item carried no description, so details on the method and results aren't available yet.",
+      "importanceScore": 0.25,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-11-30T14:04:39.044Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T14:04:39.044Z",
+      "sources": [
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "AutoFA: Towards Targeted AI Improvement",
+          "url": "https://huggingface.co/blog/nvidia/autofa",
+          "publishedAt": "2026-11-30T13:56:10.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "research"
+      ]
     },
     {
       "id": "08cbde3c-213e-4841-9fba-59abbc4db9e2",
@@ -1330,6 +1372,46 @@
         "safety",
         "regulation"
       ]
+    },
+    {
+      "id": "40e39369-8a12-4522-8be2-0eb0f4a48842",
+      "title": "MCP elicitation lets servers, not agents, enforce confirmation before destructive actions",
+      "summary": "An explainer highlights how the Model Context Protocol's elicitation mechanism lets an MCP server demand a human confirmation, such as typing a repository's name before deletion, so an AI agent can't approve its own destructive actions. That moves the safeguard from prompt instructions the model may ignore into the protocol itself, Geeky Gadgets reports.",
+      "importanceScore": 0.2,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-11-30T14:04:47.437Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T14:04:47.437Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "New MCP Elicitation Lets Servers Stop AI from Deleting Work",
+          "url": "https://www.geeky-gadgets.com/mcp-elicitation-replaces-prompt-rules/",
+          "publishedAt": "2026-11-30T12:45:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "98953eeb-a70e-4e90-ae9c-0f147b17c631",
+      "title": "Gortex gives AI coding agents a queryable code graph, claiming up to 98.9% token savings",
+      "summary": "Gortex lets AI coding agents query a repository's code relationships instead of loading whole files into context, and can trace connections between front-end and backend repos. Its maker's own benchmarks claim token reductions of up to 98.9%, Geeky Gadgets reports via Better Stack.",
+      "importanceScore": 0.2,
+      "relevanceScore": 0.65,
+      "firstSeenAt": "2026-11-30T14:04:44.786Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T14:04:44.786Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Gortex Hands AI Coding Agents a Fast Map of Your Repository Saving Tokens",
+          "url": "https://www.geeky-gadgets.com/gortex-codebase-graph-review/",
+          "publishedAt": "2026-11-30T13:45:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "e8a86af3-e7d3-479f-9f66-c80c804b73fe",
@@ -1884,6 +1966,25 @@
       ]
     },
     {
+      "id": "c2904557-406c-4e52-ae8d-78846b239b6e",
+      "title": "Claude Code programs an interactive ESP32-S3 display with animations and a virtual plant",
+      "summary": "Maker Hacktuber used Anthropic's Claude Code to write the software for a portable ESP32-S3 TFT display: 10 button-switchable animations, a network info screen, and a digital plant that tracks water, light and health with a 600× fast-forward mode, Geeky Gadgets reports.",
+      "importanceScore": 0.12,
+      "relevanceScore": 0.55,
+      "firstSeenAt": "2026-11-30T14:04:49.587Z",
+      "lastMeaningfulUpdateAt": "2026-11-30T14:04:49.587Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Anthropic Claude Code Lets You Build an ESP32  Interactive TFT Screen",
+          "url": "https://www.geeky-gadgets.com/esp32-s3-anthropic-claude-code/",
+          "publishedAt": "2026-11-30T12:15:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "fb064b46-0c90-4619-8b28-a1889f658ddc",
       "title": "Anthropic softens data retention for Mythos and Fable, beta-launching zero data retention with Enterprise Frontier Safeguards",
       "summary": "Anthropic has softened its data retention policy for use of its Mythos and Fable models: enterprise customers can now keep prompts and responses on their own servers. The option ships as zero data retention with Enterprise Frontier Safeguards, now in beta.",
@@ -2120,113 +2221,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "c38e8093-5d5c-4f64-841e-b76e4ca97d3a",
-      "title": "Treasury's CIO is reportedly vibe coding a \"Civilization\" clone during a cybersecurity crisis",
-      "summary": "Gizmodo reports that the US Treasury's chief information officer has been vibe coding a clone of the strategy game \"Civilization\" while the department is in the middle of a cybersecurity crisis.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-11-25T20:46:02.042Z",
-      "lastMeaningfulUpdateAt": "2026-11-25T20:46:02.042Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Treasury’s CIO Is Vibe Coding a ‘Civilization’ Clone During a Cybersecurity Crisis",
-          "url": "https://gizmodo.com/treasurys-cio-is-vibe-coding-a-civilization-clone-during-a-cybersecurity-crisis-2000845495",
-          "publishedAt": "2026-11-25T20:30:54.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "83920277-8b2e-435f-8710-0ee54dad197b",
-      "title": "Hugging Face shows LTX-2.5 video generation running on AWS Trainium3",
-      "summary": "A Hugging Face blog post, \"Taking Trainium3 to the Track,\" covers generating videos with the LTX-2.5 model on AWS's Trainium3 chips. The feed carried only the title, so performance and cost details aren't available yet.",
-      "importanceScore": 0.2,
-      "relevanceScore": 0.65,
-      "firstSeenAt": "2026-11-27T13:20:01.887Z",
-      "lastMeaningfulUpdateAt": "2026-11-27T13:20:01.887Z",
-      "sources": [
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-          "url": "https://huggingface.co/blog/video-trainium3",
-          "publishedAt": "2026-11-27T00:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "infrastructure"
-      ]
-    },
-    {
-      "id": "af1e0603-e089-45ec-8694-7de06b65e41f",
-      "title": "OpenAI and Cisco introduce Shirudo, an open-source Linux runtime for protecting systems while patches roll out",
-      "summary": "OpenAI and Cisco introduced Shirudo, an open-source runtime for Linux that helps teams protect running systems during the window before patches are fully rolled out.",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-11-24T00:08:28.381Z",
-      "lastMeaningfulUpdateAt": "2026-11-24T00:08:28.381Z",
-      "sources": [
-        {
-          "providerName": "OpenAI News",
-          "title": "OpenAI and Cisco introduce Shirudo",
-          "url": "https://openai.com/index/introducing-shirudo",
-          "publishedAt": "2026-11-23T21:20:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "open-source",
-        "product-launch"
-      ]
-    },
-    {
-      "id": "106cf80e-6434-42c6-89d5-500f265a32e6",
-      "title": "LangChain open-sources Content Studio, a Slack design agent for branded assets",
-      "summary": "LangChain has open-sourced Content Studio, a design agent that turns a Slack thread into branded launch cards and videos. Every asset it makes is code-based and stays editable. The agent can learn a brand's colors and fonts from a brand book and website and save them for later requests. It ships with a sample brand.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-11-25T08:34:24.914Z",
-      "lastMeaningfulUpdateAt": "2026-11-25T08:34:24.914Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Meet the Open-Source Slack Agent Behind 3,000 Branded Assets",
-          "url": "https://www.geeky-gadgets.com/langchain-content-studio-design-agent/",
-          "publishedAt": "2026-11-25T07:45:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "open-source",
-        "product-launch"
-      ]
-    },
-    {
-      "id": "1b20dceb-1837-48c5-a1fb-59172bbe8af3",
-      "title": "Vercel and shadcn release a UI SDK that lets AI agents use app components, gated by human approval",
-      "summary": "Vercel and shadcn released a new UI SDK that lets AI agents use an app's components directly, instead of reading the whole page and clicking one control at a time. Developers can mark actions that need a person's approval, and the agent holds off on those until someone approves.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-11-24T12:17:47.358Z",
-      "lastMeaningfulUpdateAt": "2026-11-24T12:17:47.358Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "New Shadcn UI SDK Blocks AI Agent Actions Until You Approve Them",
-          "url": "https://www.geeky-gadgets.com/shadcn-ui-sdk-agent-bridge/",
-          "publishedAt": "2026-11-24T12:13:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
     }
   ],
-  "totalCount": 70,
+  "totalCount": 73,
   "hasMore": true
 }
