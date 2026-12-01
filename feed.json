@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:15:28.699Z",
+  "generatedAt": "2026-12-01T04:16:43.499Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -633,12 +633,12 @@
     },
     {
       "id": "0fd8a160-93ac-4065-8905-602f2507fe34",
-      "title": "Anthropic's rumored encryption breakthrough likely threatens post-quantum schemes, not today's encryption",
-      "summary": "Rumors that a frontier lab has made a mathematical breakthrough threatening encryption have centered on Anthropic's forthcoming research.\n\n- The rumor, as MIT Technology Review explains it, is that the breakthrough makes factoring large numbers far easier than thought, which would undermine widely used encryption\n- WIRED reports Anthropic probably didn't break today's encryption: its research appears to affect lattice-based systems that could power post-quantum cryptography instead\n- That could still pose a threat to the post-quantum schemes meant to replace today's encryption",
-      "importanceScore": 0.7,
+      "title": "Anthropic's much-rumored encryption research is revealed, and it's a reassuring \"nothingburger\"",
+      "summary": "Anthropic's research, rumored to be a math breakthrough that threatens encryption, has now been revealed. It falls well short of the apocalypse the rumors suggested.\n\n- The rumor, as MIT Technology Review explained it, was that the breakthrough makes factoring large numbers far easier than thought, which would undermine widely used encryption\n- Ahead of the reveal, WIRED reported that Anthropic probably hadn't broken today's encryption, and that its work appeared to target lattice-based systems that could underpin post-quantum cryptography\n- Now that the research is public, Gizmodo calls it a \"nothingburger,\" in a good way",
+      "importanceScore": 0.6,
       "relevanceScore": 0.85,
       "firstSeenAt": "2026-11-30T18:07:49.253Z",
-      "lastMeaningfulUpdateAt": "2026-11-30T18:07:49.253Z",
+      "lastMeaningfulUpdateAt": "2026-12-01T04:16:34.710Z",
       "sources": [
         {
           "providerName": "Wired AI",
@@ -653,6 +653,13 @@
           "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
           "publishedAt": "2026-11-30T16:40:30.000Z",
           "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Anthropic Cryptography Bombshell Revealed to Be ‘Nothingburger’ in a Good Way",
+          "url": "https://gizmodo.com/anthropic-cryptography-bombshell-revealed-to-be-nothingburger-in-a-good-way-2000847201",
+          "publishedAt": "2026-12-01T03:54:35.000Z",
+          "contribution": "meaningful-update"
         }
       ],
       "tags": [
@@ -802,6 +809,25 @@
       "tags": [
         "research"
       ]
+    },
+    {
+      "id": "cdcfb515-b290-4c67-b55e-79cc4b985486",
+      "title": "Apple partners with major news outlets to bring their reporting to Siri AI",
+      "summary": "Apple has struck commercial partnerships with some of the world's biggest news outlets so its revamped Siri AI voice assistant can deliver their news, CNET reports.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-12-01T04:16:32.957Z",
+      "lastMeaningfulUpdateAt": "2026-12-01T04:16:32.957Z",
+      "sources": [
+        {
+          "providerName": "CNET AI",
+          "title": "Siri AI Gets Beefed Up as Apple Partners With Major News Sources",
+          "url": "https://www.cnet.com/tech/services-and-software/apple-intelligence-commercial-partnerships-publishers-siri-ai-news/",
+          "publishedAt": "2026-12-01T01:09:09.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "cc142b38-b116-4b55-b696-6fbaaac375be",
@@ -2170,27 +2196,8 @@
       "tags": [
         "product-launch"
       ]
-    },
-    {
-      "id": "c2904557-406c-4e52-ae8d-78846b239b6e",
-      "title": "Claude Code programs an interactive ESP32-S3 display with animations and a virtual plant",
-      "summary": "Maker Hacktuber used Anthropic's Claude Code to write the software for a portable ESP32-S3 TFT display: 10 button-switchable animations, a network info screen, and a digital plant that tracks water, light and health with a 600× fast-forward mode, Geeky Gadgets reports.",
-      "importanceScore": 0.12,
-      "relevanceScore": 0.55,
-      "firstSeenAt": "2026-11-30T14:04:49.587Z",
-      "lastMeaningfulUpdateAt": "2026-11-30T14:04:49.587Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Anthropic Claude Code Lets You Build an ESP32  Interactive TFT Screen",
-          "url": "https://www.geeky-gadgets.com/esp32-s3-anthropic-claude-code/",
-          "publishedAt": "2026-11-30T12:15:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 76,
+  "totalCount": 77,
   "hasMore": true
 }
