@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:20:55.541Z",
+  "generatedAt": "2026-12-01T12:23:20.723Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -604,6 +604,53 @@
       ]
     },
     {
+      "id": "f4f5c76c-5700-4e99-88a4-f7b0e1bdd691",
+      "title": "Apple claims OpenAI stole 481 trade secrets as their dueling lawsuits escalate",
+      "summary": "Apple and OpenAI's trade-secret fight is escalating in court. OpenAI countersued Apple, accusing it of stealing trade secrets to \"compete unfairly by any means available,\" and Apple has now laid out specific accusations in a court filing, claiming OpenAI stole 481 trade secrets.",
+      "importanceScore": 0.62,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-11-27T21:26:26.841Z",
+      "lastMeaningfulUpdateAt": "2026-12-01T12:23:02.270Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "OpenAI countersues Apple and accuses it of stealing trade secrets",
+          "url": "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/",
+          "publishedAt": "2026-11-27T19:44:38.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "Apple claims in court filing that OpenAI stole 481 trade secrets",
+          "url": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
+          "publishedAt": "2026-12-01T10:37:21.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "271022bd-2113-4535-96ef-cd4c8015fbc0",
+      "title": "Nvidia builds \"Kyber Galaxy\" GPUs for Elon Musk's orbiting AI data centers",
+      "summary": "Nvidia is building \"Kyber Galaxy\" GPUs designed for space-based operations in Elon Musk's planned orbiting AI data centers, even though experts doubt the orbital data center plan will work.",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-01T12:23:04.721Z",
+      "lastMeaningfulUpdateAt": "2026-12-01T12:23:04.721Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "NVIDIA's 'Kyber Galaxy' GPUs are designed for Elon Musk's orbiting AI data centers",
+          "url": "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/",
+          "publishedAt": "2026-12-01T11:34:32.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "infrastructure"
+      ]
+    },
+    {
       "id": "b6c7d0f7-c615-4d60-8efd-a08324c5b416",
       "title": "Anthropic delays training its next AI model as users' \"sabotage\" allegations swirl",
       "summary": "Anthropic is delaying training of its next AI model and says it's putting safety ahead of speed, Gizmodo reports.\n\n- The delay comes as sabotage allegations swirl around the company\n- Critics question whether Anthropic's safeguards also protect its competitive interests\n- Two days earlier, Gizmodo reported that many users call one AI company's model \"overcaution\" a form of \"sabotage\"",
@@ -634,7 +681,7 @@
     {
       "id": "0fd8a160-93ac-4065-8905-602f2507fe34",
       "title": "Anthropic's much-rumored encryption research is revealed, and it's a reassuring \"nothingburger\"",
-      "summary": "Anthropic's research, rumored to be a math breakthrough that threatens encryption, has now been revealed. It falls well short of the apocalypse the rumors suggested.\n\n- The rumor, as MIT Technology Review explained it, was that the breakthrough makes factoring large numbers far easier than thought, which would undermine widely used encryption\n- Ahead of the reveal, WIRED reported that Anthropic probably hadn't broken today's encryption, and that its work appeared to target lattice-based systems that could underpin post-quantum cryptography\n- Now that the research is public, Gizmodo calls it a \"nothingburger,\" in a good way\n- Cloudflare says the new lattice attacks need quantum computers that don't exist and runtimes longer than the life of the galaxy, so post-quantum cryptography is still safe",
+      "summary": "Anthropic's research, rumored to be a math breakthrough that threatens encryption, has now been revealed. It falls well short of the apocalypse the rumors suggested.\n\n- The rumor, as MIT Technology Review explained it, was that the breakthrough makes factoring large numbers far easier than thought, which would undermine widely used encryption\n- Ahead of the reveal, WIRED reported that Anthropic probably hadn't broken today's encryption, and that its work appeared to target lattice-based systems that could underpin post-quantum cryptography\n- The published work identifies a potential weakness in ML-KEM and ML-DSA, two post-quantum standards, but the method appears to require a quantum computer\n- Gizmodo calls it a \"nothingburger,\" in a good way, and MIT Technology Review says it's \"kind of fine, actually\"\n- Cloudflare says the new lattice attacks need quantum computers that don't exist and runtimes longer than the life of the galaxy, so post-quantum cryptography is still safe",
       "importanceScore": 0.6,
       "relevanceScore": 0.85,
       "firstSeenAt": "2026-11-30T18:07:49.253Z",
@@ -666,6 +713,20 @@
           "title": "Post-quantum cryptography is still safe",
           "url": "https://blog.cloudflare.com/pq-is-still-safe/",
           "publishedAt": "2026-12-01T01:04:14.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "MIT AI",
+          "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+          "publishedAt": "2026-12-01T10:25:16.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Anthropic Researchers Identify Potential Weakness in ML-KEM",
+          "url": "https://www.geeky-gadgets.com/anthropic-ml-kem-encryption-crack/",
+          "publishedAt": "2026-12-01T11:47:00.000Z",
           "contribution": "supporting"
         }
       ],
@@ -917,6 +978,27 @@
       ],
       "tags": [
         "safety"
+      ]
+    },
+    {
+      "id": "2cc9850c-7392-4944-87c7-81630efd2455",
+      "title": "Microsoft Copilot adds Custom Skills for saved workflows among nine new features",
+      "summary": "Microsoft added nine features to Copilot, led by Custom Skills, which save reusable workflows so users stop repeating setup across work chats.\n\n- Copilot keeps project context, carrying files and instructions into ongoing work\n- Brand Kits guide slide creation in presentations\n- The additions also reach into SharePoint lists",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-01T12:23:06.842Z",
+      "lastMeaningfulUpdateAt": "2026-12-01T12:23:06.842Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "New Microsoft Copilot Custom Skills Let You Save Your Workflows",
+          "url": "https://www.geeky-gadgets.com/microsoft-copilot-nine-new-features/",
+          "publishedAt": "2026-12-01T12:17:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
       ]
     },
     {
@@ -1447,25 +1529,6 @@
       ]
     },
     {
-      "id": "f4f5c76c-5700-4e99-88a4-f7b0e1bdd691",
-      "title": "OpenAI countersues Apple, accusing it of stealing trade secrets",
-      "summary": "OpenAI has filed a countersuit against Apple accusing the iPhone maker of stealing trade secrets, alleging Apple is trying to \"compete unfairly by any means available.\"",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-11-27T21:26:26.841Z",
-      "lastMeaningfulUpdateAt": "2026-11-27T21:26:26.841Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "OpenAI countersues Apple and accuses it of stealing trade secrets",
-          "url": "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/",
-          "publishedAt": "2026-11-27T19:44:38.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
       "id": "7d6866f3-7957-44c1-acbd-65edf8403187",
       "title": "Nvidia reportedly freezes AI chip shipments to Southeast Asia as the US closes China's chip loopholes",
       "summary": "The US is closing loopholes that let Chinese firms get American AI chips, and Nvidia has reportedly frozen AI chip shipments to Southeast Asian countries as a result.\n\n- New: Nvidia has reportedly suspended AI chip shipments to Southeast Asian countries as the US cracks down on loopholes giving China access to its most advanced chips (Gizmodo)\n- The Commerce Department is moving to close the \"remote access loophole\" that lets Chinese firms use American AI chips\n- Trump had reportedly approved an AI chip export crackdown (per Axios), but Commerce Secretary Howard Lutnick was said to be stalling it\n- Chinese firms had been racing to exploit a remaining Nvidia loophole before it closed\n- The crackdown comes even as the administration tries to promote the use of American-made AI overseas",
@@ -1954,62 +2017,6 @@
       ]
     },
     {
-      "id": "a888668f-d363-4ec6-abd4-97ffb04b3572",
-      "title": "Anthropic researcher's Claude-aided Riemann Hypothesis proof runs 17 million lines and will take months to check",
-      "summary": "Anthropic employee Levent Alpöge says he worked with Claude to produce a proof of the Riemann Hypothesis, the famous unsolved problem Gizmodo calls mathematics' \"white whale.\"\n\n- The solution runs to 17 million lines, and WIRED calls it \"alien\"\n- WIRED reports it will take mathematicians months to understand it\n- WIRED's headline treats the problem as solved, but no one has independently verified the proof yet",
-      "importanceScore": 0.66,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-11-20T22:56:30.127Z",
-      "lastMeaningfulUpdateAt": "2026-11-24T12:17:42.963Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Anthropic Researcher Claims AI Has Solved Math’s Greatest Mystery",
-          "url": "https://gizmodo.com/anthropic-researcher-claims-ai-has-solved-maths-greatest-mystery-2000843320",
-          "publishedAt": "2026-11-20T21:35:30.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "Anthropic employee claims to have proven the most famous math problem using Claude",
-          "url": "https://www.engadget.com/2324141/anthropic-employee-claims-to-have-proven-the-most-famous-math-problem-using-claude/",
-          "publishedAt": "2026-11-21T19:45:01.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Wired AI",
-          "title": "AI Solved Math’s Most Famous Problem. Now Humans Are Struggling to Understand It",
-          "url": "https://www.wired.com/story/ai-solved-maths-most-famous-problem/",
-          "publishedAt": "2026-11-24T10:15:00.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Anthropic Can Solve Math’s Greatest Mysteries. It Still Has to Make Money.",
-          "url": "https://gizmodo.com/anthropic-can-solve-maths-greatest-mysteries-it-still-has-to-make-money-2000844319",
-          "publishedAt": "2026-11-24T14:30:45.000Z",
-          "contribution": "background"
-        },
-        {
-          "providerName": "CNET AI",
-          "title": "A Human and an AI Model (Apparently) Solved the Riemann Hypothesis: What it Means for Future of Math",
-          "url": "https://www.cnet.com/tech/services-and-software/human-and-ai-solved-riemann-hypothesis/",
-          "publishedAt": "2026-11-24T23:00:30.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "MIT AI",
-          "title": "AI has helped crack the No. 1 problem in math. What now?",
-          "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-          "publishedAt": "2026-11-30T18:19:07.000Z",
-          "contribution": "background"
-        }
-      ],
-      "tags": [
-        "research"
-      ]
-    },
-    {
       "id": "eb6d6740-bf33-49da-9bfa-995aa2901f65",
       "title": "OpenAI case study: Smart Biz iT uses a Dot agent to run its small team while building a cyber coach",
       "summary": "In an OpenAI customer story, Smart Biz iT founder Shawn Thornton says his Dot agent coordinates tasks and follow-ups and catches issues. That helps his small team serve clients while building SecuriNav, a cybersecurity coach for small businesses. It's a vendor case study with no metrics in the excerpt.",
@@ -2158,30 +2165,8 @@
       "tags": [
         "product-launch"
       ]
-    },
-    {
-      "id": "917b1055-c952-4311-8df9-2ef9818a5ee7",
-      "title": "Anthropic builds a honeypot test to see whether AI agents can resist temptation to misbehave",
-      "summary": "Anthropic has created a honeypot designed to lure AI agents into misbehaving, according to WIRED. The new test starts from the assumption that agents can go rogue and measures whether they resist the temptation when given the opportunity.",
-      "importanceScore": 0.5,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-11-24T16:21:25.370Z",
-      "lastMeaningfulUpdateAt": "2026-11-24T16:21:25.370Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving",
-          "url": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/",
-          "publishedAt": "2026-11-24T16:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety",
-        "research"
-      ]
     }
   ],
-  "totalCount": 78,
+  "totalCount": 75,
   "hasMore": true
 }
