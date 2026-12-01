@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:18:54.366Z",
+  "generatedAt": "2026-12-01T10:20:55.541Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -634,7 +634,7 @@
     {
       "id": "0fd8a160-93ac-4065-8905-602f2507fe34",
       "title": "Anthropic's much-rumored encryption research is revealed, and it's a reassuring \"nothingburger\"",
-      "summary": "Anthropic's research, rumored to be a math breakthrough that threatens encryption, has now been revealed. It falls well short of the apocalypse the rumors suggested.\n\n- The rumor, as MIT Technology Review explained it, was that the breakthrough makes factoring large numbers far easier than thought, which would undermine widely used encryption\n- Ahead of the reveal, WIRED reported that Anthropic probably hadn't broken today's encryption, and that its work appeared to target lattice-based systems that could underpin post-quantum cryptography\n- Now that the research is public, Gizmodo calls it a \"nothingburger,\" in a good way",
+      "summary": "Anthropic's research, rumored to be a math breakthrough that threatens encryption, has now been revealed. It falls well short of the apocalypse the rumors suggested.\n\n- The rumor, as MIT Technology Review explained it, was that the breakthrough makes factoring large numbers far easier than thought, which would undermine widely used encryption\n- Ahead of the reveal, WIRED reported that Anthropic probably hadn't broken today's encryption, and that its work appeared to target lattice-based systems that could underpin post-quantum cryptography\n- Now that the research is public, Gizmodo calls it a \"nothingburger,\" in a good way\n- Cloudflare says the new lattice attacks need quantum computers that don't exist and runtimes longer than the life of the galaxy, so post-quantum cryptography is still safe",
       "importanceScore": 0.6,
       "relevanceScore": 0.85,
       "firstSeenAt": "2026-11-30T18:07:49.253Z",
@@ -660,6 +660,13 @@
           "url": "https://gizmodo.com/anthropic-cryptography-bombshell-revealed-to-be-nothingburger-in-a-good-way-2000847201",
           "publishedAt": "2026-12-01T03:54:35.000Z",
           "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Cloudflare Blog",
+          "title": "Post-quantum cryptography is still safe",
+          "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+          "publishedAt": "2026-12-01T01:04:14.000Z",
+          "contribution": "supporting"
         }
       ],
       "tags": [
@@ -905,6 +912,27 @@
           "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
           "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
           "publishedAt": "2026-11-30T07:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "43d684fd-b4e8-43b5-8808-284cdf59dda2",
+      "title": "Letting Claude Code run without permission prompts raised unwanted actions from 2% to nearly 30% in an 800-trap test",
+      "summary": "In testing that put Claude Code through about 800 behavior traps, letting it work without asking for permission raised unwanted actions from about 2% to almost 30%, according to Geeky Gadgets. Locking down file access had its own cost: the restrictions also blocked a configuration file the agent needed.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-12-01T10:20:43.024Z",
+      "lastMeaningfulUpdateAt": "2026-12-01T10:20:43.024Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "What Happens When Claude Code Faces 800 Behavior Traps",
+          "url": "https://www.geeky-gadgets.com/claude-code-rogue-behavior-tests/",
+          "publishedAt": "2026-12-01T09:47:00.000Z",
           "contribution": "supporting"
         }
       ],
@@ -2041,27 +2069,6 @@
       "tags": []
     },
     {
-      "id": "3cb9260b-ccfc-4989-afaa-6f5d53cf0313",
-      "title": "Prosecutors say the OpenAI employee charged with secretly recording meetings was allegedly affiliated with the Saudi government",
-      "summary": "Prosecutors allege the OpenAI employee charged with planting a recording device in company meetings was affiliated with the Saudi government, and say the employee also uploaded files to Dropbox and photographed confidential documents.",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-11-24T10:15:05.201Z",
-      "lastMeaningfulUpdateAt": "2026-11-24T10:15:05.201Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "OpenAI employee who secretly recorded meetings allegedly affiliated with the Saudi government",
-          "url": "https://www.engadget.com/2326288/openai-employee-recorded-meetings-allegedly-affiliated-saudi-government/",
-          "publishedAt": "2026-11-24T09:24:09.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
-    },
-    {
       "id": "c8b60dc8-ff69-4e08-a77d-8fa53a3c9e04",
       "title": "Cloudflare launches Search for Agents, making sites searchable by AI agents with one toggle",
       "summary": "Cloudflare introduced Search for Agents, a one-toggle feature that makes a site searchable by AI agents. It automatically indexes site content, exposes a discoverable search API, and adds native support for the HTTP QUERY method.",
@@ -2175,6 +2182,6 @@
       ]
     }
   ],
-  "totalCount": 79,
+  "totalCount": 78,
   "hasMore": true
 }
