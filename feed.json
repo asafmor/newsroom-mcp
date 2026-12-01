@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:23:20.723Z",
+  "generatedAt": "2026-12-01T14:24:58.142Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -597,6 +597,13 @@
           "url": "https://gizmodo.com/democrats-appear-to-be-getting-boxed-out-of-jensen-huang-briefing-2000847076",
           "publishedAt": "2026-11-30T23:51:06.000Z",
           "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "The Biggest Questions Jensen Huang Will Face in Congress This Week",
+          "url": "https://gizmodo.com/the-biggest-questions-jensen-huang-will-face-in-congress-this-week-2000847071",
+          "publishedAt": "2026-12-01T14:19:45.000Z",
+          "contribution": "supporting"
         }
       ],
       "tags": [
@@ -952,6 +959,27 @@
           "title": "New Claude Advisor Tool Lets Small AI Ask Larger Models for Help",
           "url": "https://www.geeky-gadgets.com/anthropic-claude-advisor-mode-costs/",
           "publishedAt": "2026-11-30T09:13:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
+      ]
+    },
+    {
+      "id": "2cfa05f4-789c-45d2-9c6a-02bab3d9036c",
+      "title": "YouTube leans on generative AI to build more personal year-end recaps",
+      "summary": "YouTube's developers relied heavily on AI to turn huge datasets, such as patterns in a user's viewing history, into narratives for this year's personalized recaps, while trying to keep the result from feeling creepy, WIRED reports.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-01T14:24:48.811Z",
+      "lastMeaningfulUpdateAt": "2026-12-01T14:24:48.811Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+          "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+          "publishedAt": "2026-12-01T14:00:00.000Z",
           "contribution": "supporting"
         }
       ],
@@ -1639,6 +1667,13 @@
           "url": "https://www.geeky-gadgets.com/google-antigravity-new-ai-models/",
           "publishedAt": "2026-11-30T07:47:00.000Z",
           "contribution": "supporting"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "How to Build Apps and Games Without Code in Google Antigravity",
+          "url": "https://www.geeky-gadgets.com/google-antigravity-app-creation/",
+          "publishedAt": "2026-12-01T14:13:00.000Z",
+          "contribution": "background"
         }
       ],
       "tags": [
@@ -1868,6 +1903,25 @@
       "tags": []
     },
     {
+      "id": "12610ddb-76ce-408b-ad26-efdf600581eb",
+      "title": "Pairing Gemini tool retrieval with code mode cut an agent's input tokens from ~564K to ~30K in a demo",
+      "summary": "In a demo on a made-up company dataset, an agent counting support tickets used about 30,000 input tokens instead of about 564,000 by combining Gemini's tool retrieval (function discovery) with code mode, which computes the counts without feeding every record back to the model. Geeky Gadgets reports this via the Prompt Engineering channel.",
+      "importanceScore": 0.15,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-01T14:24:51.053Z",
+      "lastMeaningfulUpdateAt": "2026-12-01T14:24:51.053Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Combine Gemini Tool Retrieval and Code Mode to Cut Input Token Use",
+          "url": "https://www.geeky-gadgets.com/gemini-api-code-mode-tokens/",
+          "publishedAt": "2026-12-01T13:17:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "e8a86af3-e7d3-479f-9f66-c80c804b73fe",
       "title": "METR researcher Nikola Jurkovic publicly warns \"2027 could be worse than Covid,\" urging families to prepare",
       "summary": "METR researcher Nikola Jurkovic published an open letter on X saying years of private worry about AI risks have led him to speak out publicly, warning that 2027 could be worse than Covid and advising families to prepare.",
@@ -1943,34 +1997,6 @@
       ],
       "tags": [
         "regulation",
-        "safety"
-      ]
-    },
-    {
-      "id": "27ad8da5-13bf-4332-9f24-f5a015431b53",
-      "title": "Amazon says hackers' AI agents found and exploited a zero-day with little human input",
-      "summary": "Amazon says attackers used AI agents to find and exploit a previously unknown (zero-day) vulnerability with little human involvement, Ars Technica reports. Ars frames the Cairn AI framework as a boon for both defenders and attackers.",
-      "importanceScore": 0.7,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-11-24T14:19:31.809Z",
-      "lastMeaningfulUpdateAt": "2026-11-24T14:19:31.809Z",
-      "sources": [
-        {
-          "providerName": "Ars Technica",
-          "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-          "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-          "publishedAt": "2026-11-24T12:30:05.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Amazon Says Open-Source AI Agent (Mostly) Autonomously Exploited a Zero-Day",
-          "url": "https://gizmodo.com/amazon-says-open-source-ai-agent-mostly-autonomously-exploited-a-zero-day-2000844891",
-          "publishedAt": "2026-11-24T22:17:41.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
         "safety"
       ]
     },
@@ -2115,55 +2141,6 @@
       ],
       "tags": [
         "open-source"
-      ]
-    },
-    {
-      "id": "3c0c22ae-b01e-48b1-9238-741a7ca9834d",
-      "title": "Nothing's first AI device is Ear (note), earbuds with built-in AI notetaking",
-      "summary": "Nothing's first standalone AI device is the Ear (note), a pair of earbuds with built-in AI notetaking. Engadget reports that full details come December 8.\n\n- CEO Carl Pei pitches it as a screenless work and productivity tool\n- Its earlier teaser looked, per Engadget, like two vapes stuck together\n- December 8 is both the debut date and when Nothing says it will share more details",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-11-04T22:33:30.376Z",
-      "lastMeaningfulUpdateAt": "2026-11-25T16:41:32.858Z",
-      "sources": [
-        {
-          "providerName": "TechCrunch AI",
-          "title": "Nothing CEO says company’s mysterious AI-first device is dropping next month",
-          "url": "https://techcrunch.com/2026/11/04/nothing-ceo-says-companys-mysterious-ai-first-device-is-dropping-next-month/",
-          "publishedAt": "2026-11-04T22:13:16.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "CNET AI",
-          "title": "Cult Phone-Maker Nothing’s Mystery Screenless AI Device Is Coming Next Month",
-          "url": "https://www.cnet.com/tech/services-and-software/nothings-first-standalone-ai-device-coming-next-month/",
-          "publishedAt": "2026-11-04T21:00:45.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "Nothing's AI device debuts December 8, and it looks like two vapes stuck together",
-          "url": "https://www.engadget.com/2323187/nothings-ai-device-debuts-december-8-and-it-looks-like-two-vapes-stuck-together/",
-          "publishedAt": "2026-11-20T17:32:02.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "Nothing's Ear (note) is a pair of earbuds with built-in AI notetaking",
-          "url": "https://www.engadget.com/2328122/nothings-ear-note-is-a-pair-of-earbuds-with-built-in-ai-notetaking/",
-          "publishedAt": "2026-11-25T16:03:17.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "How do AI note-taking earbuds work?",
-          "url": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/",
-          "publishedAt": "2026-11-29T21:00:00.000Z",
-          "contribution": "background"
-        }
-      ],
-      "tags": [
-        "product-launch"
       ]
     }
   ],
