@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:24:58.142Z",
+  "generatedAt": "2026-12-01T16:26:50.330Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -846,6 +846,28 @@
       ]
     },
     {
+      "id": "93f720f9-b996-4e44-9b16-ef438dbe49be",
+      "title": "Ai2 introduces DR Tulu 2, an open deep research agent trained in simulated environments",
+      "summary": "Ai2 introduced DR Tulu 2 on the Hugging Face blog, an open deep research agent trained across diverse simulated environments. The feed carried no further details.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-01T16:26:41.394Z",
+      "lastMeaningfulUpdateAt": "2026-12-01T16:26:41.394Z",
+      "sources": [
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "publishedAt": "2026-12-01T15:56:55.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "open-source",
+        "research"
+      ]
+    },
+    {
       "id": "4373c53a-88f5-4409-81e5-59398c6ba878",
       "title": "AI pricing platform used by major gas stations sued for alleged price fixing",
       "summary": "A new lawsuit accuses an AI pricing platform used by major gas station chains of enabling price fixing, alleging the stations use AI to \"wring more money from the pockets of everyday consumers.\"",
@@ -944,6 +966,25 @@
         "model-release",
         "open-source"
       ]
+    },
+    {
+      "id": "2150fb16-c827-4644-b2a3-51d50d9a3ec9",
+      "title": "David Fincher, Alanis Morissette, and Margaret Atwood face fan backlash over their AI use",
+      "summary": "Director David Fincher and singer Alanis Morissette have admitted to using AI, and fans who feel betrayed are reacting with hostility, WIRED reports. Margaret Atwood is also drawing anger from fans over AI.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.65,
+      "firstSeenAt": "2026-12-01T16:26:39.447Z",
+      "lastMeaningfulUpdateAt": "2026-12-01T16:26:39.447Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+          "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+          "publishedAt": "2026-12-01T16:08:37.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "1a5902b9-1983-415f-8e6b-aad971b2a966",
@@ -1903,6 +1944,25 @@
       "tags": []
     },
     {
+      "id": "44077b20-43ec-42a4-a271-cf5c15425da1",
+      "title": "IBM Research on tuning its CUGA agent harness through configuration, lessons from VAKRA",
+      "summary": "On the Hugging Face blog, IBM Research describes what VAKRA taught it about engineering its CUGA agent harness through configuration. The feed carried no further details.",
+      "importanceScore": 0.15,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-01T16:26:43.197Z",
+      "lastMeaningfulUpdateAt": "2026-12-01T16:26:43.197Z",
+      "sources": [
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+          "publishedAt": "2026-12-01T15:50:26.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "12610ddb-76ce-408b-ad26-efdf600581eb",
       "title": "Pairing Gemini tool retrieval with code mode cut an agent's input tokens from ~564K to ~30K in a demo",
       "summary": "In a demo on a made-up company dataset, an agent counting support tickets used about 30,000 input tokens instead of about 564,000 by combining Gemini's tool retrieval (function discovery) with code mode, which computes the counts without feeding every record back to the model. Geeky Gadgets reports this via the Prompt Engineering channel.",
@@ -2081,69 +2141,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "263cf147-a4c4-44d3-9435-ae87b57cff57",
-      "title": "Arm publishes \"Edge AI in wonderland\" on the Hugging Face blog",
-      "summary": "Arm published \"Edge AI in wonderland,\" a post on the Hugging Face blog about running AI at the edge. The feed carried no further detail on its contents.",
-      "importanceScore": 0.15,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-11-30T12:03:00.500Z",
-      "lastMeaningfulUpdateAt": "2026-11-30T12:03:00.500Z",
-      "sources": [
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "Edge AI in wonderland",
-          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-          "publishedAt": "2026-11-30T11:16:32.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "c8b60dc8-ff69-4e08-a77d-8fa53a3c9e04",
-      "title": "Cloudflare launches Search for Agents, making sites searchable by AI agents with one toggle",
-      "summary": "Cloudflare introduced Search for Agents, a one-toggle feature that makes a site searchable by AI agents. It automatically indexes site content, exposes a discoverable search API, and adds native support for the HTTP QUERY method.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-11-25T22:47:45.215Z",
-      "lastMeaningfulUpdateAt": "2026-11-25T22:47:45.215Z",
-      "sources": [
-        {
-          "providerName": "Cloudflare Blog",
-          "title": "Introducing Search for Agents",
-          "url": "https://blog.cloudflare.com/search-for-agents/",
-          "publishedAt": "2026-11-25T14:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
-    },
-    {
-      "id": "c524a470-cc8e-4c66-aadd-16f03d5730c4",
-      "title": "MCP turns two as its SDKs pass 5 billion downloads and Events reaches beta",
-      "summary": "The Model Context Protocol turned two this week, and its SDKs have passed 5 billion total downloads, more than 4.5 billion of them in the past year.\n\n- More than 2,500 unique contributors since Anthropic open-sourced MCP in November 2024; it moved to the Linux Foundation's Agentic AI Foundation in December 2025\n- The 2026-07-28 release, the largest revision yet, made the protocol stateless so servers can scale behind ordinary load balancers\n- Events, which lets agents react to triggers like a new email or a repo push, reached beta this month; Skills over MCP is also in beta\n- Enterprise-Managed Authorization is now a stable extension, with more auth extensions aimed at agent identity in the works\n- The next spec release is planned for March 2027",
-      "importanceScore": 0.5,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-11-24T18:24:00.960Z",
-      "lastMeaningfulUpdateAt": "2026-11-24T18:24:00.960Z",
-      "sources": [
-        {
-          "providerName": "MCP Blog",
-          "title": "Two Years of MCP Builders",
-          "url": "https://blog.modelcontextprotocol.io/posts/mcp-turns-two/",
-          "publishedAt": "2026-11-24T09:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "open-source"
-      ]
     }
   ],
-  "totalCount": 75,
+  "totalCount": 77,
   "hasMore": true
 }
