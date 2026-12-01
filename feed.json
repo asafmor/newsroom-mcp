@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:17:21.574Z",
+  "generatedAt": "2026-12-01T08:18:54.366Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -913,6 +913,27 @@
       ]
     },
     {
+      "id": "f815604d-b5a8-422c-8819-cf340fe15b02",
+      "title": "Haru 4B, a full-duplex voice model, listens and speaks at once so users can interrupt it mid-sentence",
+      "summary": "Higurashi's new Haru 4B voice model listens and speaks simultaneously, handling interruptions without waiting for a complete turn. Users can shape a character with a reference recording and a written persona, and the model was trained on more than 40 million hours of audio, Geeky Gadgets reports.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-01T08:18:45.718Z",
+      "lastMeaningfulUpdateAt": "2026-12-01T08:18:45.718Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "New Haru 4B Voice Model Lets You Interrupt the AI Mid-Sentence",
+          "url": "https://www.geeky-gadgets.com/haru-4b-bidirectional-voice-model/",
+          "publishedAt": "2026-12-01T08:17:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "model-release"
+      ]
+    },
+    {
       "id": "943e7629-a506-4e74-9aef-d0f5e64d0c53",
       "title": "IBM releases Granite Docling V2, compact vision-language models for end-to-end document conversion",
       "summary": "IBM's Granite team introduced Granite Docling V2 on the Hugging Face blog: a family of compact vision-language models built to convert documents end to end in a single model, rather than through a multi-stage OCR and layout pipeline.",
@@ -1492,6 +1513,25 @@
       "tags": [
         "funding"
       ]
+    },
+    {
+      "id": "3766300b-fe06-4fc7-b5c0-b8e61fb6324e",
+      "title": "Anthropic engineer: Claude Code agent sprawl drains tokens, and one customer's single-agent setup ran about twice as fast",
+      "summary": "Splitting a Claude Code job across many agents can burn through a usage allowance because each fresh agent rereads the same files, an Anthropic engineer explains, Geeky Gadgets reports. One Anthropic customer's single-agent setup ran about twice as fast, though merging agents can also break steps that previously worked.",
+      "importanceScore": 0.25,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-01T08:18:48.269Z",
+      "lastMeaningfulUpdateAt": "2026-12-01T08:18:48.269Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Anthropic Engineer Explains How to Cut Claude Code Token Drain",
+          "url": "https://www.geeky-gadgets.com/claude-code-agent-sprawl/",
+          "publishedAt": "2026-12-01T07:17:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "5739244a-4c01-46f7-b139-18c38f71fcdf",
@@ -2133,71 +2173,8 @@
         "safety",
         "research"
       ]
-    },
-    {
-      "id": "ed65af13-b341-4731-84c4-c544a5c31555",
-      "title": "Claude adds support for MCP servers that ship skills and run tasks",
-      "summary": "Anthropic says MCP servers connected to Claude can now ship skills, run tasks, and more, bringing newer Model Context Protocol capabilities into Claude itself.",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-11-25T02:31:00.712Z",
-      "lastMeaningfulUpdateAt": "2026-11-25T02:31:00.712Z",
-      "sources": [
-        {
-          "providerName": "Claude Blog",
-          "title": "MCP servers can now ship skills, run tasks, and more with Claude",
-          "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-          "publishedAt": "2026-11-24T00:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
-    },
-    {
-      "id": "ae194592-f619-4063-88f6-cf63306fa8d4",
-      "title": "Claude lets users install artifacts as Mac and Windows apps",
-      "summary": "Anthropic now lets Claude users turn the artifacts they use every day into Mac and Windows apps, opening them like any other app and letting them do more on the user's computer.",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-11-25T02:30:58.724Z",
-      "lastMeaningfulUpdateAt": "2026-11-25T02:30:58.724Z",
-      "sources": [
-        {
-          "providerName": "Claude Blog",
-          "title": "Turn artifacts into Mac and Windows apps",
-          "url": "https://claude.com/resources/articles/install-as-app",
-          "publishedAt": "2026-11-24T00:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Anthropic Adds One-Click Desktop App Installation Feature to Claude",
-          "url": "https://www.geeky-gadgets.com/claude-apps-desktop-installation/",
-          "publishedAt": "2026-11-25T13:43:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "New Claude Artifacts Turn Text Prompts Into Native Desktop Apps",
-          "url": "https://www.geeky-gadgets.com/claude-artifacts-6-289-desktop-apps/",
-          "publishedAt": "2026-11-26T08:45:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "How Claude Apps Affect your Account Usage and Limits",
-          "url": "https://www.geeky-gadgets.com/claude-apps-usage-plan-limits/",
-          "publishedAt": "2026-11-29T07:00:00.000Z",
-          "contribution": "background"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
     }
   ],
-  "totalCount": 77,
+  "totalCount": 79,
   "hasMore": true
 }
