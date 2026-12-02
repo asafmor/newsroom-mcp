@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T18:45:04.345Z",
+  "generatedAt": "2026-12-02T20:46:46.560Z",
   "stories": [
     {
       "id": "48927e69-2b70-4ae9-bbf8-c02a8299c629",
@@ -961,6 +961,27 @@
       ]
     },
     {
+      "id": "1b057082-3b08-4586-afbb-635936bd9f23",
+      "title": "New benchmark finds today's top AI models still struggle to improve themselves",
+      "summary": "A new benchmark testing whether frontier models can improve themselves exposes surprising weaknesses in today's most advanced AI, Wired reports. The results suggest AI is still too \"lazy\" for self-improvement, at least for now.",
+      "importanceScore": 0.5,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-02T20:46:36.186Z",
+      "lastMeaningfulUpdateAt": "2026-12-02T20:46:36.186Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+          "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+          "publishedAt": "2026-12-02T19:38:13.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "research"
+      ]
+    },
+    {
       "id": "b40cf8ec-2a4f-4d77-9d08-07e79e903dac",
       "title": "AI \"nudify\" apps remain easy to get in the EU despite a new ban",
       "summary": "Popular apps that use AI to remove people's clothing in photos are still readily available from within the EU, despite a new prohibition meant to ban them, Wired reports.",
@@ -996,6 +1017,13 @@
           "title": "Meta will start penalizing accounts that don't label 'realistic' AI content",
           "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
           "publishedAt": "2026-12-02T16:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Instagram Is Coming for Unlabeled AI Slop",
+          "url": "https://gizmodo.com/instagram-is-coming-for-unlabeled-ai-slop-2000848155",
+          "publishedAt": "2026-12-02T20:05:55.000Z",
           "contribution": "supporting"
         }
       ],
@@ -1137,6 +1165,28 @@
       ],
       "tags": [
         "research"
+      ]
+    },
+    {
+      "id": "6f8e73e5-a8f2-42ba-9bba-2e43c0bd1860",
+      "title": "OpenAI Economic Research tracks growing business demand for frontier reasoning models",
+      "summary": "OpenAI's Economic Research team published an analysis of how business use of frontier reasoning models is growing, and how that usage varies across job roles and model capabilities.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-02T20:46:38.285Z",
+      "lastMeaningfulUpdateAt": "2026-12-02T20:46:38.285Z",
+      "sources": [
+        {
+          "providerName": "OpenAI News",
+          "title": "The demand for frontier intelligence",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "publishedAt": "2026-12-02T20:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "research",
+        "enterprise-adoption"
       ]
     },
     {
@@ -2270,58 +2320,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "5739244a-4c01-46f7-b139-18c38f71fcdf",
-      "title": "Google Antigravity adds six AI models, letting users pick separate models to plan and run tasks",
-      "summary": "Google's Antigravity software-development platform now offers six AI models and an updated orchestrator, pushing it beyond app building, per Geeky Gadgets.\n\n- Users can choose one model to plan a task and a different one to carry it out\n- It can also organize files and update spreadsheets, not just build apps\n- In one demo it researched 30 companies and drafted Gmail messages in about 15 minutes\n- Running work in parallel uses a lot of quota",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-11-30T07:59:11.559Z",
-      "lastMeaningfulUpdateAt": "2026-11-30T07:59:11.559Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Google Antigravity Adds 6 AI Models to Plan and Run Your Tasks",
-          "url": "https://www.geeky-gadgets.com/google-antigravity-new-ai-models/",
-          "publishedAt": "2026-11-30T07:47:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "How to Build Apps and Games Without Code in Google Antigravity",
-          "url": "https://www.geeky-gadgets.com/google-antigravity-app-creation/",
-          "publishedAt": "2026-12-01T14:13:00.000Z",
-          "contribution": "background"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
-    },
-    {
-      "id": "b8700e4c-c96d-4dd0-855c-4d02650d9e2e",
-      "title": "FCC approves SpaceX's plan to deploy 1 million satellites for an AI data center in orbit",
-      "summary": "The FCC granted SpaceX's request to deploy 1 million satellites to build an AI data center in orbit, clearing a regulatory hurdle for one of the most ambitious bets yet on space-based AI compute.",
-      "importanceScore": 0.72,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-11-26T13:00:14.138Z",
-      "lastMeaningfulUpdateAt": "2026-11-26T13:00:14.138Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "SpaceX gets FCC approval to deploy 1 million satellites for its AI orbital data center",
-          "url": "https://www.engadget.com/2329071/spacex-gets-fcc-approval-to-deploy-1-million-satellites-for-its-ai-orbital-data-center/",
-          "publishedAt": "2026-11-26T11:01:32.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "infrastructure",
-        "regulation"
-      ]
     }
   ],
-  "totalCount": 76,
+  "totalCount": 74,
   "hasMore": true
 }
