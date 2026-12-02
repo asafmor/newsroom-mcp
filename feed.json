@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:36:49.189Z",
+  "generatedAt": "2026-12-02T10:38:42.844Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -998,6 +998,49 @@
       ],
       "tags": [
         "enterprise-adoption"
+      ]
+    },
+    {
+      "id": "06305ada-a891-4af6-9787-c4cc9bdea983",
+      "title": "Google ships Modern Web Guidance 1.0, 203 guides that lift coding agents' web-code pass rate to 86%",
+      "summary": "Google released Modern Web Guidance 1.0, a set of 203 searchable guides that coding agents can consult when writing web code.\n\n- Google says AI-written web code passed 86% of checks with the guidance, up from 52% without it\n- Agents look up the relevant guides locally instead of loading them all at once, and can work offline once the guides are cached\n- Its browser-support advice tells agents to add fallbacks where newer web features aren't widely supported",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-02T10:38:36.875Z",
+      "lastMeaningfulUpdateAt": "2026-12-02T10:38:36.875Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Official Modern Web Guidance 1.0 Ships With 203 Coding Agent Guides",
+          "url": "https://www.geeky-gadgets.com/modern-web-guidance-ai-coding/",
+          "publishedAt": "2026-12-02T09:14:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
+      ]
+    },
+    {
+      "id": "346f2a19-da48-4d63-b36a-3f32bbfa94bc",
+      "title": "Microsoft and UC Berkeley's TokenEconomizer plugin cuts coding agent costs by up to 31%",
+      "summary": "Microsoft and UC Berkeley released TokenEconomizer, an open-source plugin that aims to make AI coding agents cheaper by learning from their repeated sessions.\n\n- Reported coding costs fell 18.4-30.9% in testing\n- It targets repeated work, such as an agent rediscovering repository details or getting stuck on the same mistakes\n- Task success did not improve in every configuration, so the savings don't always come with better results",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-02T10:38:34.128Z",
+      "lastMeaningfulUpdateAt": "2026-12-02T10:38:34.128Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Lower AI Coding Costs with Microsoft’s TokenEconomizer Plugin",
+          "url": "https://www.geeky-gadgets.com/tokeneconomizer-coding-agent-costs/",
+          "publishedAt": "2026-12-02T10:17:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "research",
+        "open-source"
       ]
     },
     {
@@ -2102,46 +2145,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "44077b20-43ec-42a4-a271-cf5c15425da1",
-      "title": "IBM Research on tuning its CUGA agent harness through configuration, lessons from VAKRA",
-      "summary": "On the Hugging Face blog, IBM Research describes what VAKRA taught it about engineering its CUGA agent harness through configuration. The feed carried no further details.",
-      "importanceScore": 0.15,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-12-01T16:26:43.197Z",
-      "lastMeaningfulUpdateAt": "2026-12-01T16:26:43.197Z",
-      "sources": [
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-          "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-          "publishedAt": "2026-12-01T15:50:26.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "12610ddb-76ce-408b-ad26-efdf600581eb",
-      "title": "Pairing Gemini tool retrieval with code mode cut an agent's input tokens from ~564K to ~30K in a demo",
-      "summary": "In a demo on a made-up company dataset, an agent counting support tickets used about 30,000 input tokens instead of about 564,000 by combining Gemini's tool retrieval (function discovery) with code mode, which computes the counts without feeding every record back to the model. Geeky Gadgets reports this via the Prompt Engineering channel.",
-      "importanceScore": 0.15,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-12-01T14:24:51.053Z",
-      "lastMeaningfulUpdateAt": "2026-12-01T14:24:51.053Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Combine Gemini Tool Retrieval and Code Mode to Cut Input Token Use",
-          "url": "https://www.geeky-gadgets.com/gemini-api-code-mode-tokens/",
-          "publishedAt": "2026-12-01T13:17:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 73,
+  "totalCount": 72,
   "hasMore": true
 }
