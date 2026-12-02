@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:35:17.151Z",
+  "generatedAt": "2026-12-02T08:36:49.189Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -672,6 +672,27 @@
       "tags": [
         "model-release",
         "open-source"
+      ]
+    },
+    {
+      "id": "2e192c6c-0029-4c6c-861e-6fb073c8c5b4",
+      "title": "Israeli man indicted after Claude's safety system flagged his alleged plan to murder his wife",
+      "summary": "A 41-year-old man in northern Israel has been indicted for allegedly using Claude to plan his wife's murder. A safety alert from Anthropic's Claude reportedly reached an international law enforcement agency and then Israel Police, leading to his arrest.",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-02T08:36:40.966Z",
+      "lastMeaningfulUpdateAt": "2026-12-02T08:36:40.966Z",
+      "sources": [
+        {
+          "providerName": "Mashable AI",
+          "title": "Man Allegedly Uses Claude AI to Plan Wife’s Murder, Chatbot’s Safety System Alerts Police",
+          "url": "https://in.mashable.com/tech/116801/man-allegedly-uses-claude-ai-to-plan-wifes-murder-chatbots-safety-system-alerts-police",
+          "publishedAt": "2026-12-02T06:41:30.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
       ]
     },
     {
@@ -2119,28 +2140,6 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "e8a86af3-e7d3-479f-9f66-c80c804b73fe",
-      "title": "METR researcher Nikola Jurkovic publicly warns \"2027 could be worse than Covid,\" urging families to prepare",
-      "summary": "METR researcher Nikola Jurkovic published an open letter on X saying years of private worry about AI risks have led him to speak out publicly, warning that 2027 could be worse than Covid and advising families to prepare.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-11-27T07:12:44.325Z",
-      "lastMeaningfulUpdateAt": "2026-11-27T07:12:44.325Z",
-      "sources": [
-        {
-          "providerName": "Mashable AI",
-          "title": "'2027 Could Be Worse Than Covid': AI Expert Issues Warning, Advises Families To Prepare",
-          "url": "https://in.mashable.com/tech/116632/2027-could-be-worse-than-covid-ai-expert-issues-warning-advises-families-to-prepare",
-          "publishedAt": "2026-11-27T07:09:22.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety",
-        "opinion"
-      ]
     }
   ],
   "totalCount": 73,
