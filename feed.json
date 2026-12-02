@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:31:33.449Z",
+  "generatedAt": "2026-12-02T00:32:37.649Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -604,6 +604,48 @@
           "url": "https://gizmodo.com/the-biggest-questions-jensen-huang-will-face-in-congress-this-week-2000847071",
           "publishedAt": "2026-12-01T14:19:45.000Z",
           "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "5508024d-5b35-4dcb-a8f1-bb0063babac9",
+      "title": "Export-banned Nvidia chips keep turning up in China, and Marco Rubio now wants a diversion probe",
+      "summary": "Evidence keeps mounting that export controls failed to keep Nvidia's top chips out of Chinese AI labs, and the issue has drawn a call for an official probe.\n\n- New: Marco Rubio wants a probe into whether Nvidia chips were diverted to China (Gizmodo)\n- New research reported by TechCrunch finds China's most advanced AI models were trained on export-banned Nvidia chips\n- A Bloomberg investigation mapped a network of Chinese AI companies using smuggled Nvidia chips, with Alice Huang at its center\n- Nvidia's advanced AI chips have turned up at the Yangtze River Delta Project, a Chinese data center with ties to Megaspeed and Alice Huang, Gizmodo reports",
+      "importanceScore": 0.75,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-11-13T14:55:39.582Z",
+      "lastMeaningfulUpdateAt": "2026-12-02T00:32:29.905Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Bloomberg details web of Chinese AI companies with smuggled NVIDIA chips linked to Alice Huang",
+          "url": "https://www.engadget.com/2315710/bloomberg-details-web-of-chinese-ai-companies-with-smuggled-nvidia-chips-linked-to-alice-huang/",
+          "publishedAt": "2026-11-13T12:58:10.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "TechCrunch AI",
+          "title": "Export-banned Nvidia chips are behind China’s most powerful AI models—uh oh, Jensen!",
+          "url": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/",
+          "publishedAt": "2026-11-13T18:40:30.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Nvidia’s advanced AI chips being used at Chinese data center tied to Alice Huang",
+          "url": "https://gizmodo.com/nvidias-advanced-ai-chips-being-used-at-chinese-data-center-tied-to-alice-huang-2000846169",
+          "publishedAt": "2026-11-27T13:02:55.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Marco Rubio Wants a Probe into Whether Nvidia Chips Got Diverted to China",
+          "url": "https://gizmodo.com/marco-rubio-wants-a-probe-into-whether-nvidia-chips-got-diverted-to-china-2000847635",
+          "publishedAt": "2026-12-01T22:51:16.000Z",
+          "contribution": "meaningful-update"
         }
       ],
       "tags": [
@@ -1263,41 +1305,6 @@
       ],
       "tags": [
         "model-release"
-      ]
-    },
-    {
-      "id": "5508024d-5b35-4dcb-a8f1-bb0063babac9",
-      "title": "Export-banned Nvidia chips power China's top AI models, and now turn up at a data center tied to Alice Huang",
-      "summary": "Evidence keeps mounting that export controls failed to keep Nvidia's top chips out of Chinese AI labs.\n\n- New research reported by TechCrunch finds China's most advanced AI models were trained on export-banned Nvidia chips\n- A Bloomberg investigation mapped a network of Chinese AI companies using smuggled Nvidia chips, with Alice Huang at its center\n- Nvidia's advanced AI chips have now turned up at the Yangtze River Delta Project, a Chinese data center with ties to Megaspeed and Alice Huang, Gizmodo reports",
-      "importanceScore": 0.7,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-11-13T14:55:39.582Z",
-      "lastMeaningfulUpdateAt": "2026-11-27T13:19:57.137Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "Bloomberg details web of Chinese AI companies with smuggled NVIDIA chips linked to Alice Huang",
-          "url": "https://www.engadget.com/2315710/bloomberg-details-web-of-chinese-ai-companies-with-smuggled-nvidia-chips-linked-to-alice-huang/",
-          "publishedAt": "2026-11-13T12:58:10.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "TechCrunch AI",
-          "title": "Export-banned Nvidia chips are behind China’s most powerful AI models—uh oh, Jensen!",
-          "url": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/",
-          "publishedAt": "2026-11-13T18:40:30.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Nvidia’s advanced AI chips being used at Chinese data center tied to Alice Huang",
-          "url": "https://gizmodo.com/nvidias-advanced-ai-chips-being-used-at-chinese-data-center-tied-to-alice-huang-2000846169",
-          "publishedAt": "2026-11-27T13:02:55.000Z",
-          "contribution": "meaningful-update"
-        }
-      ],
-      "tags": [
-        "regulation"
       ]
     },
     {
