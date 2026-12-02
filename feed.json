@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:41:22.023Z",
+  "generatedAt": "2026-12-02T16:42:48.833Z",
   "stories": [
     {
       "id": "5508024d-5b35-4dcb-a8f1-bb0063babac9",
@@ -667,6 +667,48 @@
       ]
     },
     {
+      "id": "e993439e-41b4-47b0-ace9-6eed906f44aa",
+      "title": "OpenAI rolls out Dots personal agents to ChatGPT Plus subscribers worldwide",
+      "summary": "OpenAI made Dots, its proactive personal agents, available to all $20-per-month ChatGPT Plus subscribers worldwide, two weeks after it began testing them on that tier.\n\n- OpenAI pitches Dots as a proactive assistant that handles everyday tasks and works across your apps, at home and at work\n- Pro and Plus users can also start using ChatGPT's redesigned mobile app, per Engadget\n- CNET says the gap between free and paying ChatGPT users is widening, with OpenAI betting agents will persuade people to pay",
+      "importanceScore": 0.62,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-11-20T08:43:17.352Z",
+      "lastMeaningfulUpdateAt": "2026-12-02T16:42:32.544Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "OpenAI is testing Dots personal agents on its $20 per month Plus tier",
+          "url": "https://www.engadget.com/2322656/openai-is-testing-dots-personal-agents-on-its-20-per-month-plus-tier/",
+          "publishedAt": "2026-11-20T07:31:25.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "OpenAI News",
+          "title": "Bringing dots to more people in ChatGPT",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "CNET AI",
+          "title": "OpenAI Is Giving More ChatGPT Subscribers Access to Its Dots Agents",
+          "url": "https://www.cnet.com/tech/services-and-software/openai-dots-agents-expanded-access-news/",
+          "publishedAt": "2026-12-02T14:30:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "OpenAI brings its Dots personal agents to users of its $20 per month Plus tier",
+          "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
+          "publishedAt": "2026-12-02T14:30:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
+      ]
+    },
+    {
       "id": "9fd95474-7b7e-478a-b202-f02f070bd8a8",
       "title": "Amazon releases Ergo, an open-weight AI model it calls the \"most capable\" to date",
       "summary": "Amazon unveiled Ergo, an open-weight AI model it describes as the \"most capable\" to date. WIRED frames it as giving the US a homegrown open-weight model to compete with Chinese open models and with proprietary AI labs.",
@@ -908,6 +950,28 @@
       ],
       "tags": [
         "enterprise-adoption"
+      ]
+    },
+    {
+      "id": "fc054276-8699-49ec-9ef4-e7bd20646531",
+      "title": "Ai2 introduces MolmoWeb 2, an open visual web agent trained with reinforcement learning",
+      "summary": "Ai2 introduced MolmoWeb 2 on the Hugging Face blog, an open visual web agent that uses reinforcement learning to improve how it navigates websites. The feed carried no further details.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-02T16:42:41.361Z",
+      "lastMeaningfulUpdateAt": "2026-12-02T16:42:41.361Z",
+      "sources": [
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "publishedAt": "2026-12-02T15:59:23.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "open-source",
+        "research"
       ]
     },
     {
@@ -1265,6 +1329,27 @@
         }
       ],
       "tags": []
+    },
+    {
+      "id": "9d3513af-4587-4e46-96de-454210396f69",
+      "title": "ServiceNow AI takes its EVA-Bench benchmark multilingual",
+      "summary": "ServiceNow AI extended its EVA-Bench benchmark to multiple languages, arguing on the Hugging Face blog that English-only scores hide how models perform in other languages. The feed carried no further details.",
+      "importanceScore": 0.25,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-02T16:42:43.362Z",
+      "lastMeaningfulUpdateAt": "2026-12-02T16:42:43.362Z",
+      "sources": [
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "publishedAt": "2026-12-02T15:06:47.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "research"
+      ]
     },
     {
       "id": "2150fb16-c827-4644-b2a3-51d50d9a3ec9",
@@ -2088,86 +2173,8 @@
       "tags": [
         "enterprise-adoption"
       ]
-    },
-    {
-      "id": "d4ff23f0-3b81-41dc-b426-e5377e9e23a7",
-      "title": "Germany's Q.ANT is building photonic chips that run AI models with light to cut energy use",
-      "summary": "German company Q.ANT is developing a new breed of chip that uses waves of light to perform the toughest calculations in AI models, aiming to cut the energy required to run them, per WIRED.",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-11-27T07:12:42.125Z",
-      "lastMeaningfulUpdateAt": "2026-11-27T07:12:42.125Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-          "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-          "publishedAt": "2026-11-27T07:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "infrastructure"
-      ]
-    },
-    {
-      "id": "7ca04c55-0824-4b1f-bae3-a7cb87195912",
-      "title": "Hunger strike against self-improving AI takes place outside Anthropic's San Francisco headquarters",
-      "summary": "A protester opposed to self-improving AI is on day five of a hunger strike outside Anthropic's San Francisco headquarters, and several others joined them for a Thanksgiving \"non-meal\" in solidarity, Gizmodo reports. The protest comes after Anthropic said earlier this month that its recursive self-improvement alarm had been triggered.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-11-27T17:23:26.261Z",
-      "lastMeaningfulUpdateAt": "2026-11-27T17:23:26.261Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "A Hunger Strike Against Self-Improving AI Is Happening Outside of Anthropic’s San Francisco Headquarters",
-          "url": "https://gizmodo.com/a-hunger-strike-against-self-improving-ai-is-happening-outside-of-anthropics-san-francisco-headquarters-2000846188",
-          "publishedAt": "2026-11-27T16:08:49.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
-    },
-    {
-      "id": "989c0512-b7a8-4ee5-bb13-95e4fa083182",
-      "title": "AI toys stay on holiday shelves despite PIRG's warnings, as New York bans them for five years",
-      "summary": "AI toys are still on sale this holiday season, even as consumer advocates warn against them and New York has now banned them.\n\n- PIRG's annual toy report found AI toys tested this year talked candidly about fetishes and kinks, and it warns parents not to buy them\n- Governor Kathy Hochul signed a five-year ban on the sale of AI chatbot toys in New York into law\n- Plenty of AI toys remain on store shelves for holiday shopping anyway",
-      "importanceScore": 0.55,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-11-22T07:40:39.081Z",
-      "lastMeaningfulUpdateAt": "2026-11-26T06:53:38.570Z",
-      "sources": [
-        {
-          "providerName": "Mashable AI",
-          "title": "AI Toys Still 'Not Ready For Primetime'",
-          "url": "https://in.mashable.com/tech/116456/ai-toys-still-not-ready-for-primetime",
-          "publishedAt": "2026-11-20T18:26:33.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "AI Toys Are a Nightmare Before Christmas",
-          "url": "https://gizmodo.com/ai-toys-are-a-nightmare-before-christmas-2000845435",
-          "publishedAt": "2026-11-25T18:30:18.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "New York state bans AI chatbot toys for kids",
-          "url": "https://www.engadget.com/2328996/new-york-state-bans-ai-chatbot-toys-for-kids/",
-          "publishedAt": "2026-11-26T06:02:48.000Z",
-          "contribution": "meaningful-update"
-        }
-      ],
-      "tags": [
-        "safety",
-        "regulation"
-      ]
     }
   ],
-  "totalCount": 71,
+  "totalCount": 73,
   "hasMore": true
 }
