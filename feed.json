@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T22:47:25.603Z",
+  "generatedAt": "2026-12-03T00:48:51.102Z",
   "stories": [
     {
       "id": "48927e69-2b70-4ae9-bbf8-c02a8299c629",
@@ -1030,6 +1030,27 @@
       "tags": []
     },
     {
+      "id": "7ba2d4d7-9b7f-48b4-9407-bbf41c94c63c",
+      "title": "UN human rights complaint targets OpenAI's emissions, saying they could match a medium-size country's by 2030",
+      "summary": "A new human rights complaint filed with the United Nations targets OpenAI's carbon emissions, WIRED reports. It includes an estimate that OpenAI could be responsible for as much emissions as a medium-size country by 2030.",
+      "importanceScore": 0.45,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-12-03T00:48:41.028Z",
+      "lastMeaningfulUpdateAt": "2026-12-03T00:48:41.028Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+          "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "infrastructure"
+      ]
+    },
+    {
       "id": "f4f5c76c-5700-4e99-88a4-f7b0e1bdd691",
       "title": "Apple claims OpenAI stole 481 trade secrets as their dueling lawsuits escalate",
       "summary": "Apple and OpenAI's trade-secret fight is escalating in court. OpenAI countersued Apple, accusing it of stealing trade secrets to \"compete unfairly by any means available,\" and Apple has now laid out specific accusations in a court filing, claiming OpenAI stole 481 trade secrets.",
@@ -1446,6 +1467,25 @@
         "research",
         "open-source"
       ]
+    },
+    {
+      "id": "ce8b4dfd-7b6c-4616-8ab2-b7549ec02905",
+      "title": "Bernie Sanders takes aim at Big Tech over AI, saying Congress should represent \"ordinary Americans, not big tech oligarchs\"",
+      "summary": "Sen. Bernie Sanders is pushing back against the tech industry's AI ambitions, Gizmodo reports, saying lawmakers' job is \"to represent ordinary Americans, not big tech oligarchs.\"",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-03T00:48:42.928Z",
+      "lastMeaningfulUpdateAt": "2026-12-03T00:48:42.928Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Bernie Sanders Has Had Enough of This Damn AI Apocalypse",
+          "url": "https://gizmodo.com/bernie-sanders-has-had-enough-of-this-damn-ai-apocalypse-2000848284",
+          "publishedAt": "2026-12-02T22:56:21.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "378ccdd7-87fd-429b-bf69-9d0cb4cb046a",
@@ -2280,48 +2320,8 @@
       "tags": [
         "regulation"
       ]
-    },
-    {
-      "id": "b483143b-ee0d-48fa-9168-cf15c18c297a",
-      "title": "Zurich's Enact Intelligence raises $30M pre-seed, backed by Yann LeCun, to give robots a sense of touch",
-      "summary": "Zurich-based physical-AI startup Enact Intelligence closed a $30 million pre-seed round backed by Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. It is betting on tactile sensing so robots can judge how firmly to grip objects, not just recognize them. The news comes via sponsored content from the Greater Zurich Area in MIT Technology Review.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-11-30T14:04:42.291Z",
-      "lastMeaningfulUpdateAt": "2026-11-30T14:04:42.291Z",
-      "sources": [
-        {
-          "providerName": "MIT AI",
-          "title": "Greater Zurich: A frontier lab for physical AI",
-          "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-          "publishedAt": "2026-11-30T13:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "funding"
-      ]
-    },
-    {
-      "id": "3766300b-fe06-4fc7-b5c0-b8e61fb6324e",
-      "title": "Anthropic engineer: Claude Code agent sprawl drains tokens, and one customer's single-agent setup ran about twice as fast",
-      "summary": "Splitting a Claude Code job across many agents can burn through a usage allowance because each fresh agent rereads the same files, an Anthropic engineer explains, Geeky Gadgets reports. One Anthropic customer's single-agent setup ran about twice as fast, though merging agents can also break steps that previously worked.",
-      "importanceScore": 0.25,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-01T08:18:48.269Z",
-      "lastMeaningfulUpdateAt": "2026-12-01T08:18:48.269Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Anthropic Engineer Explains How to Cut Claude Code Token Drain",
-          "url": "https://www.geeky-gadgets.com/claude-code-agent-sprawl/",
-          "publishedAt": "2026-12-01T07:17:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 74,
+  "totalCount": 75,
   "hasMore": true
 }
