@@ -1,399 +1,14 @@
 {
-  "generatedAt": "2026-12-03T17:01:29.478Z",
+  "generatedAt": "2026-12-03T19:03:21.084Z",
   "stories": [
     {
-      "id": "5508024d-5b35-4dcb-a8f1-bb0063babac9",
-      "title": "Jensen Huang admits to lawmakers that Nvidia chips were diverted to China, as evidence of export-control failures mounts",
-      "summary": "Evidence keeps mounting that export controls failed to keep Nvidia's top chips out of Chinese AI labs, and Nvidia's CEO has now admitted it.\n\n- New: US lawmakers say an Nvidia lawyer \"absolutely\" contradicted Huang's testimony, ahead of his televised testimony on December 3 (Engadget)\n- Jensen Huang admitted to legislators in Washington that Nvidia chips were diverted to China (Engadget)\n- Marco Rubio wants a probe into whether Nvidia chips were diverted to China (Gizmodo)\n- New research reported by TechCrunch finds China's most advanced AI models were trained on export-banned Nvidia chips\n- A Bloomberg investigation mapped a network of Chinese AI companies using smuggled Nvidia chips, with Alice Huang at its center\n- Nvidia's advanced AI chips have turned up at the Yangtze River Delta Project, a Chinese data center with ties to Megaspeed and Alice Huang, Gizmodo reports",
-      "importanceScore": 0.82,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-11-13T14:55:39.582Z",
-      "lastMeaningfulUpdateAt": "2026-12-03T12:57:49.712Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "Bloomberg details web of Chinese AI companies with smuggled NVIDIA chips linked to Alice Huang",
-          "url": "https://www.engadget.com/2315710/bloomberg-details-web-of-chinese-ai-companies-with-smuggled-nvidia-chips-linked-to-alice-huang/",
-          "publishedAt": "2026-11-13T12:58:10.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "TechCrunch AI",
-          "title": "Export-banned Nvidia chips are behind China’s most powerful AI models—uh oh, Jensen!",
-          "url": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/",
-          "publishedAt": "2026-11-13T18:40:30.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Nvidia’s advanced AI chips being used at Chinese data center tied to Alice Huang",
-          "url": "https://gizmodo.com/nvidias-advanced-ai-chips-being-used-at-chinese-data-center-tied-to-alice-huang-2000846169",
-          "publishedAt": "2026-11-27T13:02:55.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Marco Rubio Wants a Probe into Whether Nvidia Chips Got Diverted to China",
-          "url": "https://gizmodo.com/marco-rubio-wants-a-probe-into-whether-nvidia-chips-got-diverted-to-china-2000847635",
-          "publishedAt": "2026-12-01T22:51:16.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "Jensen Huang admits NVIDIA AI chips were shipped to China",
-          "url": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
-          "publishedAt": "2026-12-02T10:44:40.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Jensen Huang’s Denials About Nvidia Chip Smuggling Come Back to Haunt Him",
-          "url": "https://gizmodo.com/jensen-huangs-denials-about-nvidia-chip-smuggling-come-back-to-haunt-him-2000847962",
-          "publishedAt": "2026-12-02T14:06:28.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "US lawmakers say NVIDIA lawyer 'absolutely' contradicted Jensen Huang's testimony",
-          "url": "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/",
-          "publishedAt": "2026-12-03T11:37:02.000Z",
-          "contribution": "meaningful-update"
-        }
-      ],
-      "tags": [
-        "regulation"
-      ]
-    },
-    {
-      "id": "48927e69-2b70-4ae9-bbf8-c02a8299c629",
-      "title": "OpenAI's GPT-6.2 Astra cracks the UK AISI's hardest cybersecurity test in five hours",
-      "summary": "OpenAI's GPT-6.2 Astra beat the UK AI Security Institute's hardest cybersecurity test in five hours, a test AISI expected to hold \"for a lot longer.\"\n\n- OpenAI launched GPT-6.2 Astra and Sol in November, saying both improve professional outputs, coding, and computer use, and run more efficiently at lower cost\n- They're available across ChatGPT Work, Codex, and the API\n- Earlier leaks claimed GPT-6.2 runs on a 10-trillion-parameter \"Bell\" model. Those claims came from YouTube channels via Geeky Gadgets and remain unconfirmed",
-      "importanceScore": 0.8,
-      "relevanceScore": 0.95,
-      "firstSeenAt": "2026-10-08T08:29:04.503Z",
-      "lastMeaningfulUpdateAt": "2026-12-02T18:44:42.880Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Rumored ChatGPT Next AI Model Could Beat GPT-6.1 Sol on Generation Times",
-          "url": "https://www.geeky-gadgets.com/openai-gpt-next-leak-news/",
-          "publishedAt": "2026-10-08T07:15:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "OpenAI May Release ChatGPT 6.2 Sol and Astra Models on Friday",
-          "url": "https://www.geeky-gadgets.com/chatgpt-sol-6/",
-          "publishedAt": "2026-11-05T09:17:00.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Leaked Bell Model May Equip ChatGPT 6.2 with 10 Trillion Parameters",
-          "url": "https://www.geeky-gadgets.com/openai-gpt-6-2-rumors/",
-          "publishedAt": "2026-11-07T11:00:00.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "OpenAI News",
-          "title": "Introducing GPT-6.2 Astra and Sol",
-          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-          "publishedAt": "2026-11-17T17:45:00.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "OpenAI GPT-6.2 Astra vs Fable 5.2: Performance Comparison",
-          "url": "https://www.geeky-gadgets.com/extra-high/",
-          "publishedAt": "2026-11-18T10:21:39.000Z",
-          "contribution": "background"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Anthropic Could Be the Real Winner in OpenAI’s Latest Model Release",
-          "url": "https://gizmodo.com/anthropic-could-be-the-real-winner-in-openais-latest-model-release-2000841822",
-          "publishedAt": "2026-11-18T18:45:44.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "CNET AI",
-          "title": "Amid AI Industry Chaos, Microsoft and OpenAI Drop New Models for Coding and Work",
-          "url": "https://www.cnet.com/tech/services-and-software/openai-chatgpt-astra-6-2-microsoft-ignite-news/",
-          "publishedAt": "2026-11-18T16:28:38.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "ChatGPT Astra 6.2 Beats Claude Fable 5.2 on Speed and Total API Cost",
-          "url": "https://www.geeky-gadgets.com/astra-6-2-vs-fable-5-2/",
-          "publishedAt": "2026-11-19T09:12:00.000Z",
-          "contribution": "background"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "New GPT-6.2 Astra Builds a Working 3D Pendulum Clock from a Sketch",
-          "url": "https://www.geeky-gadgets.com/gpt-astra/",
-          "publishedAt": "2026-11-21T15:01:47.000Z",
-          "contribution": "background"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Do GPT-6.2 Astra and Gemini 4 Neon Signal the End of Universal AI?",
-          "url": "https://www.geeky-gadgets.com/gpt-astra-2/",
-          "publishedAt": "2026-11-24T11:13:00.000Z",
-          "contribution": "background"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
-          "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
-          "publishedAt": "2026-12-02T17:28:50.000Z",
-          "contribution": "meaningful-update"
-        }
-      ],
-      "tags": [
-        "model-release",
-        "safety"
-      ]
-    },
-    {
-      "id": "1215df81-1e0d-4216-a05b-79a5bb4896e1",
-      "title": "Character.AI sells what's left of its business out of bankruptcy as state AGs fight the sale of users' chat histories",
-      "summary": "Character.AI, now in bankruptcy, has reached a deal to sell what's left of its brand and business.\n\n- New: The buyer is a little-known company called Smirks and Pangs Acquisition LLC (Engadget)\n- A coalition of 42 state attorneys general is trying to block the company from auctioning off millions of users' chat histories\n- Officials say the proposed sale would include explicit conversations with children and sensitive disclosures about users' mental health",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-11-25T20:45:59.994Z",
-      "lastMeaningfulUpdateAt": "2026-12-03T12:57:48.010Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "State AGs are trying to stop Character.AI from auctioning off users' chat histories",
-          "url": "https://www.engadget.com/2328630/state-ags-are-trying-to-stop-characterai-from-auctioning-off-users-chat-histories/",
-          "publishedAt": "2026-11-25T20:04:07.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Character.ai Wants to Sell Millions of User Chats to the Highest Bidder",
-          "url": "https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664",
-          "publishedAt": "2026-11-25T22:25:24.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "Character.AI reaches a deal to sell what's left of its brand and business",
-          "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
-          "publishedAt": "2026-12-03T12:31:32.000Z",
-          "contribution": "meaningful-update"
-        }
-      ],
-      "tags": [
-        "regulation",
-        "safety"
-      ]
-    },
-    {
-      "id": "b26f2839-b41e-4e6f-b9e5-3e737210cba5",
-      "title": "Anthropic brings Claude Managed Agents to Amazon Bedrock and on-premises deployment via AWS AI Factories",
-      "summary": "Anthropic announced two new ways to build with and deploy Claude on AWS.\n\n- Claude Managed Agents for Amazon Bedrock is in public preview, letting customers build and deploy Claude agents under the AWS governance controls they already use on Bedrock\n- Claude via AWS AI Factories lets customers run Claude models in their own data centers, on infrastructure built and operated by AWS",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-03T10:55:55.297Z",
-      "lastMeaningfulUpdateAt": "2026-12-03T10:55:55.297Z",
-      "sources": [
-        {
-          "providerName": "Claude Blog",
-          "title": "New ways to build with Claude on AWS",
-          "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
-          "publishedAt": "2026-12-02T00:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Claude Blog",
-          "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
-          "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
-          "publishedAt": "2026-12-02T00:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Claude Blog",
-          "title": "Run Claude on premises via AWS AI Factories",
-          "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
-          "publishedAt": "2026-12-02T00:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch",
-        "enterprise-adoption",
-        "infrastructure"
-      ]
-    },
-    {
-      "id": "3dc49035-8d7b-49ca-8c7e-174143707140",
-      "title": "Tech giants and US security agencies urge a shift to new encryption methods over an impending AI threat",
-      "summary": "Eight of the world's biggest tech companies, alongside US security agencies, are urging a shift to post-quantum cryptography over an impending AI threat.\n\n- Anthropic published the joint statement on the transition\n- The government has yet to explain exactly what AI companies discovered that makes the shift urgent\n- The full list of signatories and the specific standards haven't been confirmed",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-03T08:54:36.023Z",
-      "lastMeaningfulUpdateAt": "2026-12-03T08:54:36.023Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "Tech giants advise shift to new encryption methods over impending AI threat",
-          "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
-          "publishedAt": "2026-12-03T08:32:47.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Anthropic News",
-          "title": "Joint statement on transition to post-quantum cryptography",
-          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-          "publishedAt": "2026-12-02T00:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Eight of the World’s Biggest Tech Companies Just Issued a Cryptic Warning About Encryption",
-          "url": "https://gizmodo.com/eight-of-the-worlds-biggest-tech-companies-just-issued-a-cryptic-warning-about-encryption-2000848558",
-          "publishedAt": "2026-12-03T13:51:36.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
-    },
-    {
-      "id": "d5403200-dabd-41ac-b076-981df239c0c9",
-      "title": "Parents sue Google for \"strong-arming\" schools into AI, as big-city districts weigh alternatives",
-      "summary": "Parents have sued Google, accusing it of strong-arming schools into using its AI, the latest escalation of a backlash over its plan to cut off Search at schools that disable its AI tools.\n\n- Google had threatened that schools dropping its AI would lose Search too, since AI Overviews are built into Search. It later tried to walk that policy back\n- America's three largest school districts, in New York City, Los Angeles, and Chicago, are all discussing alternatives to Google\n- The Alphabet Workers Union objected to Google requiring its AI tools be bundled with Search\n- Parents and educators worry that easy, machine-generated answers are leaving kids less capable\n- NYC mayor Zohran Mamdani and former FTC chair Lina Khan accused Google of acting as an unregulated monopoly, and DuckDuckGo has been courting frustrated schools",
-      "importanceScore": 0.65,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-11-03T18:08:07.088Z",
-      "lastMeaningfulUpdateAt": "2026-12-02T18:44:44.725Z",
-      "sources": [
-        {
-          "providerName": "TechCrunch AI",
-          "title": "Google will let schools disable its AI tools, but not without sacrificing Search",
-          "url": "https://techcrunch.com/2026/11/03/google-will-let-schools-disable-its-ai-tools-but-not-without-sacrificing-search/",
-          "publishedAt": "2026-11-03T16:30:34.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "Google says students in schools that ban AI won't have access to Search",
-          "url": "https://www.engadget.com/2305432/google-says-that-students-in-schools-that-ban-ai-wont-have-access-to-search/",
-          "publishedAt": "2026-11-03T17:10:43.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Google Is Holding Its Search Engine Hostage From Schools That Don’t Want AI",
-          "url": "https://gizmodo.com/google-is-holding-its-search-engine-hostage-from-schools-that-dont-want-ai-2000834544",
-          "publishedAt": "2026-11-03T19:45:15.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "CNET AI",
-          "title": "Google Is Forcing Schools to Choose Between Its Search Engine and AI",
-          "url": "https://www.cnet.com/tech/services-and-software/google-forcing-schools-choose-between-search-engine-ai/",
-          "publishedAt": "2026-11-04T00:30:16.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "TechCrunch AI",
-          "title": "Google faces backlash for plan that would turn off Search for schools that restrict AI",
-          "url": "https://techcrunch.com/2026/11/04/google-faces-backlash-for-plan-that-would-turn-off-search-for-schools-that-restrict-ai/",
-          "publishedAt": "2026-11-04T16:17:22.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Wired AI",
-          "title": "Google Is Forcing AI Overviews in Classrooms. Schools Are Searching for a Way Out",
-          "url": "https://www.wired.com/story/google-is-forcing-ai-overviews-in-classrooms-schools-are-searching-for-a-way-out/",
-          "publishedAt": "2026-11-04T20:06:21.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "TechCrunch AI",
-          "title": "DuckDuckGo pitches itself to schools amid backlash over Google’s AI policy",
-          "url": "https://techcrunch.com/2026/11/04/duckduckgo-pitches-itself-to-schools-amid-backlash-over-googles-ai-policy/",
-          "publishedAt": "2026-11-04T19:29:52.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Google Tries to Walk Back Controversial School AI Policy Following Political Backlash",
-          "url": "https://gizmodo.com/google-tries-to-walk-back-controversial-school-ai-policy-following-political-backlash-2000834986",
-          "publishedAt": "2026-11-04T21:15:17.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "NYC, LA, and Chicago School Districts All Discussing Alternatives to AI-Pilled Google",
-          "url": "https://gizmodo.com/nyc-la-and-chicago-school-districts-all-discussing-alternatives-to-ai-pilled-google-2000842174",
-          "publishedAt": "2026-11-19T10:00:17.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "Employees call out Google over AI Search in schools",
-          "url": "https://www.engadget.com/2322304/employees-call-out-google-over-ai-search-in-schools/",
-          "publishedAt": "2026-11-19T20:00:12.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Google Employees Petition to Let Schools Use Search Without AI",
-          "url": "https://gizmodo.com/google-employees-petition-to-let-schools-use-search-without-ai-2000842549",
-          "publishedAt": "2026-11-20T03:06:47.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Parents Sue Google for Trying to ‘Strongarm’ Schools Into Using AI",
-          "url": "https://gizmodo.com/parents-sue-google-for-trying-to-strongarm-schools-into-using-ai-2000848090",
-          "publishedAt": "2026-12-02T17:40:32.000Z",
-          "contribution": "meaningful-update"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "683034a8-9f50-4ad0-a53f-4b9f67a9b694",
-      "title": "Cursor is now Grok Build, and it's working with OpenAI again",
-      "summary": "Cursor has been rebranded as Grok Build, xAI's coding agent, though it keeps the agent harness that made it popular. Gizmodo reports that OpenAI and Grok Build are compatible again, even though the two companies' CEOs don't get along.",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-11-30T22:11:44.453Z",
-      "lastMeaningfulUpdateAt": "2026-12-03T02:50:27.249Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "Cursor has been officially Grok-ified",
-          "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
-          "publishedAt": "2026-11-30T22:01:43.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "OpenAI and Grok Build (Formerly Cursor) Can Be Friends Again",
-          "url": "https://gizmodo.com/openai-and-grok-build-formerly-cursor-can-be-friends-again-2000848432",
-          "publishedAt": "2026-12-03T02:36:49.000Z",
-          "contribution": "meaningful-update"
-        }
-      ],
-      "tags": []
-    },
-    {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
-      "title": "Nvidia reinstates Jensen Huang as CEO after Trump personally intervenes, a week after his ouster",
-      "summary": "Nvidia's board unanimously reinstated Jensen Huang as CEO, a little more than a week after he resigned amid allegations of multiple affairs, including one with a woman US intelligence links to a Chinese spy plot.\n\n- New: Democrats appear to be getting boxed out of Huang's congressional briefing this week, as Nvidia expands its national security programs to get ahead of the scrutiny (Gizmodo)\n- The board had rejected calls for his return until Trump called it, and its statement cites \"input from senior levels of the United States government.\" Trump has taken credit and says pardoning Huang is \"always an option,\" and the Pentagon reportedly planned to use the Defense Production Act to force a rehire\n- In his first all-hands since returning, Huang apologized to employees, admitting he violated Nvidia's code of conduct and made \"very serious personal mistakes\" (WIRED)\n- The NYT says the woman is a Chinese Ministry of State Security recruit and a top executive at a Singapore AI cloud firm accused of illegally selling Nvidia chips to China; the relationship reportedly helped route $7.5B in chips to Chinese firms\n- WIRED's sources said the board's main problem was Huang's \"lack of candor,\" including an alleged affair with a direct report; CFO Colette Kress served as interim CEO in the meantime\n- Huang agreed to testify before Congress, Democrats opened a second investigation into Nvidia's China sales and what they call his \"scheme\" with Trump, and investors proposed a class action as the stock slid",
+      "title": "Jensen Huang admits to senators he had a relationship with an alleged Chinese spy, after Trump helped restore him as Nvidia CEO",
+      "summary": "Nvidia CEO Jensen Huang admitted to senators that he had a sexual relationship with an alleged Chinese spy, the latest turn in a scandal that briefly cost him his job.\n\n- New: Huang made the admission at his December 3 Senate hearing, where senators grilled him over misleading statements and national security concerns (Gizmodo)\n- Nvidia's board unanimously reinstated Huang a little more than a week after he resigned, once Trump called it; its statement cites \"input from senior levels of the United States government,\" and Trump says pardoning Huang is \"always an option\"\n- The NYT says the woman is a Chinese Ministry of State Security recruit and a top executive at a Singapore AI cloud firm accused of illegally selling Nvidia chips to China; the relationship reportedly helped route $7.5B in chips to Chinese firms\n- WIRED's sources said the board's main problem was Huang's \"lack of candor,\" including an alleged affair with a direct report; Huang later apologized to employees for \"very serious personal mistakes\"\n- Ahead of the hearing, Democrats said they were being boxed out of Huang's congressional briefing, as Nvidia expanded its national security programs to get ahead of the scrutiny (Gizmodo)\n- Democrats opened a second investigation into Nvidia's China sales and what they call his \"scheme\" with Trump, and investors proposed a class action as the stock slid",
       "importanceScore": 0.95,
       "relevanceScore": 0.8,
       "firstSeenAt": "2026-10-29T16:29:51.111Z",
-      "lastMeaningfulUpdateAt": "2026-12-01T00:13:40.904Z",
+      "lastMeaningfulUpdateAt": "2026-12-03T19:03:02.790Z",
       "sources": [
         {
           "providerName": "Gizmodo AI",
@@ -1003,11 +618,410 @@
           "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
           "publishedAt": "2026-12-03T10:00:00.000Z",
           "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Jensen Huang: ‘I Did Not Share Information About My Sex With Alice’",
+          "url": "https://gizmodo.com/jensen-huang-i-did-not-share-information-about-my-sex-with-alice-2000848673",
+          "publishedAt": "2026-12-03T18:05:06.000Z",
+          "contribution": "meaningful-update"
         }
       ],
       "tags": [
         "regulation"
       ]
+    },
+    {
+      "id": "5508024d-5b35-4dcb-a8f1-bb0063babac9",
+      "title": "Senators grill Jensen Huang over Nvidia chip smuggling to China, as evidence of export-control failures mounts",
+      "summary": "Evidence keeps mounting that export controls failed to keep Nvidia's top chips out of Chinese AI labs, and senators have now questioned Nvidia's CEO about it directly.\n\n- New: At his December 3 Senate hearing, senators pressed Huang on how Nvidia prevents smuggling of its AI chips; he told them he \"did not believe\" Alice Huang was a Chinese spy (CNET)\n- Huang had already admitted to legislators that Nvidia chips were diverted to China, and lawmakers say an Nvidia lawyer \"absolutely\" contradicted his testimony (Engadget)\n- Marco Rubio wants a probe into whether Nvidia chips were diverted to China (Gizmodo)\n- New research reported by TechCrunch finds China's most advanced AI models were trained on export-banned Nvidia chips\n- A Bloomberg investigation mapped a network of Chinese AI companies using smuggled Nvidia chips, with Alice Huang at its center\n- Nvidia's advanced AI chips have turned up at the Yangtze River Delta Project, a Chinese data center with ties to Megaspeed and Alice Huang (Gizmodo)",
+      "importanceScore": 0.85,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-11-13T14:55:39.582Z",
+      "lastMeaningfulUpdateAt": "2026-12-03T19:03:00.966Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Bloomberg details web of Chinese AI companies with smuggled NVIDIA chips linked to Alice Huang",
+          "url": "https://www.engadget.com/2315710/bloomberg-details-web-of-chinese-ai-companies-with-smuggled-nvidia-chips-linked-to-alice-huang/",
+          "publishedAt": "2026-11-13T12:58:10.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "TechCrunch AI",
+          "title": "Export-banned Nvidia chips are behind China’s most powerful AI models—uh oh, Jensen!",
+          "url": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/",
+          "publishedAt": "2026-11-13T18:40:30.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Nvidia’s advanced AI chips being used at Chinese data center tied to Alice Huang",
+          "url": "https://gizmodo.com/nvidias-advanced-ai-chips-being-used-at-chinese-data-center-tied-to-alice-huang-2000846169",
+          "publishedAt": "2026-11-27T13:02:55.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Marco Rubio Wants a Probe into Whether Nvidia Chips Got Diverted to China",
+          "url": "https://gizmodo.com/marco-rubio-wants-a-probe-into-whether-nvidia-chips-got-diverted-to-china-2000847635",
+          "publishedAt": "2026-12-01T22:51:16.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "Jensen Huang admits NVIDIA AI chips were shipped to China",
+          "url": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
+          "publishedAt": "2026-12-02T10:44:40.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Jensen Huang’s Denials About Nvidia Chip Smuggling Come Back to Haunt Him",
+          "url": "https://gizmodo.com/jensen-huangs-denials-about-nvidia-chip-smuggling-come-back-to-haunt-him-2000847962",
+          "publishedAt": "2026-12-02T14:06:28.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "US lawmakers say NVIDIA lawyer 'absolutely' contradicted Jensen Huang's testimony",
+          "url": "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/",
+          "publishedAt": "2026-12-03T11:37:02.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "CNET AI",
+          "title": "Jensen Huang to US Senate: ‘I Did Not Believe She Was a Chinese Spy’",
+          "url": "https://www.cnet.com/tech/services-and-software/nvidia-jensen-huang-senate-hearing-export-controls-2026-news/",
+          "publishedAt": "2026-12-03T15:23:20.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "48927e69-2b70-4ae9-bbf8-c02a8299c629",
+      "title": "OpenAI's GPT-6.2 Astra cracks the UK AISI's hardest cybersecurity test in five hours",
+      "summary": "OpenAI's GPT-6.2 Astra beat the UK AI Security Institute's hardest cybersecurity test in five hours, a test AISI expected to hold \"for a lot longer.\"\n\n- OpenAI launched GPT-6.2 Astra and Sol in November, saying both improve professional outputs, coding, and computer use, and run more efficiently at lower cost\n- They're available across ChatGPT Work, Codex, and the API\n- Earlier leaks claimed GPT-6.2 runs on a 10-trillion-parameter \"Bell\" model. Those claims came from YouTube channels via Geeky Gadgets and remain unconfirmed",
+      "importanceScore": 0.8,
+      "relevanceScore": 0.95,
+      "firstSeenAt": "2026-10-08T08:29:04.503Z",
+      "lastMeaningfulUpdateAt": "2026-12-02T18:44:42.880Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Rumored ChatGPT Next AI Model Could Beat GPT-6.1 Sol on Generation Times",
+          "url": "https://www.geeky-gadgets.com/openai-gpt-next-leak-news/",
+          "publishedAt": "2026-10-08T07:15:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "OpenAI May Release ChatGPT 6.2 Sol and Astra Models on Friday",
+          "url": "https://www.geeky-gadgets.com/chatgpt-sol-6/",
+          "publishedAt": "2026-11-05T09:17:00.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Leaked Bell Model May Equip ChatGPT 6.2 with 10 Trillion Parameters",
+          "url": "https://www.geeky-gadgets.com/openai-gpt-6-2-rumors/",
+          "publishedAt": "2026-11-07T11:00:00.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "OpenAI News",
+          "title": "Introducing GPT-6.2 Astra and Sol",
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+          "publishedAt": "2026-11-17T17:45:00.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "OpenAI GPT-6.2 Astra vs Fable 5.2: Performance Comparison",
+          "url": "https://www.geeky-gadgets.com/extra-high/",
+          "publishedAt": "2026-11-18T10:21:39.000Z",
+          "contribution": "background"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Anthropic Could Be the Real Winner in OpenAI’s Latest Model Release",
+          "url": "https://gizmodo.com/anthropic-could-be-the-real-winner-in-openais-latest-model-release-2000841822",
+          "publishedAt": "2026-11-18T18:45:44.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "CNET AI",
+          "title": "Amid AI Industry Chaos, Microsoft and OpenAI Drop New Models for Coding and Work",
+          "url": "https://www.cnet.com/tech/services-and-software/openai-chatgpt-astra-6-2-microsoft-ignite-news/",
+          "publishedAt": "2026-11-18T16:28:38.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "ChatGPT Astra 6.2 Beats Claude Fable 5.2 on Speed and Total API Cost",
+          "url": "https://www.geeky-gadgets.com/astra-6-2-vs-fable-5-2/",
+          "publishedAt": "2026-11-19T09:12:00.000Z",
+          "contribution": "background"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "New GPT-6.2 Astra Builds a Working 3D Pendulum Clock from a Sketch",
+          "url": "https://www.geeky-gadgets.com/gpt-astra/",
+          "publishedAt": "2026-11-21T15:01:47.000Z",
+          "contribution": "background"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Do GPT-6.2 Astra and Gemini 4 Neon Signal the End of Universal AI?",
+          "url": "https://www.geeky-gadgets.com/gpt-astra-2/",
+          "publishedAt": "2026-11-24T11:13:00.000Z",
+          "contribution": "background"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
+          "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
+          "publishedAt": "2026-12-02T17:28:50.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "model-release",
+        "safety"
+      ]
+    },
+    {
+      "id": "1215df81-1e0d-4216-a05b-79a5bb4896e1",
+      "title": "Character.AI sells what's left of its business out of bankruptcy as state AGs fight the sale of users' chat histories",
+      "summary": "Character.AI, now in bankruptcy, has reached a deal to sell what's left of its brand and business.\n\n- New: The buyer is a little-known company called Smirks and Pangs Acquisition LLC (Engadget)\n- A coalition of 42 state attorneys general is trying to block the company from auctioning off millions of users' chat histories\n- Officials say the proposed sale would include explicit conversations with children and sensitive disclosures about users' mental health",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-11-25T20:45:59.994Z",
+      "lastMeaningfulUpdateAt": "2026-12-03T12:57:48.010Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "State AGs are trying to stop Character.AI from auctioning off users' chat histories",
+          "url": "https://www.engadget.com/2328630/state-ags-are-trying-to-stop-characterai-from-auctioning-off-users-chat-histories/",
+          "publishedAt": "2026-11-25T20:04:07.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Character.ai Wants to Sell Millions of User Chats to the Highest Bidder",
+          "url": "https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664",
+          "publishedAt": "2026-11-25T22:25:24.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "Character.AI reaches a deal to sell what's left of its brand and business",
+          "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
+          "publishedAt": "2026-12-03T12:31:32.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "regulation",
+        "safety"
+      ]
+    },
+    {
+      "id": "b26f2839-b41e-4e6f-b9e5-3e737210cba5",
+      "title": "Anthropic brings Claude Managed Agents to Amazon Bedrock and on-premises deployment via AWS AI Factories",
+      "summary": "Anthropic announced two new ways to build with and deploy Claude on AWS.\n\n- Claude Managed Agents for Amazon Bedrock is in public preview, letting customers build and deploy Claude agents under the AWS governance controls they already use on Bedrock\n- Claude via AWS AI Factories lets customers run Claude models in their own data centers, on infrastructure built and operated by AWS",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-03T10:55:55.297Z",
+      "lastMeaningfulUpdateAt": "2026-12-03T10:55:55.297Z",
+      "sources": [
+        {
+          "providerName": "Claude Blog",
+          "title": "New ways to build with Claude on AWS",
+          "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Claude Blog",
+          "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+          "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Claude Blog",
+          "title": "Run Claude on premises via AWS AI Factories",
+          "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch",
+        "enterprise-adoption",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "3dc49035-8d7b-49ca-8c7e-174143707140",
+      "title": "Tech giants and US security agencies urge a shift to new encryption methods over an impending AI threat",
+      "summary": "Eight of the world's biggest tech companies, alongside US security agencies, are urging a shift to post-quantum cryptography over an impending AI threat.\n\n- Anthropic published the joint statement on the transition\n- The government has yet to explain exactly what AI companies discovered that makes the shift urgent\n- The full list of signatories and the specific standards haven't been confirmed",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-03T08:54:36.023Z",
+      "lastMeaningfulUpdateAt": "2026-12-03T08:54:36.023Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Tech giants advise shift to new encryption methods over impending AI threat",
+          "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+          "publishedAt": "2026-12-03T08:32:47.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Anthropic News",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Eight of the World’s Biggest Tech Companies Just Issued a Cryptic Warning About Encryption",
+          "url": "https://gizmodo.com/eight-of-the-worlds-biggest-tech-companies-just-issued-a-cryptic-warning-about-encryption-2000848558",
+          "publishedAt": "2026-12-03T13:51:36.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "d5403200-dabd-41ac-b076-981df239c0c9",
+      "title": "Parents sue Google for \"strong-arming\" schools into AI, as big-city districts weigh alternatives",
+      "summary": "Parents have sued Google, accusing it of strong-arming schools into using its AI, the latest escalation of a backlash over its plan to cut off Search at schools that disable its AI tools.\n\n- Google had threatened that schools dropping its AI would lose Search too, since AI Overviews are built into Search. It later tried to walk that policy back\n- America's three largest school districts, in New York City, Los Angeles, and Chicago, are all discussing alternatives to Google\n- The Alphabet Workers Union objected to Google requiring its AI tools be bundled with Search\n- Parents and educators worry that easy, machine-generated answers are leaving kids less capable\n- NYC mayor Zohran Mamdani and former FTC chair Lina Khan accused Google of acting as an unregulated monopoly, and DuckDuckGo has been courting frustrated schools",
+      "importanceScore": 0.65,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-11-03T18:08:07.088Z",
+      "lastMeaningfulUpdateAt": "2026-12-02T18:44:44.725Z",
+      "sources": [
+        {
+          "providerName": "TechCrunch AI",
+          "title": "Google will let schools disable its AI tools, but not without sacrificing Search",
+          "url": "https://techcrunch.com/2026/11/03/google-will-let-schools-disable-its-ai-tools-but-not-without-sacrificing-search/",
+          "publishedAt": "2026-11-03T16:30:34.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "Google says students in schools that ban AI won't have access to Search",
+          "url": "https://www.engadget.com/2305432/google-says-that-students-in-schools-that-ban-ai-wont-have-access-to-search/",
+          "publishedAt": "2026-11-03T17:10:43.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Google Is Holding Its Search Engine Hostage From Schools That Don’t Want AI",
+          "url": "https://gizmodo.com/google-is-holding-its-search-engine-hostage-from-schools-that-dont-want-ai-2000834544",
+          "publishedAt": "2026-11-03T19:45:15.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "CNET AI",
+          "title": "Google Is Forcing Schools to Choose Between Its Search Engine and AI",
+          "url": "https://www.cnet.com/tech/services-and-software/google-forcing-schools-choose-between-search-engine-ai/",
+          "publishedAt": "2026-11-04T00:30:16.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "TechCrunch AI",
+          "title": "Google faces backlash for plan that would turn off Search for schools that restrict AI",
+          "url": "https://techcrunch.com/2026/11/04/google-faces-backlash-for-plan-that-would-turn-off-search-for-schools-that-restrict-ai/",
+          "publishedAt": "2026-11-04T16:17:22.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Wired AI",
+          "title": "Google Is Forcing AI Overviews in Classrooms. Schools Are Searching for a Way Out",
+          "url": "https://www.wired.com/story/google-is-forcing-ai-overviews-in-classrooms-schools-are-searching-for-a-way-out/",
+          "publishedAt": "2026-11-04T20:06:21.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "TechCrunch AI",
+          "title": "DuckDuckGo pitches itself to schools amid backlash over Google’s AI policy",
+          "url": "https://techcrunch.com/2026/11/04/duckduckgo-pitches-itself-to-schools-amid-backlash-over-googles-ai-policy/",
+          "publishedAt": "2026-11-04T19:29:52.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Google Tries to Walk Back Controversial School AI Policy Following Political Backlash",
+          "url": "https://gizmodo.com/google-tries-to-walk-back-controversial-school-ai-policy-following-political-backlash-2000834986",
+          "publishedAt": "2026-11-04T21:15:17.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "NYC, LA, and Chicago School Districts All Discussing Alternatives to AI-Pilled Google",
+          "url": "https://gizmodo.com/nyc-la-and-chicago-school-districts-all-discussing-alternatives-to-ai-pilled-google-2000842174",
+          "publishedAt": "2026-11-19T10:00:17.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "Employees call out Google over AI Search in schools",
+          "url": "https://www.engadget.com/2322304/employees-call-out-google-over-ai-search-in-schools/",
+          "publishedAt": "2026-11-19T20:00:12.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Google Employees Petition to Let Schools Use Search Without AI",
+          "url": "https://gizmodo.com/google-employees-petition-to-let-schools-use-search-without-ai-2000842549",
+          "publishedAt": "2026-11-20T03:06:47.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Parents Sue Google for Trying to ‘Strongarm’ Schools Into Using AI",
+          "url": "https://gizmodo.com/parents-sue-google-for-trying-to-strongarm-schools-into-using-ai-2000848090",
+          "publishedAt": "2026-12-02T17:40:32.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "683034a8-9f50-4ad0-a53f-4b9f67a9b694",
+      "title": "Cursor is now Grok Build, and it's working with OpenAI again",
+      "summary": "Cursor has been rebranded as Grok Build, xAI's coding agent, though it keeps the agent harness that made it popular. Gizmodo reports that OpenAI and Grok Build are compatible again, even though the two companies' CEOs don't get along.",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-11-30T22:11:44.453Z",
+      "lastMeaningfulUpdateAt": "2026-12-03T02:50:27.249Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Cursor has been officially Grok-ified",
+          "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
+          "publishedAt": "2026-11-30T22:01:43.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "OpenAI and Grok Build (Formerly Cursor) Can Be Friends Again",
+          "url": "https://gizmodo.com/openai-and-grok-build-formerly-cursor-can-be-friends-again-2000848432",
+          "publishedAt": "2026-12-03T02:36:49.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "1a887af3-ac04-4903-ae54-bcab03ced87b",
@@ -1095,11 +1109,40 @@
           "url": "https://www.geeky-gadgets.com/amazon-ergo-code-generation-test/",
           "publishedAt": "2026-12-03T10:17:00.000Z",
           "contribution": "supporting"
+        },
+        {
+          "providerName": "CNET AI",
+          "title": "Amazon Enters the Race for Open-Weight AI Models With Ergo",
+          "url": "https://www.cnet.com/tech/services-and-software/amazon-ai-open-weight-ergo/",
+          "publishedAt": "2026-12-03T14:14:00.000Z",
+          "contribution": "supporting"
         }
       ],
       "tags": [
         "model-release",
         "open-source"
+      ]
+    },
+    {
+      "id": "239222d4-9558-4dfe-9e2e-7bd566567cd4",
+      "title": "Mistral releases an AI model built to simulate car crashes",
+      "summary": "Mistral's latest AI model is built to simulate car crashes, and the French AI company is releasing an interactive app that engineers can test-drive now (CNET).",
+      "importanceScore": 0.45,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-03T19:03:06.206Z",
+      "lastMeaningfulUpdateAt": "2026-12-03T19:03:06.206Z",
+      "sources": [
+        {
+          "providerName": "CNET AI",
+          "title": "Mistral’s Latest AI Model Is Built to Simulate Car Crashes",
+          "url": "https://www.cnet.com/tech/services-and-software/mistral-ai-car-crash-simulation-model/",
+          "publishedAt": "2026-12-03T14:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "model-release",
+        "product-launch"
       ]
     },
     {
@@ -1964,27 +2007,6 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "9d3513af-4587-4e46-96de-454210396f69",
-      "title": "ServiceNow AI takes its EVA-Bench benchmark multilingual",
-      "summary": "ServiceNow AI extended its EVA-Bench benchmark to multiple languages, arguing on the Hugging Face blog that English-only scores hide how models perform in other languages. The feed carried no further details.",
-      "importanceScore": 0.25,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-02T16:42:43.362Z",
-      "lastMeaningfulUpdateAt": "2026-12-02T16:42:43.362Z",
-      "sources": [
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-          "publishedAt": "2026-12-02T15:06:47.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "research"
-      ]
     }
   ],
   "totalCount": 78,
