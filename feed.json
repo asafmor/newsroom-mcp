@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:58:05.229Z",
+  "generatedAt": "2026-12-03T15:00:11.904Z",
   "stories": [
     {
       "id": "5508024d-5b35-4dcb-a8f1-bb0063babac9",
@@ -232,7 +232,7 @@
     {
       "id": "3dc49035-8d7b-49ca-8c7e-174143707140",
       "title": "Tech giants and US security agencies urge a shift to new encryption methods over an impending AI threat",
-      "summary": "Tech companies and US security agencies are urging a move to new encryption methods ahead of an impending AI threat, Engadget reports. Anthropic has published the joint statement, which calls for a transition to post-quantum cryptography. The other signatories and the specific standards haven't been confirmed yet.",
+      "summary": "Eight of the world's biggest tech companies, alongside US security agencies, are urging a shift to post-quantum cryptography over an impending AI threat.\n\n- Anthropic published the joint statement on the transition\n- The government has yet to explain exactly what AI companies discovered that makes the shift urgent\n- The full list of signatories and the specific standards haven't been confirmed",
       "importanceScore": 0.6,
       "relevanceScore": 0.7,
       "firstSeenAt": "2026-12-03T08:54:36.023Z",
@@ -250,6 +250,13 @@
           "title": "Joint statement on transition to post-quantum cryptography",
           "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
           "publishedAt": "2026-12-02T00:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Eight of the World’s Biggest Tech Companies Just Issued a Cryptic Warning About Encryption",
+          "url": "https://gizmodo.com/eight-of-the-worlds-biggest-tech-companies-just-issued-a-cryptic-warning-about-encryption-2000848558",
+          "publishedAt": "2026-12-03T13:51:36.000Z",
           "contribution": "supporting"
         }
       ],
@@ -1074,6 +1081,27 @@
       ]
     },
     {
+      "id": "c587f342-b9e1-433b-9fa4-6d5a34fa4aae",
+      "title": "Intuit and OpenAI build NightFalcon to automate security investigations",
+      "summary": "Intuit and OpenAI have built NightFalcon, a security system that pairs Intuit's business context with OpenAI's cyber capabilities to automate investigations and guide remediation across complex workflows, according to an OpenAI customer story.",
+      "importanceScore": 0.45,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-03T15:00:01.366Z",
+      "lastMeaningfulUpdateAt": "2026-12-03T15:00:01.366Z",
+      "sources": [
+        {
+          "providerName": "OpenAI News",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "publishedAt": "2026-12-03T14:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "enterprise-adoption"
+      ]
+    },
+    {
       "id": "2e192c6c-0029-4c6c-861e-6fb073c8c5b4",
       "title": "Israeli man indicted after Claude's safety system flagged his alleged plan to murder his wife",
       "summary": "A 41-year-old man in northern Israel has been indicted for allegedly using Claude to plan his wife's murder. A safety alert from Anthropic's Claude reportedly reached an international law enforcement agency and then Israel Police, leading to his arrest.",
@@ -1542,6 +1570,25 @@
       ]
     },
     {
+      "id": "1b671c17-8414-423a-a808-0a22c01d438d",
+      "title": "Claude Code logs show reused context is 96% of tokens but 40% of cost, and idle sessions keep spending",
+      "summary": "A week of Claude Code logs from creator Nate Herk's channel shows where its token spend goes, Geeky Gadgets reports.\n\n- 96% of tokens were reused context, but those reads made up 40% of the cost at API prices\n- Claude Code can keep spending a usage allowance on background activity while the user is idle\n- Model choice and ever-growing conversations add further cost",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-03T15:00:03.810Z",
+      "lastMeaningfulUpdateAt": "2026-12-03T15:00:03.810Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Anthropic Developer Explains How to Cut Claude Code Token Costs",
+          "url": "https://www.geeky-gadgets.com/claude-code-session-limits-fixes/",
+          "publishedAt": "2026-12-03T14:17:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "07a718aa-6998-4593-a141-e26f05c426d0",
       "title": "Perplexity hit with class action lawsuit over Comet browser's privacy lapse",
       "summary": "Perplexity faces a class action lawsuit over its AI browser Comet. The suit centers on whether Comet's Browsing History Access Setting toggle actually worked as promised.",
@@ -1935,50 +1982,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "1a5902b9-1983-415f-8e6b-aad971b2a966",
-      "title": "Claude's advisor setup lets a smaller model call a larger one for help, cutting agentic task costs",
-      "summary": "Anthropic's advisor configuration for Claude lets a smaller model such as Sonnet do the work and consult a larger one such as Opus only when needed. Anthropic reports an 11.9% lower cost per agentic task for the Sonnet-with-Opus pairing; developers can cap advisor calls, and each model's work is billed at its own rates.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-11-30T10:00:47.070Z",
-      "lastMeaningfulUpdateAt": "2026-11-30T10:00:47.070Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "New Claude Advisor Tool Lets Small AI Ask Larger Models for Help",
-          "url": "https://www.geeky-gadgets.com/anthropic-claude-advisor-mode-costs/",
-          "publishedAt": "2026-11-30T09:13:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
-    },
-    {
-      "id": "2cfa05f4-789c-45d2-9c6a-02bab3d9036c",
-      "title": "YouTube leans on generative AI to build more personal year-end recaps",
-      "summary": "YouTube's developers relied heavily on AI to turn huge datasets, such as patterns in a user's viewing history, into narratives for this year's personalized recaps, while trying to keep the result from feeling creepy, WIRED reports.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-12-01T14:24:48.811Z",
-      "lastMeaningfulUpdateAt": "2026-12-01T14:24:48.811Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
-          "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
-          "publishedAt": "2026-12-01T14:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
     }
   ],
-  "totalCount": 78,
+  "totalCount": 77,
   "hasMore": true
 }
