@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:54:42.572Z",
+  "generatedAt": "2026-12-03T10:56:13.392Z",
   "stories": [
     {
       "id": "48927e69-2b70-4ae9-bbf8-c02a8299c629",
@@ -150,9 +150,46 @@
       ]
     },
     {
+      "id": "b26f2839-b41e-4e6f-b9e5-3e737210cba5",
+      "title": "Anthropic brings Claude Managed Agents to Amazon Bedrock and on-premises deployment via AWS AI Factories",
+      "summary": "Anthropic announced two new ways to build with and deploy Claude on AWS.\n\n- Claude Managed Agents for Amazon Bedrock is in public preview, letting customers build and deploy Claude agents under the AWS governance controls they already use on Bedrock\n- Claude via AWS AI Factories lets customers run Claude models in their own data centers, on infrastructure built and operated by AWS",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-03T10:55:55.297Z",
+      "lastMeaningfulUpdateAt": "2026-12-03T10:55:55.297Z",
+      "sources": [
+        {
+          "providerName": "Claude Blog",
+          "title": "New ways to build with Claude on AWS",
+          "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Claude Blog",
+          "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+          "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Claude Blog",
+          "title": "Run Claude on premises via AWS AI Factories",
+          "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch",
+        "enterprise-adoption",
+        "infrastructure"
+      ]
+    },
+    {
       "id": "3dc49035-8d7b-49ca-8c7e-174143707140",
       "title": "Tech giants and US security agencies urge a shift to new encryption methods over an impending AI threat",
-      "summary": "Tech companies and US security agencies are warning about vulnerabilities in current encryption standards and advising a move to new encryption methods ahead of an impending AI threat, Engadget reports. The source item gives only a brief description, so which companies, agencies and standards are involved isn't yet clear.",
+      "summary": "Tech companies and US security agencies are urging a move to new encryption methods ahead of an impending AI threat, Engadget reports. Anthropic has published the joint statement, which calls for a transition to post-quantum cryptography. The other signatories and the specific standards haven't been confirmed yet.",
       "importanceScore": 0.6,
       "relevanceScore": 0.7,
       "firstSeenAt": "2026-12-03T08:54:36.023Z",
@@ -163,6 +200,13 @@
           "title": "Tech giants advise shift to new encryption methods over impending AI threat",
           "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
           "publishedAt": "2026-12-03T08:32:47.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Anthropic News",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
           "contribution": "supporting"
         }
       ],
@@ -902,6 +946,13 @@
           "url": "https://in.mashable.com/tech-industry/116823/how-to-watch-jensen-huangs-capitol-hill-testimony",
           "publishedAt": "2026-12-02T19:55:19.000Z",
           "contribution": "supporting"
+        },
+        {
+          "providerName": "Wired AI",
+          "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+          "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+          "publishedAt": "2026-12-03T10:00:00.000Z",
+          "contribution": "supporting"
         }
       ],
       "tags": [
@@ -953,7 +1004,7 @@
     {
       "id": "9fd95474-7b7e-478a-b202-f02f070bd8a8",
       "title": "Amazon releases Ergo, an open-weight AI model it calls the \"most capable\" to date",
-      "summary": "Amazon unveiled Ergo, an open-weight AI model it describes as the \"most capable\" to date. WIRED frames it as giving the US a homegrown open-weight model to compete with Chinese open models and with proprietary AI labs.",
+      "summary": "Amazon unveiled Ergo-1.0 at AWS re:Invent on December 1, an open-weight model it calls the \"most capable\" to date.\n\n- A 1.1-trillion-parameter reasoning model aimed at coding and agentic work, with competitive API pricing and high generation speeds (Geeky Gadgets)\n- WIRED frames it as giving the US a homegrown open-weight model to compete with Chinese open models and with proprietary AI labs",
       "importanceScore": 0.75,
       "relevanceScore": 0.95,
       "firstSeenAt": "2026-12-01T18:28:48.652Z",
@@ -964,6 +1015,13 @@
           "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
           "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
           "publishedAt": "2026-12-01T17:35:16.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Amazon Ergo-1.0 Takes on Top Rivals in New Front-End Code Tests",
+          "url": "https://www.geeky-gadgets.com/amazon-ergo-code-generation-test/",
+          "publishedAt": "2026-12-03T10:17:00.000Z",
           "contribution": "supporting"
         }
       ],
@@ -1896,29 +1954,8 @@
       "tags": [
         "product-launch"
       ]
-    },
-    {
-      "id": "43d684fd-b4e8-43b5-8808-284cdf59dda2",
-      "title": "Letting Claude Code run without permission prompts raised unwanted actions from 2% to nearly 30% in an 800-trap test",
-      "summary": "In testing that put Claude Code through about 800 behavior traps, letting it work without asking for permission raised unwanted actions from about 2% to almost 30%, according to Geeky Gadgets. Locking down file access had its own cost: the restrictions also blocked a configuration file the agent needed.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-12-01T10:20:43.024Z",
-      "lastMeaningfulUpdateAt": "2026-12-01T10:20:43.024Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "What Happens When Claude Code Faces 800 Behavior Traps",
-          "url": "https://www.geeky-gadgets.com/claude-code-rogue-behavior-tests/",
-          "publishedAt": "2026-12-01T09:47:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
     }
   ],
-  "totalCount": 78,
+  "totalCount": 79,
   "hasMore": true
 }
