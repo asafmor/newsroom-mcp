@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:00:11.904Z",
+  "generatedAt": "2026-12-03T17:01:29.478Z",
   "stories": [
     {
       "id": "5508024d-5b35-4dcb-a8f1-bb0063babac9",
@@ -1010,6 +1010,28 @@
       ]
     },
     {
+      "id": "1a887af3-ac04-4903-ae54-bcab03ced87b",
+      "title": "Ai2 releases Molmo 3, adding 3D understanding and grounding to its open vision-language model",
+      "summary": "Ai2 introduced Molmo 3 on the Hugging Face blog, a new version of its open vision-language model that adds 3D understanding and grounding. The feed carried no further details.",
+      "importanceScore": 0.5,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-03T17:01:23.063Z",
+      "lastMeaningfulUpdateAt": "2026-12-03T17:01:23.063Z",
+      "sources": [
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "publishedAt": "2026-12-03T15:55:32.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "model-release",
+        "open-source"
+      ]
+    },
+    {
       "id": "e993439e-41b4-47b0-ace9-6eed906f44aa",
       "title": "OpenAI rolls out Dots personal agents to ChatGPT Plus subscribers worldwide",
       "summary": "OpenAI made Dots, its proactive personal agents, available to all $20-per-month ChatGPT Plus subscribers worldwide, two weeks after it began testing them on that tier.\n\n- OpenAI pitches Dots as a proactive assistant that handles everyday tasks and works across your apps, at home and at work\n- Pro and Plus users can also start using ChatGPT's redesigned mobile app, per Engadget\n- CNET says the gap between free and paying ChatGPT users is widening, with OpenAI betting agents will persuade people to pay",
@@ -1963,27 +1985,8 @@
       "tags": [
         "research"
       ]
-    },
-    {
-      "id": "2150fb16-c827-4644-b2a3-51d50d9a3ec9",
-      "title": "David Fincher, Alanis Morissette, and Margaret Atwood face fan backlash over their AI use",
-      "summary": "Director David Fincher and singer Alanis Morissette have admitted to using AI, and fans who feel betrayed are reacting with hostility, WIRED reports. Margaret Atwood is also drawing anger from fans over AI.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.65,
-      "firstSeenAt": "2026-12-01T16:26:39.447Z",
-      "lastMeaningfulUpdateAt": "2026-12-01T16:26:39.447Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-          "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
-          "publishedAt": "2026-12-01T16:08:37.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 77,
+  "totalCount": 78,
   "hasMore": true
 }
