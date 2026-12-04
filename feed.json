@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T23:06:53.732Z",
+  "generatedAt": "2026-12-04T01:08:34.320Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -730,6 +730,55 @@
       ]
     },
     {
+      "id": "3dc49035-8d7b-49ca-8c7e-174143707140",
+      "title": "Tech giants and US security agencies urge a shift to new encryption methods over an impending AI threat",
+      "summary": "Eight of the world's biggest tech companies, alongside US security agencies, are urging a shift to post-quantum cryptography over an impending AI threat.\n\n- Anthropic published the joint statement on the transition, and the NSA has advised an immediate move to quantum-safe crypto\n- The NSA is now asking AI labs to stop trying to break cryptography, per Gizmodo\n- The government has yet to explain exactly what AI companies discovered that makes the shift urgent\n- The full list of signatories and the specific standards haven't been confirmed",
+      "importanceScore": 0.65,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-03T08:54:36.023Z",
+      "lastMeaningfulUpdateAt": "2026-12-04T01:08:26.507Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Tech giants advise shift to new encryption methods over impending AI threat",
+          "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+          "publishedAt": "2026-12-03T08:32:47.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Anthropic News",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Eight of the World’s Biggest Tech Companies Just Issued a Cryptic Warning About Encryption",
+          "url": "https://gizmodo.com/eight-of-the-worlds-biggest-tech-companies-just-issued-a-cryptic-warning-about-encryption-2000848558",
+          "publishedAt": "2026-12-03T13:51:36.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Ars Technica",
+          "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+          "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+          "publishedAt": "2026-12-03T19:28:02.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "NSA Asks AI Labs to Please Stop Trying to Break Cryptography",
+          "url": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817",
+          "publishedAt": "2026-12-04T00:13:33.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
+    {
       "id": "48927e69-2b70-4ae9-bbf8-c02a8299c629",
       "title": "OpenAI's GPT-6.2 Astra cracks the UK AISI's hardest cybersecurity test in five hours",
       "summary": "OpenAI's GPT-6.2 Astra beat the UK AI Security Institute's hardest cybersecurity test in five hours, a test AISI expected to hold \"for a lot longer.\"\n\n- OpenAI launched GPT-6.2 Astra and Sol in November, saying both improve professional outputs, coding, and computer use, and run more efficiently at lower cost\n- They're available across ChatGPT Work, Codex, and the API\n- Earlier leaks claimed GPT-6.2 runs on a 10-trillion-parameter \"Bell\" model. Those claims came from YouTube channels via Geeky Gadgets and remain unconfirmed",
@@ -892,48 +941,6 @@
         "product-launch",
         "enterprise-adoption",
         "infrastructure"
-      ]
-    },
-    {
-      "id": "3dc49035-8d7b-49ca-8c7e-174143707140",
-      "title": "Tech giants and US security agencies urge a shift to new encryption methods over an impending AI threat",
-      "summary": "Eight of the world's biggest tech companies, alongside US security agencies, are urging a shift to post-quantum cryptography over an impending AI threat.\n\n- Anthropic published the joint statement on the transition\n- The government has yet to explain exactly what AI companies discovered that makes the shift urgent\n- The full list of signatories and the specific standards haven't been confirmed",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-03T08:54:36.023Z",
-      "lastMeaningfulUpdateAt": "2026-12-03T08:54:36.023Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "Tech giants advise shift to new encryption methods over impending AI threat",
-          "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
-          "publishedAt": "2026-12-03T08:32:47.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Anthropic News",
-          "title": "Joint statement on transition to post-quantum cryptography",
-          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-          "publishedAt": "2026-12-02T00:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Eight of the World’s Biggest Tech Companies Just Issued a Cryptic Warning About Encryption",
-          "url": "https://gizmodo.com/eight-of-the-worlds-biggest-tech-companies-just-issued-a-cryptic-warning-about-encryption-2000848558",
-          "publishedAt": "2026-12-03T13:51:36.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Ars Technica",
-          "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-          "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-          "publishedAt": "2026-12-03T19:28:02.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
       ]
     },
     {
