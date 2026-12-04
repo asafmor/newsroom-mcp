@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:12:42.151Z",
+  "generatedAt": "2026-12-04T09:14:42.866Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -1387,6 +1387,27 @@
       ]
     },
     {
+      "id": "e1da1514-6da9-45db-a0ca-3e42cb96b81b",
+      "title": "Google releases an experimental Gemini Frontend Design skill to break generic AI-made web layouts",
+      "summary": "Google released an experimental Gemini Frontend Design skill aimed at producing more personalized web pages instead of familiar AI design patterns. Identical-prompt tests showed changes in layout, imagery and typography, and users can supply an existing website as reference material, per Geeky Gadgets.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-12-04T09:13:26.180Z",
+      "lastMeaningfulUpdateAt": "2026-12-04T09:13:26.180Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Google Gemini Frontend Design Tests Drop AI Habits for Custom Pages",
+          "url": "https://www.geeky-gadgets.com/gemini-frontend-design-skill-websites/",
+          "publishedAt": "2026-12-04T07:17:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
+      ]
+    },
+    {
       "id": "b40cf8ec-2a4f-4d77-9d08-07e79e903dac",
       "title": "AI \"nudify\" apps remain easy to get in the EU despite a new ban",
       "summary": "Popular apps that use AI to remove people's clothing in photos are still readily available from within the EU, despite a new prohibition meant to ban them, Wired reports.",
@@ -1556,6 +1577,27 @@
       ],
       "tags": [
         "safety"
+      ]
+    },
+    {
+      "id": "7edc1f43-0f46-40ec-b932-a37412721b92",
+      "title": "KRAFTON releases Raon-1 nano, a local language model that drives game characters' dialogue and actions",
+      "summary": "KRAFTON's Raon-1 nano is a small local language model that responds to structured game input with both dialogue and in-game actions, going beyond character chat. It has a 262,144-token context window, supports English and Korean, and ships downloadable builds for Apple silicon, NVIDIA and AMD hardware, per Geeky Gadgets.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-04T09:13:23.580Z",
+      "lastMeaningfulUpdateAt": "2026-12-04T09:13:23.580Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "KRAFTON Raon-1 Nano Gives Local Game Characters a Personality",
+          "url": "https://www.geeky-gadgets.com/krafton-rayon-1-nano-games/",
+          "publishedAt": "2026-12-04T08:15:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "model-release"
       ]
     },
     {
@@ -2021,46 +2063,6 @@
       ],
       "tags": [
         "open-source",
-        "research"
-      ]
-    },
-    {
-      "id": "4373c53a-88f5-4409-81e5-59398c6ba878",
-      "title": "AI pricing platform used by major gas stations sued for alleged price fixing",
-      "summary": "A new lawsuit accuses an AI pricing platform used by major gas station chains of enabling price fixing, alleging the stations use AI to \"wring more money from the pockets of everyday consumers.\"",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-01T00:13:42.704Z",
-      "lastMeaningfulUpdateAt": "2026-12-01T00:13:42.704Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "AI Pricing Platform Used by Major Gas Stations Sued for Alleged Price Fixing",
-          "url": "https://gizmodo.com/ai-pricing-platform-used-by-major-gas-stations-sued-for-alleged-price-fixing-2000846974",
-          "publishedAt": "2026-11-30T23:40:52.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "0ab21844-728a-41ff-8b43-4676c964edd9",
-      "title": "Bel-0 arrives as the first LLM with fully homomorphic encryption, though it's slow and limited",
-      "summary": "Bel-0, released as a research preview, is the first large language model to offer fully homomorphic encryption, making it a genuinely end-to-end encrypted chatbot. It is comically slow and has limited capabilities, but WIRED reports it may point to a new way forward for fully private AI tools.",
-      "importanceScore": 0.5,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-11-30T10:00:44.321Z",
-      "lastMeaningfulUpdateAt": "2026-11-30T10:00:44.321Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-          "publishedAt": "2026-11-30T08:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
         "research"
       ]
     }
