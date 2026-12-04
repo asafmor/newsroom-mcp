@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:19:28.935Z",
+  "generatedAt": "2026-12-04T17:20:35.591Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -1166,6 +1166,27 @@
       "tags": []
     },
     {
+      "id": "777c76e8-1ff8-4879-bd4e-a6b356f10b63",
+      "title": "OpenAI offers ChatGPT Enterprise to California state and local agencies at a steep discount",
+      "summary": "Eligible California state and local government agencies can now get ChatGPT Enterprise with no per-user monthly platform fee and 50% off usage, part of OpenAI's push to expand AI access for public servants.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-04T17:20:29.793Z",
+      "lastMeaningfulUpdateAt": "2026-12-04T17:20:29.793Z",
+      "sources": [
+        {
+          "providerName": "OpenAI News",
+          "title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "publishedAt": "2026-12-04T16:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "enterprise-adoption"
+      ]
+    },
+    {
       "id": "1a887af3-ac04-4903-ae54-bcab03ced87b",
       "title": "Ai2 releases Molmo 3, adding 3D understanding and grounding to its open vision-language model",
       "summary": "Ai2 introduced Molmo 3 on the Hugging Face blog, a new version of its open vision-language model that adds 3D understanding and grounding. The feed carried no further details.",
@@ -1594,6 +1615,27 @@
       ],
       "tags": [
         "infrastructure"
+      ]
+    },
+    {
+      "id": "c11d2ca2-35dc-476f-b1e3-41187b496ea3",
+      "title": "Multiverse Computing unveils Ash, a compact Physical AI robot model built for the edge",
+      "summary": "Multiverse Computing introduced Ash on the Hugging Face blog, pitching it as a leading Physical AI model for robotics that is compact enough to run on edge hardware.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-12-04T17:20:31.744Z",
+      "lastMeaningfulUpdateAt": "2026-12-04T17:20:31.744Z",
+      "sources": [
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "publishedAt": "2026-12-04T15:30:06.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "model-release"
       ]
     },
     {
@@ -2052,51 +2094,8 @@
       "tags": [
         "enterprise-adoption"
       ]
-    },
-    {
-      "id": "06305ada-a891-4af6-9787-c4cc9bdea983",
-      "title": "Google ships Modern Web Guidance 1.0, 203 guides that lift coding agents' web-code pass rate to 86%",
-      "summary": "Google released Modern Web Guidance 1.0, a set of 203 searchable guides that coding agents can consult when writing web code.\n\n- Google says AI-written web code passed 86% of checks with the guidance, up from 52% without it\n- Agents look up the relevant guides locally instead of loading them all at once, and can work offline once the guides are cached\n- Its browser-support advice tells agents to add fallbacks where newer web features aren't widely supported",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-02T10:38:36.875Z",
-      "lastMeaningfulUpdateAt": "2026-12-02T10:38:36.875Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Official Modern Web Guidance 1.0 Ships With 203 Coding Agent Guides",
-          "url": "https://www.geeky-gadgets.com/modern-web-guidance-ai-coding/",
-          "publishedAt": "2026-12-02T09:14:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
-    },
-    {
-      "id": "346f2a19-da48-4d63-b36a-3f32bbfa94bc",
-      "title": "Microsoft and UC Berkeley's TokenEconomizer plugin cuts coding agent costs by up to 31%",
-      "summary": "Microsoft and UC Berkeley released TokenEconomizer, an open-source plugin that aims to make AI coding agents cheaper by learning from their repeated sessions.\n\n- Reported coding costs fell 18.4-30.9% in testing\n- It targets repeated work, such as an agent rediscovering repository details or getting stuck on the same mistakes\n- Task success did not improve in every configuration, so the savings don't always come with better results",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-02T10:38:34.128Z",
-      "lastMeaningfulUpdateAt": "2026-12-02T10:38:34.128Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Lower AI Coding Costs with Microsoft’s TokenEconomizer Plugin",
-          "url": "https://www.geeky-gadgets.com/tokeneconomizer-coding-agent-costs/",
-          "publishedAt": "2026-12-02T10:17:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "research",
-        "open-source"
-      ]
     }
   ],
-  "totalCount": 85,
+  "totalCount": 87,
   "hasMore": true
 }
