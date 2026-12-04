@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:14:42.866Z",
+  "generatedAt": "2026-12-04T11:17:06.692Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -730,9 +730,59 @@
           "url": "https://gizmodo.com/the-security-clearance-jensen-huang-wasnt-sure-he-had-was-a-q-clearance-likely-for-simulated-nuclear-tests-2000848974",
           "publishedAt": "2026-12-04T03:48:39.000Z",
           "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
+          "url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
+          "publishedAt": "2026-12-04T10:31:34.000Z",
+          "contribution": "supporting"
         }
       ],
       "tags": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "989c0512-b7a8-4ee5-bb13-95e4fa083182",
+      "title": "AI toys near extinction this Christmas as Amazon delists them and New York and California move to ban them",
+      "summary": "AI toys are disappearing from the holiday market as retailers, regulators and consumer advocates turn against them.\n\n- New: Amazon has delisted AI toys, bans are coming in both New York and California, and some AI toy makers are pivoting to products for the elderly (WIRED)\n- Governor Kathy Hochul signed a five-year ban on the sale of AI chatbot toys in New York into law\n- PIRG's annual toy report found AI toys tested this year talked candidly about fetishes and kinks, and it warns parents not to buy them\n- Some AI toys were still on store shelves for holiday shopping despite the warnings",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-11-22T07:40:39.081Z",
+      "lastMeaningfulUpdateAt": "2026-12-04T11:16:40.141Z",
+      "sources": [
+        {
+          "providerName": "Mashable AI",
+          "title": "AI Toys Still 'Not Ready For Primetime'",
+          "url": "https://in.mashable.com/tech/116456/ai-toys-still-not-ready-for-primetime",
+          "publishedAt": "2026-11-20T18:26:33.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "AI Toys Are a Nightmare Before Christmas",
+          "url": "https://gizmodo.com/ai-toys-are-a-nightmare-before-christmas-2000845435",
+          "publishedAt": "2026-11-25T18:30:18.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "New York state bans AI chatbot toys for kids",
+          "url": "https://www.engadget.com/2328996/new-york-state-bans-ai-chatbot-toys-for-kids/",
+          "publishedAt": "2026-11-26T06:02:48.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Wired AI",
+          "title": "AI Kids Toys Are Close to Extinction This Christmas",
+          "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+          "publishedAt": "2026-12-04T11:00:00.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "safety",
         "regulation"
       ]
     },
@@ -805,6 +855,27 @@
       "tags": [
         "model-release",
         "open-source"
+      ]
+    },
+    {
+      "id": "e8ea45d6-e6d3-4138-9dce-ad457d7d93da",
+      "title": "DoorDash confirms user data was lost in an AI-enabled data breach",
+      "summary": "DoorDash confirmed that user data was lost in a breach carried out with the help of AI, making it the latest big organization to lose user data to an AI-enabled hack (Engadget).",
+      "importanceScore": 0.55,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-04T11:16:44.248Z",
+      "lastMeaningfulUpdateAt": "2026-12-04T11:16:44.248Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "DoorDash confirms user data was lost in AI-enabled data breach",
+          "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+          "publishedAt": "2026-12-04T09:20:18.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
       ]
     },
     {
@@ -1213,6 +1284,27 @@
       "tags": [
         "model-release",
         "open-source"
+      ]
+    },
+    {
+      "id": "21d9045a-9db7-4009-be5a-8ba1e290c40f",
+      "title": "Researchers build HumanLean to fact-check AI-generated math and make it readable for humans",
+      "summary": "AI-generated math solutions are often riddled with problems, so researchers built HumanLean, a system that fact-checks them with AI and presents them in a form humans can easily follow (WIRED).",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-04T11:16:42.246Z",
+      "lastMeaningfulUpdateAt": "2026-12-04T11:16:42.246Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+          "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+          "publishedAt": "2026-12-04T10:30:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "research"
       ]
     },
     {
@@ -2003,70 +2095,8 @@
         "research",
         "open-source"
       ]
-    },
-    {
-      "id": "ce8b4dfd-7b6c-4616-8ab2-b7549ec02905",
-      "title": "Bernie Sanders takes aim at Big Tech over AI, saying Congress should represent \"ordinary Americans, not big tech oligarchs\"",
-      "summary": "Sen. Bernie Sanders is pushing back against the tech industry's AI ambitions, Gizmodo reports, saying lawmakers' job is \"to represent ordinary Americans, not big tech oligarchs.\"",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-12-03T00:48:42.928Z",
-      "lastMeaningfulUpdateAt": "2026-12-03T00:48:42.928Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Bernie Sanders Has Had Enough of This Damn AI Apocalypse",
-          "url": "https://gizmodo.com/bernie-sanders-has-had-enough-of-this-damn-ai-apocalypse-2000848284",
-          "publishedAt": "2026-12-02T22:56:21.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "378ccdd7-87fd-429b-bf69-9d0cb4cb046a",
-      "title": "Google DeepMind adds Scientific Literature customizations to Antigravity for data curation and citation checks",
-      "summary": "Google DeepMind released Scientific Literature customizations for Google Antigravity that turn research papers into datasets and produce manuscripts with verified citations. It's the latest science add-on for Antigravity, after Cheminformatics Skills and Mass Spec Skills.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-01T18:28:55.649Z",
-      "lastMeaningfulUpdateAt": "2026-12-01T18:28:55.649Z",
-      "sources": [
-        {
-          "providerName": "Google DeepMind",
-          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-          "publishedAt": "2026-12-01T16:58:29.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "research"
-      ]
-    },
-    {
-      "id": "93f720f9-b996-4e44-9b16-ef438dbe49be",
-      "title": "Ai2 introduces DR Tulu 2, an open deep research agent trained in simulated environments",
-      "summary": "Ai2 introduced DR Tulu 2 on the Hugging Face blog, an open deep research agent trained across diverse simulated environments. The feed carried no further details.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-01T16:26:41.394Z",
-      "lastMeaningfulUpdateAt": "2026-12-01T16:26:41.394Z",
-      "sources": [
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-          "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-          "publishedAt": "2026-12-01T15:56:55.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "open-source",
-        "research"
-      ]
     }
   ],
-  "totalCount": 82,
+  "totalCount": 86,
   "hasMore": true
 }
