@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:11:31.994Z",
+  "generatedAt": "2026-12-04T07:12:42.151Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -1442,6 +1442,27 @@
       "tags": []
     },
     {
+      "id": "5e5d9276-c6f5-4bea-a2aa-3ac5802fa400",
+      "title": "Bill Gates questions the growing AI power of Musk, Altman and Amodei: \"History will be stunned\"",
+      "summary": "Bill Gates questioned how much AI power is concentrating in the hands of Elon Musk, Sam Altman and Dario Amodei, saying \"history will be stunned,\" Mashable India reports. The comments mark a more cautious turn for a longtime AI advocate who has championed the technology's potential for science and everyday life.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-04T07:12:33.650Z",
+      "lastMeaningfulUpdateAt": "2026-12-04T07:12:33.650Z",
+      "sources": [
+        {
+          "providerName": "Mashable AI",
+          "title": "Bill Gates Questions Growing AI Power Of Elon Musk, Sam Altman And Dario Amodei: ‘History Will Be Stunned’",
+          "url": "https://in.mashable.com/tech/116877/bill-gates-questions-growing-ai-power-of-elon-musk-sam-altman-and-dario-amodei-history-will-be-stunn",
+          "publishedAt": "2026-12-04T06:44:15.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
       "id": "7ba2d4d7-9b7f-48b4-9407-bbf41c94c63c",
       "title": "UN human rights complaint targets OpenAI's emissions, saying they could match a medium-size country's by 2030",
       "summary": "A new human rights complaint filed with the United Nations targets OpenAI's carbon emissions, WIRED reports. It includes an estimate that OpenAI could be responsible for as much emissions as a medium-size country by 2030.",
@@ -1535,6 +1556,27 @@
       ],
       "tags": [
         "safety"
+      ]
+    },
+    {
+      "id": "d7ed2611-3c97-4a51-bcc7-4703742f7607",
+      "title": "Anthropic-sponsored IDC study examines the business value four enterprises got from Claude Code",
+      "summary": "Anthropic shared findings from an IDC study it sponsored on how four enterprises use Claude Code across the software development life cycle and the value they've realized, according to the Claude blog. The feed gave no specific figures.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-04T07:12:35.666Z",
+      "lastMeaningfulUpdateAt": "2026-12-04T07:12:35.666Z",
+      "sources": [
+        {
+          "providerName": "Claude Blog",
+          "title": "Understanding the business value of Claude Code",
+          "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "enterprise-adoption"
       ]
     },
     {
@@ -2021,48 +2063,8 @@
       "tags": [
         "research"
       ]
-    },
-    {
-      "id": "866d4e03-8037-4868-8dec-54ab1f1c1296",
-      "title": "QVAC's VisionPsy2 pushes on-device vision-language models below 1B parameters",
-      "summary": "QVAC introduced VisionPsy2 on the Hugging Face blog, a vision-language model under one billion parameters aimed at running on-device rather than in the cloud.",
-      "importanceScore": 0.25,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-03T06:52:42.181Z",
-      "lastMeaningfulUpdateAt": "2026-12-03T06:52:42.181Z",
-      "sources": [
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-          "publishedAt": "2026-12-03T05:01:31.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "model-release"
-      ]
-    },
-    {
-      "id": "cdcfb515-b290-4c67-b55e-79cc4b985486",
-      "title": "Apple partners with major news outlets to bring their reporting to Siri AI",
-      "summary": "Apple has struck commercial partnerships with some of the world's biggest news outlets so its revamped Siri AI voice assistant can deliver their news, CNET reports.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-12-01T04:16:32.957Z",
-      "lastMeaningfulUpdateAt": "2026-12-01T04:16:32.957Z",
-      "sources": [
-        {
-          "providerName": "CNET AI",
-          "title": "Siri AI Gets Beefed Up as Apple Partners With Major News Sources",
-          "url": "https://www.cnet.com/tech/services-and-software/apple-intelligence-commercial-partnerships-publishers-siri-ai-news/",
-          "publishedAt": "2026-12-01T01:09:09.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 81,
+  "totalCount": 82,
   "hasMore": true
 }
