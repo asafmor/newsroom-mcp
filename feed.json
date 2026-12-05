@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T05:27:20.510Z",
+  "generatedAt": "2026-12-05T07:28:38.915Z",
   "stories": [
     {
       "id": "89e8856a-3184-4652-baeb-a46533fbb1c5",
@@ -759,6 +759,56 @@
       ]
     },
     {
+      "id": "989c0512-b7a8-4ee5-bb13-95e4fa083182",
+      "title": "AI toys near extinction this Christmas as Amazon and eBay pull them and New York and California move to ban them",
+      "summary": "AI toys are disappearing from the holiday market as retailers, regulators and consumer advocates turn against them.\n\n- New: eBay will no longer let sellers list AI chatbot toys aimed at children and is notifying sellers now\n- Amazon delisted AI toys in the U.S. and Canada earlier this week; some AI toy makers are pivoting to products for the elderly\n- Governor Kathy Hochul signed a five-year ban on selling AI chatbot toys in New York, and California is moving toward its own ban\n- PIRG's annual toy report found AI toys tested this year talked candidly about fetishes and kinks, and it warns parents not to buy them",
+      "importanceScore": 0.62,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-11-22T07:40:39.081Z",
+      "lastMeaningfulUpdateAt": "2026-12-05T07:28:26.532Z",
+      "sources": [
+        {
+          "providerName": "Mashable AI",
+          "title": "AI Toys Still 'Not Ready For Primetime'",
+          "url": "https://in.mashable.com/tech/116456/ai-toys-still-not-ready-for-primetime",
+          "publishedAt": "2026-11-20T18:26:33.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "AI Toys Are a Nightmare Before Christmas",
+          "url": "https://gizmodo.com/ai-toys-are-a-nightmare-before-christmas-2000845435",
+          "publishedAt": "2026-11-25T18:30:18.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "New York state bans AI chatbot toys for kids",
+          "url": "https://www.engadget.com/2328996/new-york-state-bans-ai-chatbot-toys-for-kids/",
+          "publishedAt": "2026-11-26T06:02:48.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Wired AI",
+          "title": "AI Kids Toys Are Close to Extinction This Christmas",
+          "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+          "publishedAt": "2026-12-04T11:00:00.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Mashable AI",
+          "title": "eBay Prohibits Sale Of AI Chatbot Toys",
+          "url": "https://in.mashable.com/tech/116906/ebay-prohibits-sale-of-ai-chatbot-toys",
+          "publishedAt": "2026-12-05T00:05:51.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "safety",
+        "regulation"
+      ]
+    },
+    {
       "id": "5508024d-5b35-4dcb-a8f1-bb0063babac9",
       "title": "Senators grill Jensen Huang over Nvidia chip smuggling to China, as evidence of export-control failures mounts",
       "summary": "Evidence keeps mounting that export controls failed to keep Nvidia's top chips out of Chinese AI labs, and senators have now questioned Nvidia's CEO about it directly.\n\n- New: At his December 3 Senate hearing, senators pressed Huang on how Nvidia prevents smuggling of its AI chips; he told them he \"did not believe\" Alice Huang was a Chinese spy (CNET)\n- Huang had already admitted to legislators that Nvidia chips were diverted to China, and lawmakers say an Nvidia lawyer \"absolutely\" contradicted his testimony (Engadget)\n- Marco Rubio wants a probe into whether Nvidia chips were diverted to China (Gizmodo)\n- New research reported by TechCrunch finds China's most advanced AI models were trained on export-banned Nvidia chips\n- A Bloomberg investigation mapped a network of Chinese AI companies using smuggled Nvidia chips, with Alice Huang at its center\n- Nvidia's advanced AI chips have turned up at the Yangtze River Delta Project, a Chinese data center with ties to Megaspeed and Alice Huang (Gizmodo)",
@@ -853,49 +903,6 @@
         }
       ],
       "tags": [
-        "regulation"
-      ]
-    },
-    {
-      "id": "989c0512-b7a8-4ee5-bb13-95e4fa083182",
-      "title": "AI toys near extinction this Christmas as Amazon delists them and New York and California move to ban them",
-      "summary": "AI toys are disappearing from the holiday market as retailers, regulators and consumer advocates turn against them.\n\n- New: Amazon has delisted AI toys, bans are coming in both New York and California, and some AI toy makers are pivoting to products for the elderly (WIRED)\n- Governor Kathy Hochul signed a five-year ban on the sale of AI chatbot toys in New York into law\n- PIRG's annual toy report found AI toys tested this year talked candidly about fetishes and kinks, and it warns parents not to buy them\n- Some AI toys were still on store shelves for holiday shopping despite the warnings",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-11-22T07:40:39.081Z",
-      "lastMeaningfulUpdateAt": "2026-12-04T11:16:40.141Z",
-      "sources": [
-        {
-          "providerName": "Mashable AI",
-          "title": "AI Toys Still 'Not Ready For Primetime'",
-          "url": "https://in.mashable.com/tech/116456/ai-toys-still-not-ready-for-primetime",
-          "publishedAt": "2026-11-20T18:26:33.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "AI Toys Are a Nightmare Before Christmas",
-          "url": "https://gizmodo.com/ai-toys-are-a-nightmare-before-christmas-2000845435",
-          "publishedAt": "2026-11-25T18:30:18.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "New York state bans AI chatbot toys for kids",
-          "url": "https://www.engadget.com/2328996/new-york-state-bans-ai-chatbot-toys-for-kids/",
-          "publishedAt": "2026-11-26T06:02:48.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Wired AI",
-          "title": "AI Kids Toys Are Close to Extinction This Christmas",
-          "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-          "publishedAt": "2026-12-04T11:00:00.000Z",
-          "contribution": "meaningful-update"
-        }
-      ],
-      "tags": [
-        "safety",
         "regulation"
       ]
     },
