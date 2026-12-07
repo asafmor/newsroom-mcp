@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:41:49.090Z",
+  "generatedAt": "2026-12-07T21:08:14.300Z",
   "sources": {
     "github": {
       "status": "ok",
@@ -32,17 +32,17 @@
         "coding-agent",
         "deepseek"
       ],
-      "starCount": 39505,
+      "starCount": 40185,
       "createdAt": "2026-10-25T08:09:52.000Z",
-      "lastActivityAt": "2026-12-06T16:41:19.000Z"
+      "lastActivityAt": "2026-12-07T21:05:31.000Z"
     },
     {
-      "id": "github:wrong-nebula/forma",
+      "id": "github:wrong-nebula/sculta",
       "source": "github",
       "kind": "repository",
-      "name": "forma",
+      "name": "sculta",
       "owner": "wrong-nebula",
-      "url": "https://github.com/wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "language": "Rust",
       "license": "GNU General Public License v3.0",
@@ -53,9 +53,9 @@
         "cad",
         "gltf"
       ],
-      "starCount": 10898,
+      "starCount": 12579,
       "createdAt": "2026-12-02T18:09:07.000Z",
-      "lastActivityAt": "2026-12-06T16:31:11.000Z"
+      "lastActivityAt": "2026-12-07T13:45:15.000Z"
     },
     {
       "id": "github:wangzan101/Mika",
@@ -74,9 +74,9 @@
         "automation",
         "jetpack-compose"
       ],
-      "starCount": 10872,
+      "starCount": 10955,
       "createdAt": "2026-10-29T14:34:07.000Z",
-      "lastActivityAt": "2026-12-06T16:40:59.000Z"
+      "lastActivityAt": "2026-12-07T16:06:30.000Z"
     },
     {
       "id": "github:mdiri-ai/SoduWork",
@@ -95,9 +95,9 @@
         "ai-agents",
         "ai-workflows"
       ],
-      "starCount": 10201,
+      "starCount": 10273,
       "createdAt": "2026-10-29T02:43:14.000Z",
-      "lastActivityAt": "2026-12-06T13:29:09.000Z"
+      "lastActivityAt": "2026-12-07T15:01:22.000Z"
     },
     {
       "id": "github:KKKKhazix/agent-autoloop",
@@ -116,9 +116,9 @@
         "cli",
         "codex"
       ],
-      "starCount": 7172,
+      "starCount": 7223,
       "createdAt": "2026-11-03T08:02:11.000Z",
-      "lastActivityAt": "2026-12-06T15:37:41.000Z"
+      "lastActivityAt": "2026-12-07T05:32:46.000Z"
     },
     {
       "id": "github:EL4CTEO/fast-anything",
@@ -137,9 +137,9 @@
         "claude-code-plugin",
         "codex"
       ],
-      "starCount": 6779,
+      "starCount": 6948,
       "createdAt": "2026-11-21T14:40:27.000Z",
-      "lastActivityAt": "2026-12-05T14:09:36.000Z"
+      "lastActivityAt": "2026-12-07T15:30:09.000Z"
     },
     {
       "id": "github:alesha-pro/llm.asm",
@@ -158,30 +158,9 @@
         "gpu",
         "llm"
       ],
-      "starCount": 6301,
+      "starCount": 6558,
       "createdAt": "2026-11-25T07:28:51.000Z",
       "lastActivityAt": "2026-12-06T13:06:08.000Z"
-    },
-    {
-      "id": "github:expo/exact",
-      "source": "github",
-      "kind": "repository",
-      "name": "exact",
-      "owner": "expo",
-      "url": "https://github.com/expo/exact",
-      "description": "Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.",
-      "language": "Rust",
-      "license": "MIT License",
-      "topics": [
-        "ai-agents",
-        "appkit",
-        "coding-agents",
-        "cross-platform",
-        "css"
-      ],
-      "starCount": 5977,
-      "createdAt": "2026-11-02T01:29:01.000Z",
-      "lastActivityAt": "2026-12-06T16:27:15.000Z"
     },
     {
       "id": "github:nexu-io/opengame",
@@ -200,9 +179,51 @@
         "claude-code",
         "codex"
       ],
-      "starCount": 5783,
+      "starCount": 6031,
       "createdAt": "2026-11-25T10:35:45.000Z",
-      "lastActivityAt": "2026-12-06T15:22:47.000Z"
+      "lastActivityAt": "2026-12-07T17:12:23.000Z"
+    },
+    {
+      "id": "github:expo/exact",
+      "source": "github",
+      "kind": "repository",
+      "name": "exact",
+      "owner": "expo",
+      "url": "https://github.com/expo/exact",
+      "description": "Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.",
+      "language": "Rust",
+      "license": "MIT License",
+      "topics": [
+        "ai-agents",
+        "appkit",
+        "coding-agents",
+        "cross-platform",
+        "css"
+      ],
+      "starCount": 6020,
+      "createdAt": "2026-11-02T01:29:01.000Z",
+      "lastActivityAt": "2026-12-07T21:08:07.000Z"
+    },
+    {
+      "id": "github:microsoft/FreeHand",
+      "source": "github",
+      "kind": "repository",
+      "name": "FreeHand",
+      "owner": "microsoft",
+      "url": "https://github.com/microsoft/FreeHand",
+      "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold…",
+      "language": "Python",
+      "license": "MIT License",
+      "topics": [
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "cli",
+        "coding-agent"
+      ],
+      "starCount": 5653,
+      "createdAt": "2026-11-17T09:07:41.000Z",
+      "lastActivityAt": "2026-12-07T20:13:06.000Z"
     },
     {
       "id": "github:modelflare-ai/AnyModelBot",
@@ -221,7 +242,7 @@
         "claude",
         "computer-use"
       ],
-      "starCount": 5373,
+      "starCount": 5380,
       "createdAt": "2026-10-27T08:51:18.000Z",
       "lastActivityAt": "2026-12-03T18:20:10.000Z"
     },
@@ -242,9 +263,9 @@
         "codex",
         "cursor"
       ],
-      "starCount": 4642,
+      "starCount": 5228,
       "createdAt": "2026-11-23T11:06:07.000Z",
-      "lastActivityAt": "2026-12-06T16:27:43.000Z"
+      "lastActivityAt": "2026-12-07T21:02:27.000Z"
     },
     {
       "id": "github:pierridotite/mobile-agent-testers",
@@ -263,9 +284,9 @@
         "android",
         "android-emulator"
       ],
-      "starCount": 3816,
+      "starCount": 3964,
       "createdAt": "2026-11-16T19:11:44.000Z",
-      "lastActivityAt": "2026-12-06T12:05:34.000Z"
+      "lastActivityAt": "2026-12-07T17:58:26.000Z"
     },
     {
       "id": "github:opensetlabs/openset-llm",
@@ -284,7 +305,7 @@
         "edge-ai",
         "gguf"
       ],
-      "starCount": 3527,
+      "starCount": 3564,
       "createdAt": "2026-11-13T12:45:59.000Z",
       "lastActivityAt": "2026-12-04T04:32:12.000Z"
     },
@@ -305,30 +326,9 @@
         "inference",
         "llm"
       ],
-      "starCount": 3260,
+      "starCount": 3282,
       "createdAt": "2026-11-16T18:40:04.000Z",
       "lastActivityAt": "2026-12-04T23:01:33.000Z"
-    },
-    {
-      "id": "github:microsoft/FreeHand",
-      "source": "github",
-      "kind": "repository",
-      "name": "FreeHand",
-      "owner": "microsoft",
-      "url": "https://github.com/microsoft/FreeHand",
-      "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex,…",
-      "language": "Python",
-      "license": "MIT License",
-      "topics": [
-        "agent-harness",
-        "agentopt",
-        "ai-agents",
-        "cli",
-        "coding-agent"
-      ],
-      "starCount": 3133,
-      "createdAt": "2026-11-17T09:07:41.000Z",
-      "lastActivityAt": "2026-12-06T16:40:19.000Z"
     },
     {
       "id": "github:N1nEmAn/sapper-v2",
@@ -347,7 +347,7 @@
         "autonomous-agents",
         "claude-code"
       ],
-      "starCount": 2925,
+      "starCount": 2948,
       "createdAt": "2026-10-30T15:12:35.000Z",
       "lastActivityAt": "2026-11-11T12:18:45.000Z"
     },
@@ -368,9 +368,9 @@
         "llm",
         "procedural-modeling"
       ],
-      "starCount": 2517,
+      "starCount": 2525,
       "createdAt": "2026-11-03T08:23:03.000Z",
-      "lastActivityAt": "2026-12-04T14:35:08.000Z"
+      "lastActivityAt": "2026-12-07T14:21:19.000Z"
     },
     {
       "id": "github:JosssphZhou/poki",
@@ -389,9 +389,9 @@
         "claude-code",
         "computer-use"
       ],
-      "starCount": 2481,
+      "starCount": 2494,
       "createdAt": "2026-11-05T15:04:31.000Z",
-      "lastActivityAt": "2026-12-06T03:46:49.000Z"
+      "lastActivityAt": "2026-12-07T09:22:26.000Z"
     },
     {
       "id": "github:voyager-so/vork",
@@ -410,9 +410,30 @@
         "agent-skills",
         "ai-agents"
       ],
-      "starCount": 2473,
+      "starCount": 2485,
       "createdAt": "2026-11-05T22:37:07.000Z",
-      "lastActivityAt": "2026-12-03T19:01:41.000Z"
+      "lastActivityAt": "2026-12-07T04:09:38.000Z"
+    },
+    {
+      "id": "github:Minglink/dsh-jailbreak-workflow",
+      "source": "github",
+      "kind": "repository",
+      "name": "dsh-jailbreak-workflow",
+      "owner": "Minglink",
+      "url": "https://github.com/Minglink/dsh-jailbreak-workflow",
+      "description": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
+      "language": "TypeScript",
+      "license": "Other",
+      "topics": [
+        "ai-agents",
+        "ai-safety",
+        "arxiv-research",
+        "deepseek",
+        "deepseek-harness"
+      ],
+      "starCount": 2325,
+      "createdAt": "2026-11-01T04:50:41.000Z",
+      "lastActivityAt": "2026-12-07T17:36:52.000Z"
     },
     {
       "id": "github:agentes-chat/agentes-chat",
@@ -431,9 +452,30 @@
         "chat",
         "claude"
       ],
-      "starCount": 2221,
+      "starCount": 2237,
       "createdAt": "2026-11-09T00:50:28.000Z",
-      "lastActivityAt": "2026-12-06T16:23:53.000Z"
+      "lastActivityAt": "2026-12-07T21:05:03.000Z"
+    },
+    {
+      "id": "github:HKUDS/Game-Anything",
+      "source": "github",
+      "kind": "repository",
+      "name": "Game-Anything",
+      "owner": "HKUDS",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "language": "JavaScript",
+      "license": "MIT License",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning"
+      ],
+      "starCount": 2215,
+      "createdAt": "2026-12-06T05:12:35.000Z",
+      "lastActivityAt": "2026-12-07T16:57:24.000Z"
     },
     {
       "id": "github:daveebbelaar/bama",
@@ -452,7 +494,7 @@
         "claude-code",
         "claude-code-plugin"
       ],
-      "starCount": 2151,
+      "starCount": 2194,
       "createdAt": "2026-10-24T08:44:36.000Z",
       "lastActivityAt": "2026-11-05T13:09:56.000Z"
     },
@@ -463,7 +505,7 @@
       "name": "awesome-fable-5.2",
       "owner": "fengyiqicoder",
       "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
-      "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 286 live works (every link checked) + 165 video demos, each with a GIF preview and creator credit. Updated daily.",
+      "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 297 live works (every link checked) + 171 video demos, each with a GIF preview and creator credit. Updated daily.",
       "license": "Creative Commons Zero v1.0 Universal",
       "topics": [
         "ai-games",
@@ -472,51 +514,9 @@
         "awesome",
         "awesome-list"
       ],
-      "starCount": 2043,
+      "starCount": 2137,
       "createdAt": "2026-11-10T13:56:30.000Z",
-      "lastActivityAt": "2026-12-04T03:06:45.000Z"
-    },
-    {
-      "id": "github:yjid/kensaku",
-      "source": "github",
-      "kind": "repository",
-      "name": "kensaku",
-      "owner": "yjid",
-      "url": "https://github.com/yjid/kensaku",
-      "description": "Search inside documents, code, and even screenshots - instantly and locally. A free, open-source file launcher with OCR, semantic search, and MCP agent access.",
-      "language": "Rust",
-      "license": "MIT License",
-      "topics": [
-        "ai-agents",
-        "desktop",
-        "desktop-search",
-        "file-search",
-        "full-text-search"
-      ],
-      "starCount": 2028,
-      "createdAt": "2026-10-24T21:00:26.000Z",
-      "lastActivityAt": "2026-12-02T00:00:04.000Z"
-    },
-    {
-      "id": "github:clipy-recorder/clipy",
-      "source": "github",
-      "kind": "repository",
-      "name": "clipy",
-      "owner": "clipy-recorder",
-      "url": "https://github.com/clipy-recorder/clipy",
-      "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
-      "language": "Rust",
-      "license": "Apache License 2.0",
-      "topics": [
-        "agent-readable",
-        "ai-agents",
-        "ai-screen-recorder",
-        "arec",
-        "claude-code"
-      ],
-      "starCount": 2016,
-      "createdAt": "2026-11-22T16:08:49.000Z",
-      "lastActivityAt": "2026-12-06T13:00:01.000Z"
+      "lastActivityAt": "2026-12-07T14:32:51.000Z"
     },
     {
       "id": "hf-model:Qwen/Qwen4-35B-A3B",
@@ -527,10 +527,23 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "pipelineTag": "image-text-to-text",
       "libraryName": "transformers",
-      "likeCount": 5651,
-      "downloads": 102783,
+      "likeCount": 6384,
+      "downloads": 133411,
       "createdAt": "2026-12-03T02:45:46.000Z",
       "installCommand": "huggingface-cli download Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "hf-model:unsloth/Qwen4-35B-A3B-GGUF",
+      "source": "huggingface",
+      "kind": "model",
+      "name": "Qwen4-35B-A3B-GGUF",
+      "owner": "unsloth",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "pipelineTag": "image-text-to-text",
+      "likeCount": 2403,
+      "downloads": 14430809,
+      "createdAt": "2026-12-03T04:11:31.000Z",
+      "installCommand": "huggingface-cli download unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
       "id": "hf-model:Amazon-FMR/Ergo",
@@ -541,23 +554,10 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "pipelineTag": "text-generation",
       "libraryName": "transformers",
-      "likeCount": 2452,
-      "downloads": 22534,
+      "likeCount": 2637,
+      "downloads": 27306,
       "createdAt": "2026-11-23T19:59:25.000Z",
       "installCommand": "huggingface-cli download Amazon-FMR/Ergo"
-    },
-    {
-      "id": "hf-model:unsloth/Qwen4-35B-A3B-GGUF",
-      "source": "huggingface",
-      "kind": "model",
-      "name": "Qwen4-35B-A3B-GGUF",
-      "owner": "unsloth",
-      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "pipelineTag": "image-text-to-text",
-      "likeCount": 2020,
-      "downloads": 11246009,
-      "createdAt": "2026-12-03T04:11:31.000Z",
-      "installCommand": "huggingface-cli download unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
       "id": "hf-model:baidu/Unlimited-SVG",
@@ -568,24 +568,10 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "pipelineTag": "image-text-to-text",
       "libraryName": "transformers",
-      "likeCount": 2431,
-      "downloads": 25432,
+      "likeCount": 2690,
+      "downloads": 28491,
       "createdAt": "2026-11-25T03:40:42.000Z",
       "installCommand": "huggingface-cli download baidu/Unlimited-SVG"
-    },
-    {
-      "id": "hf-model:thinkingmachines/Inkling-2-Mini",
-      "source": "huggingface",
-      "kind": "model",
-      "name": "Inkling-2-Mini",
-      "owner": "thinkingmachines",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "pipelineTag": "image-text-to-text",
-      "libraryName": "transformers",
-      "likeCount": 4006,
-      "downloads": 350195,
-      "createdAt": "2026-11-17T00:26:57.000Z",
-      "installCommand": "huggingface-cli download thinkingmachines/Inkling-2-Mini"
     },
     {
       "id": "hf-model:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
@@ -596,24 +582,24 @@
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "pipelineTag": "image-text-to-text",
       "libraryName": "gguf",
-      "likeCount": 973,
-      "downloads": 1876298,
+      "likeCount": 1388,
+      "downloads": 3389710,
       "createdAt": "2026-12-04T06:23:33.000Z",
       "installCommand": "huggingface-cli download AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
     {
-      "id": "hf-model:ibm-granite/granite-docling-v2-2b",
+      "id": "hf-model:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "source": "huggingface",
       "kind": "model",
-      "name": "granite-docling-v2-2b",
-      "owner": "ibm-granite",
-      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "owner": "ISTA-DASLab",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "pipelineTag": "image-text-to-text",
-      "libraryName": "transformers",
-      "likeCount": 633,
-      "downloads": 12872,
-      "createdAt": "2026-11-23T14:03:57.000Z",
-      "installCommand": "huggingface-cli download ibm-granite/granite-docling-v2-2b"
+      "libraryName": "gguf",
+      "likeCount": 815,
+      "downloads": 491350,
+      "createdAt": "2026-12-05T18:27:15.000Z",
+      "installCommand": "huggingface-cli download ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
     },
     {
       "id": "hf-model:google/cellgemma-e4b",
@@ -624,52 +610,24 @@
       "url": "https://huggingface.co/google/cellgemma-e4b",
       "pipelineTag": "text-generation",
       "libraryName": "transformers",
-      "likeCount": 614,
-      "downloads": 14517,
+      "likeCount": 695,
+      "downloads": 16530,
       "createdAt": "2026-09-27T03:08:55.000Z",
       "installCommand": "huggingface-cli download google/cellgemma-e4b"
     },
     {
-      "id": "hf-model:prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "id": "hf-model:thinkingmachines/Inkling-2-Mini",
       "source": "huggingface",
       "kind": "model",
-      "name": "Ternary-Bonsai-2.5-27B-GGUF",
-      "owner": "prism-ml",
-      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "pipelineTag": "text-generation",
-      "libraryName": "llama.cpp",
-      "likeCount": 1319,
-      "downloads": 1163594,
-      "createdAt": "2026-11-24T16:32:20.000Z",
-      "installCommand": "huggingface-cli download prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
-    },
-    {
-      "id": "hf-model:google/medgemma-2-26B-A4B-it",
-      "source": "huggingface",
-      "kind": "model",
-      "name": "medgemma-2-26B-A4B-it",
-      "owner": "google",
-      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+      "name": "Inkling-2-Mini",
+      "owner": "thinkingmachines",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "pipelineTag": "image-text-to-text",
       "libraryName": "transformers",
-      "likeCount": 405,
-      "downloads": 5446,
-      "createdAt": "2026-12-01T10:30:53.000Z",
-      "installCommand": "huggingface-cli download google/medgemma-2-26B-A4B-it"
-    },
-    {
-      "id": "hf-model:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "source": "huggingface",
-      "kind": "model",
-      "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "owner": "ISTA-DASLab",
-      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "pipelineTag": "text-generation",
-      "libraryName": "gguf",
-      "likeCount": 269,
-      "downloads": 0,
-      "createdAt": "2026-12-05T18:27:15.000Z",
-      "installCommand": "huggingface-cli download ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+      "likeCount": 4570,
+      "downloads": 368402,
+      "createdAt": "2026-11-17T00:26:57.000Z",
+      "installCommand": "huggingface-cli download thinkingmachines/Inkling-2-Mini"
     },
     {
       "id": "hf-model:openbmb/MiniCPM5-15B-A2.5B",
@@ -680,23 +638,10 @@
       "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
       "pipelineTag": "text-generation",
       "libraryName": "transformers",
-      "likeCount": 852,
-      "downloads": 11332,
+      "likeCount": 958,
+      "downloads": 16940,
       "createdAt": "2026-11-18T12:49:58.000Z",
       "installCommand": "huggingface-cli download openbmb/MiniCPM5-15B-A2.5B"
-    },
-    {
-      "id": "hf-model:strata-engine/Qwen4-35B-A3B-Strata",
-      "source": "huggingface",
-      "kind": "model",
-      "name": "Qwen4-35B-A3B-Strata",
-      "owner": "strata-engine",
-      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-      "pipelineTag": "text-generation",
-      "likeCount": 271,
-      "downloads": 593545,
-      "createdAt": "2026-12-04T05:44:10.000Z",
-      "installCommand": "huggingface-cli download strata-engine/Qwen4-35B-A3B-Strata"
     },
     {
       "id": "hf-model:sliderforthewin/Looped-Qwen4-35B-A3B",
@@ -706,24 +651,10 @@
       "owner": "sliderforthewin",
       "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
       "libraryName": "safetensors",
-      "likeCount": 228,
+      "likeCount": 301,
       "downloads": 0,
       "createdAt": "2026-12-05T00:03:40.000Z",
       "installCommand": "huggingface-cli download sliderforthewin/Looped-Qwen4-35B-A3B"
-    },
-    {
-      "id": "hf-model:kandinskylab/Kandinsky-ImageSR-2.0",
-      "source": "huggingface",
-      "kind": "model",
-      "name": "Kandinsky-ImageSR-2.0",
-      "owner": "kandinskylab",
-      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-      "pipelineTag": "image-to-image",
-      "libraryName": "diffusers",
-      "likeCount": 949,
-      "downloads": 10023,
-      "createdAt": "2026-11-24T08:51:19.000Z",
-      "installCommand": "huggingface-cli download kandinskylab/Kandinsky-ImageSR-2.0"
     },
     {
       "id": "hf-model:google/medgemma-2-E4B-it",
@@ -734,24 +665,24 @@
       "url": "https://huggingface.co/google/medgemma-2-E4B-it",
       "pipelineTag": "any-to-any",
       "libraryName": "transformers",
-      "likeCount": 288,
-      "downloads": 4575,
+      "likeCount": 399,
+      "downloads": 5849,
       "createdAt": "2026-12-01T10:29:45.000Z",
       "installCommand": "huggingface-cli download google/medgemma-2-E4B-it"
     },
     {
-      "id": "hf-model:Lightricks/LTX-2.5",
+      "id": "hf-model:black-forest-labs/flung-8b",
       "source": "huggingface",
       "kind": "model",
-      "name": "LTX-2.5",
-      "owner": "Lightricks",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "pipelineTag": "image-to-video",
-      "libraryName": "diffusion-single-file",
-      "likeCount": 14432,
-      "downloads": 3151674,
-      "createdAt": "2026-07-23T07:55:24.000Z",
-      "installCommand": "huggingface-cli download Lightricks/LTX-2.5"
+      "name": "flung-8b",
+      "owner": "black-forest-labs",
+      "url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "pipelineTag": "text-generation",
+      "libraryName": "transformers",
+      "likeCount": 329,
+      "downloads": 2217,
+      "createdAt": "2026-12-04T09:17:50.000Z",
+      "installCommand": "huggingface-cli download black-forest-labs/flung-8b"
     },
     {
       "id": "hf-model:Qwen/Qwen4-35B-A3B-FP8",
@@ -762,10 +693,91 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
       "pipelineTag": "image-text-to-text",
       "libraryName": "transformers",
-      "likeCount": 538,
-      "downloads": 62978,
+      "likeCount": 642,
+      "downloads": 91155,
       "createdAt": "2026-12-03T02:46:44.000Z",
       "installCommand": "huggingface-cli download Qwen/Qwen4-35B-A3B-FP8"
+    },
+    {
+      "id": "hf-model:ibm-granite/granite-docling-v2-2b",
+      "source": "huggingface",
+      "kind": "model",
+      "name": "granite-docling-v2-2b",
+      "owner": "ibm-granite",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "pipelineTag": "image-text-to-text",
+      "libraryName": "transformers",
+      "likeCount": 753,
+      "downloads": 15436,
+      "createdAt": "2026-11-23T14:03:57.000Z",
+      "installCommand": "huggingface-cli download ibm-granite/granite-docling-v2-2b"
+    },
+    {
+      "id": "hf-model:orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "source": "huggingface",
+      "kind": "model",
+      "name": "Qwen4-35B-A3B-abliterated-GGUF",
+      "owner": "orcarouter",
+      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "pipelineTag": "text-generation",
+      "libraryName": "gguf",
+      "likeCount": 851,
+      "downloads": 260664,
+      "createdAt": "2026-12-04T05:56:38.000Z",
+      "installCommand": "huggingface-cli download orcarouter/Qwen4-35B-A3B-abliterated-GGUF"
+    },
+    {
+      "id": "hf-model:Lightricks/LTX-2.5",
+      "source": "huggingface",
+      "kind": "model",
+      "name": "LTX-2.5",
+      "owner": "Lightricks",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "pipelineTag": "image-to-video",
+      "libraryName": "diffusion-single-file",
+      "likeCount": 14609,
+      "downloads": 3164041,
+      "createdAt": "2026-07-23T07:55:24.000Z",
+      "installCommand": "huggingface-cli download Lightricks/LTX-2.5"
+    },
+    {
+      "id": "hf-model:OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "source": "huggingface",
+      "kind": "model",
+      "name": "Qwen4-35B-A3B-Uncensored",
+      "owner": "OpenUncensored",
+      "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "pipelineTag": "image-text-to-text",
+      "libraryName": "transformers",
+      "likeCount": 435,
+      "downloads": 6679,
+      "createdAt": "2026-12-04T03:04:45.000Z",
+      "installCommand": "huggingface-cli download OpenUncensored/Qwen4-35B-A3B-Uncensored"
+    },
+    {
+      "id": "hf-model:LumineResearch/Lumine2",
+      "source": "huggingface",
+      "kind": "model",
+      "name": "Lumine2",
+      "owner": "LumineResearch",
+      "url": "https://huggingface.co/LumineResearch/Lumine2",
+      "pipelineTag": "image-text-to-text",
+      "likeCount": 551,
+      "downloads": 4014,
+      "createdAt": "2026-12-02T00:04:35.000Z",
+      "installCommand": "huggingface-cli download LumineResearch/Lumine2"
+    },
+    {
+      "id": "hf-space:baidu/Unlimited-SVG",
+      "source": "huggingface",
+      "kind": "space",
+      "name": "Unlimited-SVG",
+      "owner": "baidu",
+      "displayName": "Unlimited SVG",
+      "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
+      "sdk": "gradio",
+      "likeCount": 187,
+      "createdAt": "2026-11-30T12:44:51.000Z"
     },
     {
       "id": "hf-space:kandinskylab/Kandinsky-ImageSR-2.0-Demo",
@@ -777,20 +789,8 @@
       "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "description": "One-step image enhancement and super-resolution",
       "sdk": "gradio",
-      "likeCount": 294,
+      "likeCount": 350,
       "createdAt": "2026-11-25T12:32:06.000Z"
-    },
-    {
-      "id": "hf-space:baidu/Unlimited-SVG",
-      "source": "huggingface",
-      "kind": "space",
-      "name": "Unlimited-SVG",
-      "owner": "baidu",
-      "displayName": "Unlimited SVG",
-      "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
-      "sdk": "gradio",
-      "likeCount": 134,
-      "createdAt": "2026-11-30T12:44:51.000Z"
     },
     {
       "id": "hf-space:google/cellgemma",
@@ -802,98 +802,8 @@
       "url": "https://huggingface.co/spaces/google/cellgemma",
       "description": "Single-cell drug & CRISPR predictions with CellGemma",
       "sdk": "gradio",
-      "likeCount": 138,
-      "createdAt": "2026-10-30T08:09:58.000Z"
-    },
-    {
-      "id": "hf-space:dlouapre/looped-transformers",
-      "source": "huggingface",
-      "kind": "space",
-      "name": "looped-transformers",
-      "owner": "dlouapre",
-      "displayName": "Looped transformers: thinking twice with the same weights",
-      "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
-      "description": "How looped transformers work, tested on tiny models",
-      "sdk": "docker",
-      "likeCount": 176,
-      "createdAt": "2026-11-25T12:27:03.000Z"
-    },
-    {
-      "id": "hf-space:traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora",
-      "source": "huggingface",
-      "kind": "space",
-      "name": "Wan_2.2_I2V_14B_Custom_Lora",
-      "owner": "traderharikrishna",
-      "displayName": "Wan2.2 14B Custom Lora,Fast Options, ZeroGPU cost, settings profiles",
-      "url": "https://huggingface.co/spaces/traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora",
-      "sdk": "gradio",
       "likeCount": 165,
-      "createdAt": "2026-08-17T11:08:45.000Z"
-    },
-    {
-      "id": "hf-space:MiniMaxAI/minimax-h3-image",
-      "source": "huggingface",
-      "kind": "space",
-      "name": "minimax-h3-image",
-      "owner": "MiniMaxAI",
-      "displayName": "MiniMax-H3-Image",
-      "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
-      "description": "Text-to-image and multi-image editing in 6 steps",
-      "sdk": "gradio",
-      "likeCount": 481,
-      "createdAt": "2026-11-09T13:26:35.000Z"
-    },
-    {
-      "id": "hf-space:hugging-apps/bfs-best-face-swap",
-      "source": "huggingface",
-      "kind": "space",
-      "name": "bfs-best-face-swap",
-      "owner": "hugging-apps",
-      "displayName": "BFS Best Face Swap",
-      "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
-      "description": "Head swap with the BFS LoRA on Qwen-Image-2.1 (+turbo)",
-      "sdk": "gradio",
-      "likeCount": 1108,
-      "createdAt": "2026-09-27T18:26:19.000Z"
-    },
-    {
-      "id": "hf-space:rdata92/LTX-2.3-10Eros",
-      "source": "huggingface",
-      "kind": "space",
-      "name": "LTX-2.3-10Eros",
-      "owner": "rdata92",
-      "displayName": "LTX 2.3 10Eros Image-to-Video",
-      "url": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros",
-      "description": "ltx 2.3 improved image-to-video with 10eros & native audio",
-      "sdk": "gradio",
-      "likeCount": 369,
-      "createdAt": "2026-10-15T12:54:41.000Z"
-    },
-    {
-      "id": "hf-space:ibm-granite/granite-docling-v2-playground",
-      "source": "huggingface",
-      "kind": "space",
-      "name": "granite-docling-v2-playground",
-      "owner": "ibm-granite",
-      "displayName": "Granite Docling V2 Playground",
-      "url": "https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground",
-      "description": "Drop a page, get DocLang",
-      "sdk": "gradio",
-      "likeCount": 88,
-      "createdAt": "2026-10-13T12:39:55.000Z"
-    },
-    {
-      "id": "hf-space:rdata92/qwen-image-21-uncensored",
-      "source": "huggingface",
-      "kind": "space",
-      "name": "qwen-image-21-uncensored",
-      "owner": "rdata92",
-      "displayName": "Qwen Image 2.1 Uncensored",
-      "url": "https://huggingface.co/spaces/rdata92/qwen-image-21-uncensored",
-      "description": "Uncensored Qwen-Image-2.1 generate + edit",
-      "sdk": "gradio",
-      "likeCount": 208,
-      "createdAt": "2026-11-15T10:11:11.000Z"
+      "createdAt": "2026-10-30T08:09:58.000Z"
     },
     {
       "id": "hf-space:harness-hub/harness-leaderboard",
@@ -905,8 +815,60 @@
       "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
       "description": "Which coding-agent harness should you use for your model?",
       "sdk": "docker",
-      "likeCount": 621,
+      "likeCount": 679,
       "createdAt": "2026-10-15T06:00:13.000Z"
+    },
+    {
+      "id": "hf-space:MiniMaxAI/minimax-h3-image",
+      "source": "huggingface",
+      "kind": "space",
+      "name": "minimax-h3-image",
+      "owner": "MiniMaxAI",
+      "displayName": "MiniMax-H3-Image",
+      "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
+      "description": "Text-to-image and multi-image editing in 6 steps",
+      "sdk": "gradio",
+      "likeCount": 521,
+      "createdAt": "2026-11-09T13:26:35.000Z"
+    },
+    {
+      "id": "hf-space:rdata92/qwen-image-21-uncensored",
+      "source": "huggingface",
+      "kind": "space",
+      "name": "qwen-image-21-uncensored",
+      "owner": "rdata92",
+      "displayName": "Qwen Image 2.1 Uncensored",
+      "url": "https://huggingface.co/spaces/rdata92/qwen-image-21-uncensored",
+      "description": "Uncensored Qwen-Image-2.1 generate + edit",
+      "sdk": "gradio",
+      "likeCount": 273,
+      "createdAt": "2026-11-15T10:11:11.000Z"
+    },
+    {
+      "id": "hf-space:rdata92/LTX-2.3-10Eros",
+      "source": "huggingface",
+      "kind": "space",
+      "name": "LTX-2.3-10Eros",
+      "owner": "rdata92",
+      "displayName": "LTX 2.3 10Eros Image-to-Video",
+      "url": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros",
+      "description": "ltx 2.3 improved image-to-video with 10eros & native audio",
+      "sdk": "gradio",
+      "likeCount": 407,
+      "createdAt": "2026-10-15T12:54:41.000Z"
+    },
+    {
+      "id": "hf-space:dlouapre/looped-transformers",
+      "source": "huggingface",
+      "kind": "space",
+      "name": "looped-transformers",
+      "owner": "dlouapre",
+      "displayName": "Looped transformers: thinking twice with the same weights",
+      "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
+      "description": "How looped transformers work, tested on tiny models",
+      "sdk": "docker",
+      "likeCount": 195,
+      "createdAt": "2026-11-25T12:27:03.000Z"
     },
     {
       "id": "hf-space:waitinghere/Krea2T-Revamped",
@@ -918,8 +880,21 @@
       "url": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped",
       "description": "Edit one image from a prompt. Keep the look consistent.",
       "sdk": "gradio",
-      "likeCount": 277,
+      "likeCount": 297,
       "createdAt": "2026-10-19T03:38:31.000Z"
+    },
+    {
+      "id": "hf-space:hugging-apps/bfs-best-face-swap",
+      "source": "huggingface",
+      "kind": "space",
+      "name": "bfs-best-face-swap",
+      "owner": "hugging-apps",
+      "displayName": "BFS Best Face Swap",
+      "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
+      "description": "Head swap with the BFS LoRA on Qwen-Image-2.1 (+turbo)",
+      "sdk": "gradio",
+      "likeCount": 1152,
+      "createdAt": "2026-09-27T18:26:19.000Z"
     },
     {
       "id": "hf-space:Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing",
@@ -931,8 +906,21 @@
       "url": "https://huggingface.co/spaces/Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing",
       "description": "generate a video from an image with a text prompt with text",
       "sdk": "gradio",
-      "likeCount": 92,
+      "likeCount": 144,
       "createdAt": "2026-11-05T09:37:48.000Z"
+    },
+    {
+      "id": "hf-space:selfit-camera/Omni-Image-Editor",
+      "source": "huggingface",
+      "kind": "space",
+      "name": "Omni-Image-Editor",
+      "owner": "selfit-camera",
+      "displayName": "Omni Image Editor",
+      "url": "https://huggingface.co/spaces/selfit-camera/Omni-Image-Editor",
+      "description": "Image edit, text to image, image upscale, remove watermark",
+      "sdk": "gradio",
+      "likeCount": 2957,
+      "createdAt": "2025-12-13T03:04:18.000Z"
     },
     {
       "id": "hf-space:amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
@@ -944,60 +932,72 @@
       "url": "https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
       "description": "Fast, cheap MOSS Edit + Qwen Turbo, Outfit Swap, Face Swap",
       "sdk": "gradio",
-      "likeCount": 225,
+      "likeCount": 262,
       "createdAt": "2026-09-25T09:54:39.000Z"
     },
     {
-      "id": "hf-space:hugging-apps/inkling-2-mini-3d-coder",
+      "id": "hf-space:aet256/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
       "source": "huggingface",
       "kind": "space",
-      "name": "inkling-2-mini-3d-coder",
-      "owner": "hugging-apps",
-      "displayName": "Inkling 2 Mini-3D-Coder",
-      "url": "https://huggingface.co/spaces/hugging-apps/inkling-2-mini-3d-coder",
-      "description": "Text to interactive Three.js 3D scenes",
+      "name": "Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
+      "owner": "aet256",
+      "displayName": "QIE-2511 Rapid-AIO LoRAs Fast (Experimental)",
+      "url": "https://huggingface.co/spaces/aet256/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
+      "description": "Demo of the Collection of Qwen Image Edit LoRAs",
       "sdk": "gradio",
-      "likeCount": 49,
-      "createdAt": "2026-11-29T03:34:08.000Z"
+      "likeCount": 571,
+      "createdAt": "2026-02-27T11:06:16.000Z"
     },
     {
-      "id": "hf-space:Lakonik/pi-H3",
+      "id": "hf-space:trl-lib/trl-recipes",
       "source": "huggingface",
       "kind": "space",
-      "name": "pi-H3",
-      "owner": "Lakonik",
-      "displayName": "pi-H3",
-      "url": "https://huggingface.co/spaces/Lakonik/pi-H3",
-      "description": "MiniMax H3 video in 2–4 steps without a VAE decoder",
-      "sdk": "gradio",
-      "likeCount": 249,
-      "createdAt": "2026-11-09T04:59:51.000Z"
+      "name": "trl-recipes",
+      "owner": "trl-lib",
+      "displayName": "TRL Recipes",
+      "url": "https://huggingface.co/spaces/trl-lib/trl-recipes",
+      "description": "Reproducible training recipes built with TRL",
+      "sdk": "static",
+      "likeCount": 27,
+      "createdAt": "2026-11-13T10:03:26.000Z"
     },
     {
-      "id": "hf-space:HikariDawn/CodecOPSD-H3-Ref2VA",
+      "id": "hf-space:openbmb/MiniCPM5-15B-A2.5B-Demo",
       "source": "huggingface",
       "kind": "space",
-      "name": "CodecOPSD-H3-Ref2VA",
-      "owner": "HikariDawn",
-      "displayName": "CodecOPSD H3 Ref2VA",
-      "url": "https://huggingface.co/spaces/HikariDawn/CodecOPSD-H3-Ref2VA",
-      "description": "Amazingly fast MiniMax-H3 Ref2VA via reference compression",
+      "name": "MiniCPM5-15B-A2.5B-Demo",
+      "owner": "openbmb",
+      "displayName": "MiniCPM5 15B A2.5B Demo",
+      "url": "https://huggingface.co/spaces/openbmb/MiniCPM5-15B-A2.5B-Demo",
+      "description": "Official demo: MiniCPM5-15B-A2.5B",
       "sdk": "gradio",
-      "likeCount": 62,
-      "createdAt": "2026-11-23T21:33:21.000Z"
+      "likeCount": 28,
+      "createdAt": "2026-11-20T10:30:00.000Z"
     },
     {
-      "id": "hf-space:akhaliq/Unlimited-SVG-ZeroGPU",
+      "id": "hf-space:baidu/ernie-5.5-flash-preview",
       "source": "huggingface",
       "kind": "space",
-      "name": "Unlimited-SVG-ZeroGPU",
-      "owner": "akhaliq",
-      "displayName": "Unlimited SVG · ZeroGPU Studio",
-      "url": "https://huggingface.co/spaces/akhaliq/Unlimited-SVG-ZeroGPU",
-      "description": "Turn any image into an editable SVG, live on ZeroGPU",
+      "name": "ernie-5.5-flash-preview",
+      "owner": "baidu",
+      "displayName": "ERNIE 5.5 Flash Studio",
+      "url": "https://huggingface.co/spaces/baidu/ernie-5.5-flash-preview",
       "sdk": "gradio",
-      "likeCount": 31,
-      "createdAt": "2026-12-01T08:27:04.000Z"
+      "likeCount": 26,
+      "createdAt": "2026-11-25T08:02:47.000Z"
+    },
+    {
+      "id": "hf-space:nvidia/simready-central",
+      "source": "huggingface",
+      "kind": "space",
+      "name": "simready-central",
+      "owner": "nvidia",
+      "displayName": "SimReady Central",
+      "url": "https://huggingface.co/spaces/nvidia/simready-central",
+      "description": "Find, use, and contribute simulation-ready OpenUSD assets",
+      "sdk": "docker",
+      "likeCount": 480,
+      "createdAt": "2026-09-28T14:52:11.000Z"
     }
   ]
 }
