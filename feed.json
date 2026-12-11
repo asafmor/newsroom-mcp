@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:31:05.886Z",
+  "generatedAt": "2026-12-11T21:33:02.548Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -713,6 +713,27 @@
       ],
       "tags": [
         "regulation"
+      ]
+    },
+    {
+      "id": "c32d9413-6450-4977-b7ff-28e53cf11ced",
+      "title": "OpenAI introduces GPT-6.3 Astra, its new flagship model",
+      "summary": "OpenAI introduced GPT-6.3 Astra, calling it its new flagship model \"for your hardest work.\" It succeeds GPT-6.2 Astra, which launched in November; OpenAI's announcement doesn't yet detail benchmarks, pricing, or availability.",
+      "importanceScore": 0.82,
+      "relevanceScore": 0.95,
+      "firstSeenAt": "2026-12-11T21:32:48.970Z",
+      "lastMeaningfulUpdateAt": "2026-12-11T21:32:48.970Z",
+      "sources": [
+        {
+          "providerName": "OpenAI News",
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "publishedAt": "2026-12-11T19:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "model-release"
       ]
     },
     {
@@ -2242,6 +2263,25 @@
       ]
     },
     {
+      "id": "0160904e-4afb-4e18-b271-b596f95146df",
+      "title": "Security clearances could trip up any US plan to nationalize AI, Gizmodo argues",
+      "summary": "Gizmodo argues that Silicon Valley's lifestyle norms, including psychedelic use and polyamory, could make it hard for AI lab staff to get security clearances, complicating any US government plan to nationalize AI development.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-11T21:32:51.982Z",
+      "lastMeaningfulUpdateAt": "2026-12-11T21:32:51.982Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Silicon Valley’s Psychedelic Polyamorists Could Derail America’s Plans to Nationalize AI",
+          "url": "https://gizmodo.com/silicon-valleys-psychedelic-polyamorists-could-derail-americas-plans-to-nationalize-ai-2000851884",
+          "publishedAt": "2026-12-11T20:00:44.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "47625677-f21b-47e3-934b-1efb2e0568d2",
       "title": "Putin wants to hide Russia's data centers and floats partnering with the US on them",
       "summary": "Russian President Vladimir Putin wants to put data centers in hard-to-find locations, and said he hopes to partner with the US on data center development.",
@@ -2362,48 +2402,8 @@
       "tags": [
         "product-launch"
       ]
-    },
-    {
-      "id": "63c6fbce-ff46-47fc-9c91-0808770bd61e",
-      "title": "CIA Director John Ratcliffe calls AI a \"digital nuclear weapon\" as China closes the gap",
-      "summary": "CIA Director John Ratcliffe compared AI to \"digital nuclear weapons\" and warned that China is steadily narrowing the US lead in advanced AI, Mashable reports.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-11T15:42:28.467Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:42:28.467Z",
-      "sources": [
-        {
-          "providerName": "Mashable AI",
-          "title": "AI Is Like A Digital Nuclear Weapon, CIA Chief Warns As China Closes Gap With US",
-          "url": "https://in.mashable.com/tech/117028/ai-is-like-a-digital-nuclear-weapon-cia-chief-warns-as-china-closes-gap-with-us",
-          "publishedAt": "2026-12-08T07:33:36.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "2ecbc80b-3bdc-4658-9750-8a50f6e02849",
-      "title": "Longtime Google engineer quits after 14 years, citing concerns over the company's AI risks",
-      "summary": "A senior Google engineer has resigned after 14 years and spoken out, questioning the company's approach to AI development and safety, Mashable reports.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-11T15:42:26.415Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:42:26.415Z",
-      "sources": [
-        {
-          "providerName": "Mashable AI",
-          "title": "Longtime Google Engineer Breaks Silence on AI Risks Following Sudden Exit",
-          "url": "https://in.mashable.com/tech/117202/google-employee-resigns-after-14-years-questions-companys-approach-to-ai-development",
-          "publishedAt": "2026-12-11T11:38:40.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
     }
   ],
-  "totalCount": 91,
+  "totalCount": 93,
   "hasMore": true
 }
