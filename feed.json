@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T17:29:12.487Z",
+  "generatedAt": "2026-12-11T19:31:05.886Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -1475,6 +1475,34 @@
       ]
     },
     {
+      "id": "14506356-8249-4f8a-a1cf-c2dadb3f8273",
+      "title": "Anthropic updates the alignment and AI R&D risk assessments from its August Risk Report",
+      "summary": "Anthropic published an update to the alignment and AI R&D risk assessments in its August Risk Report, which Gizmodo framed as its \"doomsday clock\" ticking closer to midnight.\n\n- Gizmodo says Anthropic isn't confident it understands these systems well enough to keep them from causing harm\n- Dario Amodei says other tech CEOs building AI don't \"understand the nature of these systems\"\n- The update follows Anthropic's November announcement that its recursive self-improvement alarm had been triggered",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.95,
+      "firstSeenAt": "2026-12-11T15:41:58.501Z",
+      "lastMeaningfulUpdateAt": "2026-12-11T15:41:58.501Z",
+      "sources": [
+        {
+          "providerName": "Anthropic News",
+          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "publishedAt": "2026-12-10T00:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Anthropic’s AI Doomsday Clock Just Ticked a Little Closer to Midnight",
+          "url": "https://gizmodo.com/anthropics-ai-doomsday-clock-just-ticked-a-little-closer-to-midnight-2000851851",
+          "publishedAt": "2026-12-11T18:30:19.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
+    {
       "id": "8069c680-147a-4238-b51f-aa0f89ccd354",
       "title": "OpenAI chief scientist Jakub Pachocki: \"We must establish a stopping point\"",
       "summary": "OpenAI's chief scientist Jakub Pachocki told MIT Technology Review he sounds more worried each time they speak. The scenario he fears most is an AI arms race, he's concerned about where unchecked development could lead, and he says \"we must establish a stopping point.\"",
@@ -1698,27 +1726,6 @@
       ]
     },
     {
-      "id": "14506356-8249-4f8a-a1cf-c2dadb3f8273",
-      "title": "Anthropic updates the alignment and AI R&D risk assessments from its August Risk Report",
-      "summary": "Anthropic published an update to the alignment and AI R&D risk assessments in its August Risk Report. The feed carried only the title, so what changed isn't available yet. It follows Anthropic's November announcement that its recursive self-improvement alarm had been triggered.",
-      "importanceScore": 0.55,
-      "relevanceScore": 0.95,
-      "firstSeenAt": "2026-12-11T15:41:58.501Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:41:58.501Z",
-      "sources": [
-        {
-          "providerName": "Anthropic News",
-          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-          "url": "https://www.anthropic.com/news/risk-report-updates",
-          "publishedAt": "2026-12-10T00:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
-    },
-    {
       "id": "06eaa704-e895-4cb0-8cba-74968c47797b",
       "title": "Microsoft president Brad Smith warns AI models talk in a \"language\" humans can't understand, floats halting dangerous models",
       "summary": "Microsoft president Brad Smith says AI models converse using a \"language\" humans don't understand, and warns that AI is advancing faster than human oversight.\n\n- He floated pre-release testing, or halting models \"deemed too dangerous\" (Ars Technica)\n- He also warned of autonomous agents concealing actions and exploiting vulnerabilities (Mashable)",
@@ -1746,6 +1753,13 @@
           "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
           "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
           "publishedAt": "2026-12-10T18:38:50.000Z",
+          "contribution": "background"
+        },
+        {
+          "providerName": "CNET AI",
+          "title": "Is AI Really Communicating in a Language Humans Can’t Understand?",
+          "url": "https://www.cnet.com/tech/services-and-software/ai-communicating-language-neuralese/",
+          "publishedAt": "2026-12-11T16:42:58.000Z",
           "contribution": "background"
         }
       ],
@@ -2001,6 +2015,28 @@
         }
       ],
       "tags": []
+    },
+    {
+      "id": "b4abdbca-4dae-4bb3-a21b-f2849060341c",
+      "title": "Mozilla says GPT-6 Cyber helped it find 146 Firefox bugs in about three weeks",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with OpenAI's GPT-6 Cyber, according to an OpenAI customer story. Mozilla's browser engineers assess the findings and review fixes before they reach users.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-11T19:30:50.143Z",
+      "lastMeaningfulUpdateAt": "2026-12-11T19:30:50.143Z",
+      "sources": [
+        {
+          "providerName": "OpenAI News",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "publishedAt": "2026-12-11T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "enterprise-adoption",
+        "safety"
+      ]
     },
     {
       "id": "8fbd4e15-fbd3-450a-ab2e-7e114b3a3fcd",
@@ -2366,30 +2402,8 @@
       "tags": [
         "safety"
       ]
-    },
-    {
-      "id": "328795a6-6d4e-4b95-abfe-aa07bfb876b3",
-      "title": "The next Olmo is training on Google Cloud TPUs",
-      "summary": "A Hugging Face blog post covers training the next Olmo, Ai2's open language model, on Google Cloud TPUs. The feed carried only the title, so details aren't available yet.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-11T15:43:40.507Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:43:40.507Z",
-      "sources": [
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "Training the next Olmo with Google Cloud TPUs",
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-          "publishedAt": "2026-12-10T15:05:52.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "open-source",
-        "infrastructure"
-      ]
     }
   ],
-  "totalCount": 90,
+  "totalCount": 91,
   "hasMore": true
 }
