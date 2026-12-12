@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:38:27.283Z",
+  "generatedAt": "2026-12-12T07:39:34.741Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -1960,6 +1960,28 @@
       ]
     },
     {
+      "id": "baf74609-ec82-4a77-ab34-d926c6508deb",
+      "title": "Cloudflare open-sources Infire, its Rust inference engine, claiming up to 44% faster prefill than SGLang",
+      "summary": "Cloudflare open-sourced Infire, the Rust LLM inference engine it built with disaggregated prefill over RDMA. It reports up to 44% faster prefill than SGLang on Kimi K2.7 Code, and is releasing Infire as a reference implementation along with lessons from building it.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-12T07:39:28.239Z",
+      "lastMeaningfulUpdateAt": "2026-12-12T07:39:28.239Z",
+      "sources": [
+        {
+          "providerName": "Cloudflare Blog",
+          "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+          "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+          "publishedAt": "2026-12-11T14:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "open-source",
+        "infrastructure"
+      ]
+    },
+    {
       "id": "8f62536c-13b4-4360-b287-acf63c6eac8e",
       "title": "Delta Air Lines sued over alleged AI \"surveillance pricing\"",
       "summary": "Delta Air Lines faces a lawsuit alleging it used AI for surveillance pricing. The airline told Gizmodo it has \"zero tolerance for discriminatory or predatory pricing.\"",
@@ -2402,29 +2424,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "db3147c2-3c86-4803-b6ef-80c01f361ee3",
-      "title": "Intuit brings QuickBooks into Claude with plugins for businesses and accountants",
-      "summary": "Intuit's QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-11T15:42:48.265Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:42:48.265Z",
-      "sources": [
-        {
-          "providerName": "Claude Blog",
-          "title": "Bringing QuickBooks Financial Platform into Claude",
-          "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
-          "publishedAt": "2026-12-08T00:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "enterprise-adoption"
-      ]
     }
   ],
-  "totalCount": 92,
+  "totalCount": 93,
   "hasMore": true
 }
