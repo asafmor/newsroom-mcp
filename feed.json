@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T01:35:51.156Z",
+  "generatedAt": "2026-12-12T03:37:41.568Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -1419,6 +1419,27 @@
       ]
     },
     {
+      "id": "0c8778fa-34bb-478d-b749-29df4dc9d41c",
+      "title": "Congress's shutdown-averting bill lets Trump nominate a pro-AI head of the U.S. Copyright Office",
+      "summary": "The bill Congress passed to avert a government shutdown gives President Trump the authority to nominate the head of the U.S. Copyright Office, opening the door to a pro-AI copyright chief, Gizmodo reports.",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-12-12T03:37:32.874Z",
+      "lastMeaningfulUpdateAt": "2026-12-12T03:37:32.874Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Congress Votes to Let Trump Try to Trample the U.S. Copyright Office",
+          "url": "https://gizmodo.com/congress-votes-to-let-trump-try-to-trample-the-u-s-copyright-office-2000852049",
+          "publishedAt": "2026-12-12T02:59:21.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "regulation"
+      ]
+    },
+    {
       "id": "fa53c8a4-7648-4c23-83c2-6dbe98e46472",
       "title": "UK opens an antitrust probe into Meta for blocking rival AI agents from WhatsApp, as Meta bans Muse rival Instinct",
       "summary": "Meta's control over which AI agents can run on WhatsApp is drawing regulatory scrutiny.\n\n- The UK's Competition and Markets Authority is investigating Meta for blocking third-party AI agents from WhatsApp, and might force it to let rivals run on the app until the probe wraps up\n- Meta is banning Instinct, a rival to its Muse agent, from WhatsApp in the US and most other countries, according to Instinct's founder\n- Meta says it doesn't allow \"general purpose AI assistants\" to use its platform",
@@ -1439,6 +1460,13 @@
           "title": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
           "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
           "publishedAt": "2026-12-10T22:50:58.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "CNET AI",
+          "title": "Meta Will Start Blocking AI Agents From WhatsApp",
+          "url": "https://www.cnet.com/tech/services-and-software/meta-is-blocking-ai-agents-from-whatsapp/",
+          "publishedAt": "2026-12-11T22:27:30.000Z",
           "contribution": "supporting"
         }
       ],
@@ -2395,29 +2423,8 @@
       "tags": [
         "enterprise-adoption"
       ]
-    },
-    {
-      "id": "0a6fb612-bbe7-4f29-87dc-78296613bdbf",
-      "title": "Claude Tag is now generally available in Slack",
-      "summary": "Claude Tag is now generally available in Slack, letting users tag @Claude like a teammate or have it monitor a channel to triage, investigate, and finish work alongside the team.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-11T15:42:46.117Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:42:46.117Z",
-      "sources": [
-        {
-          "providerName": "Claude Blog",
-          "title": "Claude Tag is now generally available in Slack",
-          "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
-          "publishedAt": "2026-12-08T00:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
     }
   ],
-  "totalCount": 91,
+  "totalCount": 92,
   "hasMore": true
 }
