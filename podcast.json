@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:45:39.629Z",
+  "generatedAt": "2026-12-12T01:12:06.016Z",
   "episodes": [
     {
       "id": "podcast-2026-W50",
@@ -20,8 +20,13 @@
       "totalCharacterCount": 6271,
       "voice": "alloy",
       "instructions": "warm, clear, moderate pace, professional newsroom narrator",
-      "audioStatus": "pending",
-      "audio": null,
+      "audioStatus": "ready",
+      "audio": {
+        "url": "audio/podcast-2026-W50.mp3",
+        "durationSeconds": 364,
+        "sizeBytes": 2914796,
+        "mimeType": "audio/mpeg"
+      },
       "failureReason": null
     },
     {
