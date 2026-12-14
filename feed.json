@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T18:10:00.952Z",
+  "generatedAt": "2026-12-14T20:12:04.826Z",
   "stories": [
     {
       "id": "045b1484-7cfe-479a-93e9-eeda67093d4b",
@@ -77,6 +77,27 @@
       "tags": [
         "funding",
         "safety"
+      ]
+    },
+    {
+      "id": "49cc13b7-df7e-48f5-a310-85237f4014db",
+      "title": "ChatGPT can now use your computer in real time as you talk to it, with a feature called Skydive",
+      "summary": "OpenAI's new Skydive feature lets ChatGPT operate your computer while you give it instructions, responding to commands nearly instantaneously rather than running as a slow, hands-off agent.",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-14T20:11:50.171Z",
+      "lastMeaningfulUpdateAt": "2026-12-14T20:11:50.171Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "ChatGPT can now use your computer while you tell it what to do",
+          "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+          "publishedAt": "2026-12-14T19:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
       ]
     },
     {
@@ -1412,9 +1433,30 @@
       ]
     },
     {
+      "id": "55ec2461-71a8-4628-bfb0-27742e8be5cf",
+      "title": "Chipotle puts AI in charge of directing its kitchen workers and names a VP of AI",
+      "summary": "Chipotle is using AI to direct work in its restaurant kitchens, effectively giving staff an AI boss, and has named Graham Ganssle its new VP of AI.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-12-14T20:11:52.406Z",
+      "lastMeaningfulUpdateAt": "2026-12-14T20:11:52.406Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Chipotle’s Kitchen Workers Have a New Boss: AI",
+          "url": "https://gizmodo.com/chipotles-kitchen-workers-have-a-new-boss-ai-2000852399",
+          "publishedAt": "2026-12-14T19:15:58.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "enterprise-adoption"
+      ]
+    },
+    {
       "id": "3dc49035-8d7b-49ca-8c7e-174143707140",
       "title": "OpenAI and Anthropic say their models found weaknesses in some internet encryption, backing a faster move to post-quantum standards",
-      "summary": "OpenAI and Anthropic say their AI models found weaknesses in some of the cryptography used online, the finding behind the urgent industry and government push toward post-quantum encryption.\n\n- New: In a joint statement, the two labs back faster adoption of NIST's post-quantum standards, which they say are unaffected\n- Eight of the world's biggest tech companies and US security agencies had already urged the shift, and the NSA advised an immediate move to quantum-safe crypto\n- The NSA has also asked AI labs to stop trying to break cryptography, per Gizmodo\n- Cloudflare CEO Matthew Prince warned the threat reaches passwords and bank accounts (Mashable); Hugging Face has added post-quantum SSH to the Hub\n- MIT Technology Review argues the scare exposed a communication problem that isn't going away",
+      "summary": "OpenAI and Anthropic say their AI models found weaknesses in some of the cryptography used online, the finding behind the urgent industry and government push toward post-quantum encryption.\n\n- In a joint statement, the two labs back faster adoption of NIST's post-quantum standards, which they say are unaffected\n- Eight of the world's biggest tech companies and US security agencies had already urged the shift, and the NSA advised an immediate move to quantum-safe crypto\n- The NSA has also asked AI labs to stop trying to break cryptography, per Gizmodo\n- Cloudflare CEO Matthew Prince warned the threat reaches passwords and bank accounts (Mashable); Hugging Face has added post-quantum SSH to the Hub\n- MIT Technology Review argues the scare exposed a communication problem that isn't going away\n- On 60 Minutes, Anthropic CEO Dario Amodei said AI didn't break encryption, it was already broken, and that AI will ultimately help build more secure infrastructure",
       "importanceScore": 0.82,
       "relevanceScore": 0.9,
       "firstSeenAt": "2026-12-03T08:54:36.023Z",
@@ -1503,6 +1545,13 @@
           "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
           "publishedAt": "2026-12-12T13:00:00.000Z",
           "contribution": "background"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Dario Amodei Says AI Didn’t Break Encryption, It Was Already Broken",
+          "url": "https://gizmodo.com/dario-amodei-says-ai-didnt-break-encryption-it-was-already-broken-2000852413",
+          "publishedAt": "2026-12-14T18:45:21.000Z",
+          "contribution": "supporting"
         }
       ],
       "tags": [
@@ -1675,6 +1724,13 @@
           "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
           "publishedAt": "2026-12-14T17:01:57.000Z",
           "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
+          "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
+          "publishedAt": "2026-12-14T18:52:47.000Z",
+          "contribution": "supporting"
         }
       ],
       "tags": [
@@ -1702,6 +1758,25 @@
       "tags": [
         "regulation"
       ]
+    },
+    {
+      "id": "23c1eca6-2ffe-469e-acbb-ad395b30caab",
+      "title": "Merriam-Webster names \"agency\" its 2026 Word of the Year, a nod to human control in the age of AI",
+      "summary": "Merriam-Webster picked \"agency\" as its 2026 Word of the Year. CNET reads it as capturing both new trepidation about AI and a resolution that humans still hold control.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.55,
+      "firstSeenAt": "2026-12-14T20:11:54.320Z",
+      "lastMeaningfulUpdateAt": "2026-12-14T20:11:54.320Z",
+      "sources": [
+        {
+          "providerName": "CNET AI",
+          "title": "Merriam-Webster’s 2026 Word of the Year Reminds Us That We Still Have Control in the Age of AI",
+          "url": "https://www.cnet.com/tech/services-and-software/merriam-websters-2026-word-of-the-year-agency-ai-human/",
+          "publishedAt": "2026-12-14T16:07:03.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "b8597814-a45d-41cf-a31b-b9bf433adace",
@@ -2416,72 +2491,8 @@
       "tags": [
         "regulation"
       ]
-    },
-    {
-      "id": "d68aaa87-ed58-458f-8a12-b2a89f61805b",
-      "title": "Obama says AI CEOs really do believe the technology could kill us all",
-      "summary": "Former President Barack Obama said the CEOs building AI genuinely believe it could pose an existential threat, even as they keep building it.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-12-11T17:28:54.633Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T17:28:54.633Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Obama Wants You to Know the CEOs Really Do Think AI Could Kill Us All",
-          "url": "https://gizmodo.com/obama-wants-you-to-know-the-ceos-really-do-think-ai-could-kill-us-all-2000850951",
-          "publishedAt": "2026-12-09T22:11:39.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety",
-        "opinion"
-      ]
-    },
-    {
-      "id": "ee991e60-bc35-429b-8d65-d2689a80bcf9",
-      "title": "Study finds air pollution from SpaceX's Colossus 2 data center is detectable from space",
-      "summary": "A new study finds that air pollution from SpaceX's Colossus 2 AI data center is detectable from space, CNET reports.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-12-11T15:42:44.067Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:42:44.067Z",
-      "sources": [
-        {
-          "providerName": "CNET AI",
-          "title": "Colossus 2 Data Center Air Pollution Is Detectable From Space, Says New Study",
-          "url": "https://www.cnet.com/tech/services-and-software/data-center-air-pollution-detected-from-space-study/",
-          "publishedAt": "2026-12-09T14:17:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "infrastructure"
-      ]
-    },
-    {
-      "id": "1cef0751-198b-4a92-96fa-34efa876dee3",
-      "title": "Google DeepMind's CANOS tools help grid operators relieve power congestion in milliseconds",
-      "summary": "Google DeepMind introduced CANOS-PST and CANOS-Switch, which help power grid operators relieve congestion in milliseconds.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-11T15:42:41.928Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:42:41.928Z",
-      "sources": [
-        {
-          "providerName": "Google DeepMind",
-          "title": "Easing power grid congestion",
-          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-          "publishedAt": "2026-12-11T14:59:34.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "research"
-      ]
     }
   ],
-  "totalCount": 104,
+  "totalCount": 107,
   "hasMore": true
 }
