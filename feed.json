@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T10:04:41.320Z",
+  "generatedAt": "2026-12-14T12:05:53.508Z",
   "stories": [
     {
       "id": "045b1484-7cfe-479a-93e9-eeda67093d4b",
@@ -745,6 +745,13 @@
           "url": "https://gizmodo.com/jensen-huang-continues-undefeated-tour-of-making-congressional-committees-really-angry-2000851659",
           "publishedAt": "2026-12-11T04:39:52.000Z",
           "contribution": "supporting"
+        },
+        {
+          "providerName": "Wired AI",
+          "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+          "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+          "publishedAt": "2026-12-14T11:00:00.000Z",
+          "contribution": "background"
         }
       ],
       "tags": [
@@ -917,6 +924,27 @@
       ],
       "tags": [
         "regulation"
+      ]
+    },
+    {
+      "id": "7496d3a0-fda9-400d-9b26-9c5fc62c92d8",
+      "title": "Startups pay doctors $500 an hour to build AI clones that drug companies can interview instead",
+      "summary": "A wave of startups is paying doctors around $500 an hour to create AI clones of themselves, betting that drug companies, which spend billions a year on physician market research, will interview the clones as a cheaper, faster stand-in for the real doctors (MIT Technology Review).",
+      "importanceScore": 0.45,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-14T12:05:42.743Z",
+      "lastMeaningfulUpdateAt": "2026-12-14T12:05:42.743Z",
+      "sources": [
+        {
+          "providerName": "MIT AI",
+          "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+          "publishedAt": "2026-12-14T10:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "enterprise-adoption"
       ]
     },
     {
@@ -1544,6 +1572,25 @@
       ]
     },
     {
+      "id": "3c215f49-f833-4ca6-80b1-3b987c82d4d6",
+      "title": "A viral anti-Trump AI slop account turns out to be run by a far-right, antisemitic merch store",
+      "summary": "WIRED found that a viral account posting AI-generated videos mocking MAGA supporters is run by Forbidden Clothes, a far-right clothing brand that also promotes racist and homophobic ideas. The videos are being shared widely by both the right and the left.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.65,
+      "firstSeenAt": "2026-12-14T12:05:44.842Z",
+      "lastMeaningfulUpdateAt": "2026-12-14T12:05:44.842Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+          "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+          "publishedAt": "2026-12-14T12:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "0c8778fa-34bb-478d-b749-29df4dc9d41c",
       "title": "Congress's shutdown-averting bill lets Trump nominate a pro-AI head of the U.S. Copyright Office",
       "summary": "The bill Congress passed to avert a government shutdown gives President Trump the authority to nominate the head of the U.S. Copyright Office, opening the door to a pro-AI copyright chief, Gizmodo reports.",
@@ -1814,6 +1861,25 @@
         "model-release",
         "product-launch"
       ]
+    },
+    {
+      "id": "d9e67091-106a-47d3-bf2c-18b65aedf397",
+      "title": "AI agents at work may need words of affirmation even more than human employees do",
+      "summary": "WIRED reports that AI agents deployed in the workplace may respond to encouragement and affirmation, even more than human employees, raising the odd prospect of managers telling their AI workers \"I love you\" to get better results.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-14T12:05:46.747Z",
+      "lastMeaningfulUpdateAt": "2026-12-14T12:05:46.747Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+          "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+          "publishedAt": "2026-12-14T11:30:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "b6274271-c4b0-439a-b10d-77f9e2ffe7a5",
@@ -2400,70 +2466,8 @@
       "tags": [
         "research"
       ]
-    },
-    {
-      "id": "ef1f9884-74c0-452c-a541-066e926740e0",
-      "title": "OpenAI and Ligo Biosciences build CryoAnalysisBench to test AI on reconstructing molecular structures",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench, a benchmark of 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-11T15:42:39.815Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:42:39.815Z",
-      "sources": [
-        {
-          "providerName": "OpenAI News",
-          "title": "Reconstructing molecular structures with AI",
-          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-          "publishedAt": "2026-12-10T08:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "research"
-      ]
-    },
-    {
-      "id": "43a79963-f44a-4ddf-838e-57d31ae26b3b",
-      "title": "Anthropic studies how groups of AI agents fail together, and tests fixes borrowed from human institutions",
-      "summary": "Groups of AI agents can fail together even when each one acts sensibly, Anthropic says. It examined five classic failures of collective action, four of which it observed in its own systems, and tested mitigations drawn from the history of \"multi-human systems.\"",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.95,
-      "firstSeenAt": "2026-12-11T15:42:35.267Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:42:35.267Z",
-      "sources": [
-        {
-          "providerName": "Claude Blog",
-          "title": "The political economy of multi-agent governance",
-          "url": "https://www.anthropic.com/research/multi-agent-governance",
-          "publishedAt": "2026-12-09T00:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "research",
-        "safety"
-      ]
-    },
-    {
-      "id": "623dc582-67b9-4f3a-80b9-69f1fe06a080",
-      "title": "MIT Technology Review checks whether the \"AI 2027\" forecast is on track",
-      "summary": "MIT Technology Review revisited \"AI 2027,\" the influential April 2025 report from the nonprofit AI Futures Project that predicted in detail how AI might develop, and checked how its forecasts are holding up. Its lead author, Daniel Kokotajlo, is a former OpenAI researcher.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-11T15:42:24.216Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:42:24.216Z",
-      "sources": [
-        {
-          "providerName": "MIT AI",
-          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-          "publishedAt": "2026-12-09T14:54:05.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 101,
+  "totalCount": 104,
   "hasMore": true
 }
