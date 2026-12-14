@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:12:04.826Z",
+  "generatedAt": "2026-12-14T22:14:11.346Z",
   "stories": [
     {
       "id": "045b1484-7cfe-479a-93e9-eeda67093d4b",
@@ -1004,6 +1004,34 @@
       ]
     },
     {
+      "id": "9a0e15a7-fcdc-4f3a-94ff-3c348a7ba324",
+      "title": "Claude can now build custom Home Screen widgets for iPhone, iPad, and Android",
+      "summary": "Claude can now build custom Home Screen widgets for iPhone, iPad, and Android.\n\n- Users describe the widget they want in the Claude app, and Claude builds it\n- Available in beta on Pro, Max, and Ultra plans after updating the Claude app\n- Engadget notes that how useful it is may depend on each plan's usage limits",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-14T22:13:48.576Z",
+      "lastMeaningfulUpdateAt": "2026-12-14T22:13:48.576Z",
+      "sources": [
+        {
+          "providerName": "Claude Blog",
+          "title": "Make your own phone widgets with Claude",
+          "url": "https://claude.com/resources/articles/make-widgets",
+          "publishedAt": "2026-12-14T00:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "Claude can build widgets for iOS and Android devices",
+          "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+          "publishedAt": "2026-12-14T21:21:53.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
+      ]
+    },
+    {
       "id": "a95c5d9d-25ee-433d-ba37-2049f3175fea",
       "title": "Adobe plugs its apps into Meta's Muse as the AI agent keeps expanding, despite mounting controversies",
       "summary": "Meta's Muse, a personal AI agent built on its Muse Spark model platform, keeps adding partners, markets, and features even as regulatory, privacy, security, and content controversies mount.\n\n- New: Adobe announced a Muse integration, bringing Photoshop and its other apps into Muse workflows (Engadget); Meta also reportedly plans to launch Muse in India this month (Mashable)\n- The UK's Financial Conduct Authority says Meta declined its request for joint testing before Muse's UK rollout, warning agents could become \"another force of attack\" (Wired)\n- Recent additions include Instagram, paid outbound calls to US businesses, Apple Watch and Wear OS apps, Spaces, avatar video chat, and a planned Tamagotchi-like wearable\n- Meta says Muse has over 10 million users; Zuckerberg said a quarter of them shop through the agent, spending about $200 per purchase on average\n- Controversies include shared links that exposed sensitive data (sharing is now suspended), OnlyFans creators' objections to its sexual chat, a since-fixed Mac 0-day, and a contractor \"human concierge\" reportedly making racist remarks\n- Amazon has blocked Muse from shopping on Amazon.com; Meta admits it was \"heavily inspired\" by OpenClaw",
@@ -1579,6 +1607,28 @@
       "tags": []
     },
     {
+      "id": "d77c3cd4-88a2-474b-9388-f5f32562e8b3",
+      "title": "Anthropic introduces a model router for Claude Enterprise",
+      "summary": "Anthropic introduced an automatic model router for Claude Enterprise, which routes each request to a Claude model instead of making users pick one.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-14T22:13:50.576Z",
+      "lastMeaningfulUpdateAt": "2026-12-14T22:13:50.576Z",
+      "sources": [
+        {
+          "providerName": "Claude Blog",
+          "title": "Introducing a model router for Claude Enterprise",
+          "url": "https://claude.com/resources/articles/auto-model-router",
+          "publishedAt": "2026-12-14T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch",
+        "enterprise-adoption"
+      ]
+    },
+    {
       "id": "08f8e0d4-66b1-4462-b92d-58af7c2cda5e",
       "title": "Lawsuit filed over the 2025 incident where an AI gun detector mistook a Doritos bag for a gun",
       "summary": "A lawsuit has been filed over the 2025 incident in which an AI weapon-detection system flagged a bag of Cool Ranch Doritos as a gun. The suit alleges that no protocols were in place to stop a chip bag from being mistaken for a firearm, Gizmodo reports.",
@@ -1730,6 +1780,13 @@
           "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
           "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
           "publishedAt": "2026-12-14T18:52:47.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Google’s New Gemini Agent Turns Its Suite of Apps Into ‘One Continuous Conversation’",
+          "url": "https://gizmodo.com/googles-new-gemini-agent-turns-its-suite-of-apps-into-one-continuous-conversation-2000852562",
+          "publishedAt": "2026-12-14T21:53:05.000Z",
           "contribution": "supporting"
         }
       ],
@@ -2139,6 +2196,27 @@
       ]
     },
     {
+      "id": "5882061a-9057-4add-8b10-0198a192fd90",
+      "title": "Anthropic adds a reseller program to the Claude Partner Network",
+      "summary": "Anthropic launched a reseller program in its Claude Partner Network, so partners can now resell Claude to customers.",
+      "importanceScore": 0.25,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-14T22:13:52.540Z",
+      "lastMeaningfulUpdateAt": "2026-12-14T22:13:52.540Z",
+      "sources": [
+        {
+          "providerName": "Claude Blog",
+          "title": "Introducing the reseller program for the Claude Partner Network",
+          "url": "https://claude.com/resources/articles/introducing-reseller-program",
+          "publishedAt": "2026-12-14T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "enterprise-adoption"
+      ]
+    },
+    {
       "id": "06f8d9df-e664-442e-afb7-82610be70c33",
       "title": "OpenAI's mysterious physical product is reportedly built around Dots",
       "summary": "OpenAI's long-rumored physical product is reportedly based on Dots, its personal agents. Earlier rumors said the device is donut-shaped and that it moves.",
@@ -2429,70 +2507,8 @@
       "tags": [
         "model-release"
       ]
-    },
-    {
-      "id": "d7ba3b26-ee01-49ac-8532-3b2e66b35c8f",
-      "title": "Pew poll finds Americans have majorly soured on AI this year",
-      "summary": "Americans' views of AI soured sharply this year, a Pew poll finds, and people are especially wary of its impact on the news and on human relationships.",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-11T15:42:09.901Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:42:09.901Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "Americans have majorly soured on AI this year, Pew poll finds",
-          "url": "https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/",
-          "publishedAt": "2026-12-09T19:07:34.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "b4abdbca-4dae-4bb3-a21b-f2849060341c",
-      "title": "Mozilla says GPT-6 Cyber helped it find 146 Firefox bugs in about three weeks",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with OpenAI's GPT-6 Cyber, according to an OpenAI customer story. Mozilla's browser engineers assess the findings and review fixes before they reach users.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-11T19:30:50.143Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T19:30:50.143Z",
-      "sources": [
-        {
-          "providerName": "OpenAI News",
-          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-          "publishedAt": "2026-12-11T00:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "enterprise-adoption",
-        "safety"
-      ]
-    },
-    {
-      "id": "8fbd4e15-fbd3-450a-ab2e-7e114b3a3fcd",
-      "title": "State attorneys general question Apple over an always-listening Apple Watch",
-      "summary": "State attorneys general are pressing Apple with questions about an always-listening Apple Watch, Gizmodo reports.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.5,
-      "firstSeenAt": "2026-12-11T17:29:00.632Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T17:29:00.632Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "State AGs Have Some Questions About the Always-Listening Apple Watch",
-          "url": "https://gizmodo.com/state-ags-have-some-questions-about-the-always-listening-apple-watch-2000849753",
-          "publishedAt": "2026-12-07T21:59:05.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "regulation"
-      ]
     }
   ],
-  "totalCount": 107,
+  "totalCount": 112,
   "hasMore": true
 }
