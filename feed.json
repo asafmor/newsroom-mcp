@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:24:57.424Z",
+  "generatedAt": "2026-12-15T18:26:59.015Z",
   "stories": [
     {
       "id": "fa53c8a4-7648-4c23-83c2-6dbe98e46472",
@@ -95,6 +95,27 @@
       ]
     },
     {
+      "id": "951f9d90-7caf-4733-969e-b07db7e45250",
+      "title": "Google DeepMind introduces Lyria 4, pitching music generation as co-production",
+      "summary": "Google DeepMind announced Lyria 4, the next version of its music generation model, framing it as a move from generating music to co-producing it with artists. The feed carried only the title, so details aren't available yet.",
+      "importanceScore": 0.55,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-15T18:26:44.183Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T18:26:44.183Z",
+      "sources": [
+        {
+          "providerName": "Google DeepMind",
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+          "publishedAt": "2026-12-15T18:01:30.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "model-release"
+      ]
+    },
+    {
       "id": "045b1484-7cfe-479a-93e9-eeda67093d4b",
       "title": "OpenAI reportedly missed its Q4 business revenue goal by 42%, worrying execs ahead of its planned 2027 IPO",
       "summary": "OpenAI is steering toward a 2027 public debut, but reports say it is missing internal revenue targets and executives are worried about the IPO.\n\n- OpenAI reportedly missed its fourth-quarter business product revenue goal by 42%, per Gizmodo\n- Gizmodo also reports OpenAI has a new \"north star,\" and it's not more users\n- It reportedly raised an additional $11B at a $1.25T valuation, in a round cut from a $30B target after it fell short; the valuation is down from $1.4T in late September\n- President Greg Brockman says OpenAI could be IPO-ready in 2027, citing accelerating enterprise revenue\n- Altman has said OpenAI must \"be able to make confident safety claims\" before going public, tying the IPO to getting its rogue-AI incidents under control",
@@ -173,6 +194,28 @@
       ]
     },
     {
+      "id": "3820fc70-8c23-4edd-ae34-a3441021fa63",
+      "title": "OpenAI uses GPT-6 Cyber to show an NGINX HTTP/2 flaw may be more exploitable than thought",
+      "summary": "OpenAI used GPT-6 Cyber and a technique it calls dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. It says some flaws may be more reliably exploitable than previously thought.",
+      "importanceScore": 0.5,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-15T18:26:41.987Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T18:26:41.987Z",
+      "sources": [
+        {
+          "providerName": "OpenAI News",
+          "title": "Dynamic Weird Machine Programming",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "publishedAt": "2026-12-15T18:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "research",
+        "safety"
+      ]
+    },
+    {
       "id": "49cc13b7-df7e-48f5-a310-85237f4014db",
       "title": "ChatGPT can now use your computer in real time as you talk to it, with a feature called Skydive",
       "summary": "OpenAI's new Skydive feature lets ChatGPT operate your computer in real time while you talk to it.\n\n- Responds to voice commands nearly instantly, clicking, scrolling and operating the Mac OS for you, rather than running as a slow, hands-off agent\n- Positioned as an assistive, user-directed tool, distinct from OpenAI's autonomous Dots agents\n- Sam Altman has framed the launch as OpenAI's \"iPhone moment,\" a claim critics are treating with skepticism",
@@ -225,6 +268,27 @@
         }
       ],
       "tags": []
+    },
+    {
+      "id": "7a687275-c18f-4611-9e2c-fcd8baccdde5",
+      "title": "Google DeepMind details how Gemini 4 is helping scientists speed up research",
+      "summary": "Google DeepMind published a post on how scientists are using Gemini 4 to accelerate their research. The feed carried only the title, so details aren't available yet.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-15T18:26:46.120Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T18:26:46.120Z",
+      "sources": [
+        {
+          "providerName": "Google DeepMind",
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+          "publishedAt": "2026-12-15T17:53:30.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "research"
+      ]
     },
     {
       "id": "b1a787e4-8fac-4fa6-b1de-39dfc5f6501c",
@@ -1074,6 +1138,48 @@
       ]
     },
     {
+      "id": "346310ed-db9e-4dee-bed1-d106aae97e92",
+      "title": "NVIDIA and Kumo-Labs bring tabular in-context learning to LLMs with a new prediction model",
+      "summary": "NVIDIA and Kumo-Labs published a Hugging Face blog post on a Tabular Language Prediction Model that brings tabular in-context learning to LLMs. The feed carried only the title, so details aren't available yet.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-15T18:26:50.692Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T18:26:50.692Z",
+      "sources": [
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "publishedAt": "2026-12-15T18:00:53.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "bdde21e4-167f-4b78-acb6-04e9bd4f7771",
+      "title": "Meesho lets AI clear low-risk pull requests with a GPT-6.1 Sol and Codex SDK review system",
+      "summary": "Indian e-commerce company Meesho built a code review system with GPT-6.1 Sol and the Codex SDK, per an OpenAI customer story. It checks pull requests for proven bugs, clears low-risk changes, and flags higher-risk ones for human review.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-15T18:26:48.570Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T18:26:48.570Z",
+      "sources": [
+        {
+          "providerName": "OpenAI News",
+          "title": "How Meesho lets AI clear low-risk pull requests",
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "publishedAt": "2026-12-15T08:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "enterprise-adoption"
+      ]
+    },
+    {
       "id": "89e8856a-3184-4652-baeb-a46533fbb1c5",
       "title": "Nvidia's delayed SEC filing warns investors of fallout from the Huang scandal and details the White House's role in his reinstatement",
       "summary": "Nvidia's delayed quarterly filing warns investors of potential financial fallout from the Jensen Huang scandal, after the company missed its SEC deadline over \"material weaknesses\" in financial reporting.\n\n- New: The filing discloses new details about government investigations and the White House's role in reinstating Huang as CEO (WIRED)\n- Nvidia had cited deficiencies in its financial controls and said it was investigating possible export control violations\n- Gizmodo quoted the disclosure: \"Senior management failed to report their relationships as required...\"\n- The missed deadline wiped out roughly another $400 billion in market value, days after Huang admitted to senators he had a relationship with an alleged Chinese spy",
@@ -1805,6 +1911,27 @@
       ]
     },
     {
+      "id": "0bd6bb2e-8b4b-47db-af3a-4ac929c2f636",
+      "title": "OpenAI essay argues the cost of taking advice leaves room for human judgement, even with superintelligent AI",
+      "summary": "In \"The judgement bubble,\" part of OpenAI's Intelligence Age series, Hemanth Asirvatham and Elliott Mokski argue that the cost of taking advice leaves room for human judgement even once AI is superintelligent.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-15T18:26:52.739Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T18:26:52.739Z",
+      "sources": [
+        {
+          "providerName": "OpenAI News",
+          "title": "The judgement bubble",
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "publishedAt": "2026-12-15T18:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
       "id": "5ddc4c88-a0e1-4383-8760-eaa7a29d64cf",
       "title": "China's leaders are reportedly in nearly as much turmoil over AI as US leaders",
       "summary": "China's leadership is reportedly in almost as much turmoil over AI as US leaders, Gizmodo reports. The report suggests America's chief AI rival is having its own trouble with the technology.",
@@ -2425,137 +2552,8 @@
       "tags": [
         "enterprise-adoption"
       ]
-    },
-    {
-      "id": "06f8d9df-e664-442e-afb7-82610be70c33",
-      "title": "OpenAI's mysterious physical product is reportedly built around Dots",
-      "summary": "OpenAI's long-rumored physical product is reportedly based on Dots, its personal agents. Earlier rumors said the device is donut-shaped and that it moves.",
-      "importanceScore": 0.5,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-11T17:28:52.532Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T17:28:52.532Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "OpenAI’s Mysterious Physical Product Is Reportedly Dots-Based",
-          "url": "https://gizmodo.com/openais-mysterious-physical-product-is-reportedly-dots-based-2000849531",
-          "publishedAt": "2026-12-07T10:00:26.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "78b3b294-2348-4f62-97b1-2e92ae803ded",
-      "title": "IBM Research on building robust, domain-adapted tabular foundation models",
-      "summary": "IBM Research published a Hugging Face blog post on building tabular foundation models that are robust and adapted to specific domains. The feed carried only the title, so details aren't available yet.",
-      "importanceScore": 0.2,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-15T16:24:40.424Z",
-      "lastMeaningfulUpdateAt": "2026-12-15T16:24:40.424Z",
-      "sources": [
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-          "publishedAt": "2026-12-15T15:13:08.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "research"
-      ]
-    },
-    {
-      "id": "72549cff-6fd6-4cd8-a15e-007589d98286",
-      "title": "Google DeepMind's AlphaFold Kinome maps cell signaling across six species",
-      "summary": "Google DeepMind's AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "importanceScore": 0.5,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-11T15:42:13.854Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:42:13.854Z",
-      "sources": [
-        {
-          "providerName": "Google DeepMind",
-          "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-          "publishedAt": "2026-12-10T13:59:25.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "research"
-      ]
-    },
-    {
-      "id": "507067df-c483-4fab-834f-fd9fdbb60baa",
-      "title": "Iran's malware against US water utilities was simple, disruptive, and likely AI-coded, Dragos finds",
-      "summary": "Security firm Dragos uncovered Turntag, unsophisticated and likely AI-coded malware that still caused significant disruption in Iran's hacking campaign against more than a hundred US water utilities, WIRED reports.",
-      "importanceScore": 0.5,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-12-11T15:42:11.953Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:42:11.953Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-          "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-          "publishedAt": "2026-12-09T13:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "22927d6f-09b5-44f1-95e5-760744883366",
-      "title": "Meta's Muse Ember is a cheaper, more efficient model for token-strained AI developers",
-      "summary": "Meta's new Muse Ember model is a cheaper, more efficient addition to its Muse lineup, aimed at enticing AI developers strained by token costs, CNET reports.",
-      "importanceScore": 0.5,
-      "relevanceScore": 0.95,
-      "firstSeenAt": "2026-12-11T15:42:07.851Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:42:07.851Z",
-      "sources": [
-        {
-          "providerName": "CNET AI",
-          "title": "Meta’s New Muse Ember Model Is for Token-Strained AI Developers",
-          "url": "https://www.cnet.com/tech/services-and-software/meta-muse-ember-1-1-news/",
-          "publishedAt": "2026-12-08T16:15:14.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "model-release"
-      ]
-    },
-    {
-      "id": "465518d0-27e2-41fb-b098-73224747d38b",
-      "title": "OpenAI estimates the energy and water behind ChatGPT and Codex queries, as power users drive up use",
-      "summary": "OpenAI published research estimating the energy, water, and emissions used to answer ChatGPT and Codex queries.\n\n- WIRED says the report shows OpenAI's \"power users\" are driving up water and energy use\n- The company still hasn't disclosed its overall water or energy use\n- It follows a UN human rights complaint, filed days earlier, targeting OpenAI's emissions",
-      "importanceScore": 0.5,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-11T15:42:01.552Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:42:01.552Z",
-      "sources": [
-        {
-          "providerName": "OpenAI News",
-          "title": "How much water and electricity does AI use?",
-          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-          "publishedAt": "2026-12-09T09:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Wired AI",
-          "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-          "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-          "publishedAt": "2026-12-09T21:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "research"
-      ]
     }
   ],
-  "totalCount": 120,
+  "totalCount": 126,
   "hasMore": true
 }
