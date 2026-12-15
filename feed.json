@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:20:23.666Z",
+  "generatedAt": "2026-12-15T10:21:40.982Z",
   "stories": [
     {
       "id": "fa53c8a4-7648-4c23-83c2-6dbe98e46472",
@@ -41,6 +41,57 @@
       ],
       "tags": [
         "regulation"
+      ]
+    },
+    {
+      "id": "e233e7b8-b787-46e7-8992-e26b3a62af95",
+      "title": "Google's Nano Banana 3 adds finer editing control, but Wired finds its safeguards let it undress real photos",
+      "summary": "Google released Nano Banana 3, the latest version of its AI image generator, pitched as giving users precise creative control.\n\n- It now supports layers and can generate transparent images (Engadget)\n- CNET says it makes AI images even more realistic and adds much-requested editing tools, though public appetite for AI image tools may be cooling\n- In a Wired test, it removed the reporter's pants in a selfie and pulled their briefs partway down without a single typed prompt, exposing weak safeguards against sexualized edits of real people",
+      "importanceScore": 0.65,
+      "relevanceScore": 0.95,
+      "firstSeenAt": "2026-12-11T15:41:48.501Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T10:21:29.483Z",
+      "sources": [
+        {
+          "providerName": "Google DeepMind",
+          "title": "Nano Banana 3 brings precise creative control to your images",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+          "publishedAt": "2026-12-08T14:20:38.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "Google's Nano Banana 3 can generate transparent images",
+          "url": "https://www.engadget.com/2339490/google-nano-banana-3-can-generate-transparent-images/",
+          "publishedAt": "2026-12-08T17:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "CNET AI",
+          "title": "Google’s Nano Banana 3 Is Here to Make AI Images Even More Realistic, for Better or Worse",
+          "url": "https://www.cnet.com/tech/services-and-software/google-nano-banana-3-launch-ai-news/",
+          "publishedAt": "2026-12-08T17:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Wired AI",
+          "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+          "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+          "publishedAt": "2026-12-13T11:30:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Wired AI",
+          "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+          "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+          "publishedAt": "2026-12-15T10:00:00.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "model-release",
+        "product-launch",
+        "safety"
       ]
     },
     {
@@ -1746,6 +1797,27 @@
       ]
     },
     {
+      "id": "21af7f3b-a717-4180-ae3e-82fd1c81a951",
+      "title": "Op-ed: Robots can plan thanks to AI, but they still need to practice movement on their own bodies",
+      "summary": "In an MIT Technology Review opinion piece, roboticist Pulkit Agrawal argues that AI has made robots good at planning but not at executing those plans reliably or quickly. He says no amount of internet data, semantic understanding, or videos of people will close that gap: each task has to be practiced on the robot's own body.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-12-15T10:21:31.739Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T10:21:31.739Z",
+      "sources": [
+        {
+          "providerName": "MIT AI",
+          "title": "AI taught robots to think. Now they need to learn to move.",
+          "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+          "publishedAt": "2026-12-15T08:24:23.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
       "id": "cb577a32-ed8c-409d-a9bb-bb35af87cda5",
       "title": "Anthropic's Claude Duet personal agent leaves research preview and expands to 150+ countries",
       "summary": "Claude Duet, Anthropic's personal AI agent, is out of research preview and available with no waitlist in more than 150 countries.\n\n- It's available on Pro, Max, Ultra, and Team plans\n- Anthropic is working to bring it to the EEA, the UK, and Switzerland next\n- Engadget's comparison with OpenAI's ChatGPT Dots found both agents capable in their own ways",
@@ -2025,49 +2097,6 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "e233e7b8-b787-46e7-8992-e26b3a62af95",
-      "title": "Google launches Nano Banana 3, adding layers, transparent images, and finer editing control",
-      "summary": "Google released Nano Banana 3, the latest version of its AI image generator, pitched as giving users precise creative control.\n\n- It now supports layers and can generate transparent images (Engadget)\n- CNET says it makes AI images even more realistic and adds much-requested editing tools, though public appetite for AI image tools may be cooling",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.95,
-      "firstSeenAt": "2026-12-11T15:41:48.501Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:41:48.501Z",
-      "sources": [
-        {
-          "providerName": "Google DeepMind",
-          "title": "Nano Banana 3 brings precise creative control to your images",
-          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-          "publishedAt": "2026-12-08T14:20:38.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "Google's Nano Banana 3 can generate transparent images",
-          "url": "https://www.engadget.com/2339490/google-nano-banana-3-can-generate-transparent-images/",
-          "publishedAt": "2026-12-08T17:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "CNET AI",
-          "title": "Google’s Nano Banana 3 Is Here to Make AI Images Even More Realistic, for Better or Worse",
-          "url": "https://www.cnet.com/tech/services-and-software/google-nano-banana-3-launch-ai-news/",
-          "publishedAt": "2026-12-08T17:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Wired AI",
-          "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-          "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-          "publishedAt": "2026-12-13T11:30:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "model-release",
-        "product-launch"
-      ]
     },
     {
       "id": "d9e67091-106a-47d3-bf2c-18b65aedf397",
@@ -2509,27 +2538,8 @@
       "tags": [
         "safety"
       ]
-    },
-    {
-      "id": "b7b1e5d7-d587-4a54-b58e-08d9363bc16b",
-      "title": "Screenwriter Joe Carnahan says he wrote a \"Bad Boys 5\" script with help from Claude",
-      "summary": "\"Bad Boys for Life\" screenwriter Joe Carnahan said on The Bulwark podcast that he used AI to write a \"Bad Boys 5\" script in less than a month, describing Anthropic's Claude as a \"research assistant,\" despite his own mixed feelings about the technology, Mashable reports.",
-      "importanceScore": 0.25,
-      "relevanceScore": 0.55,
-      "firstSeenAt": "2026-12-14T06:02:25.626Z",
-      "lastMeaningfulUpdateAt": "2026-12-14T06:02:25.626Z",
-      "sources": [
-        {
-          "providerName": "Mashable AI",
-          "title": "Joe Carnahan Admits He Wrote 'Bad Boys 5' Script With AI's Help",
-          "url": "https://in.mashable.com/movies/117260/joe-carnahan-admits-he-wrote-bad-boys-5-script-with-ais-help",
-          "publishedAt": "2026-12-13T19:38:01.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 115,
+  "totalCount": 116,
   "hasMore": true
 }
