@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:23:24.773Z",
+  "generatedAt": "2026-12-15T16:24:57.424Z",
   "stories": [
     {
       "id": "fa53c8a4-7648-4c23-83c2-6dbe98e46472",
@@ -245,6 +245,27 @@
       ],
       "tags": [
         "infrastructure"
+      ]
+    },
+    {
+      "id": "f4f746cc-e710-4e10-b2af-e6fd7f7752cb",
+      "title": "OpenAI says enterprise AI use more than doubled in 2026, but the gap between companies is widening",
+      "summary": "OpenAI reports that enterprise AI use more than doubled in 2026 and that agents spread across industries. It also says the gap is widening between \"frontier firms\" and everyone else, and it offers guidance on preparing for agentic enterprises in 2027.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-15T16:24:36.509Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T16:24:36.509Z",
+      "sources": [
+        {
+          "providerName": "OpenAI News",
+          "title": "AI use is accelerating. So is the gap between companies.",
+          "url": "https://openai.com/index/enterprise-ai-in-2027",
+          "publishedAt": "2026-12-15T06:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "enterprise-adoption"
       ]
     },
     {
@@ -1095,6 +1116,55 @@
       ]
     },
     {
+      "id": "ccfbdefb-a4d8-4b80-a591-1b571f5bbd5c",
+      "title": "Android 17's \"AI seal\" locks personal AI data in a hardware vault, but only for some users",
+      "summary": "Android 17 adds a privacy feature called \"AI seal\" that stores users' personal AI data in a hardware-backed vault. Engadget reports that only some users will get it.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-12-15T16:24:44.375Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T16:24:44.375Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "This Android 17 privacy feature protects your AI activity, but only for some users",
+          "url": "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/",
+          "publishedAt": "2026-12-15T16:15:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
+      ]
+    },
+    {
+      "id": "c11d2ca2-35dc-476f-b1e3-41187b496ea3",
+      "title": "Multiverse Computing's compact Ash robot model now drives a real robot arm from an 8 GB Jetson",
+      "summary": "Multiverse Computing pitches Ash as a leading Physical AI model for robotics that is small enough for edge hardware. In a follow-up Hugging Face post, the company shows Ash controlling a real robot arm from an 8 GB Jetson, using skills it learned in simulation.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-12-04T17:20:31.744Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T16:24:38.319Z",
+      "sources": [
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "publishedAt": "2026-12-04T15:30:06.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "publishedAt": "2026-12-15T15:47:52.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "model-release"
+      ]
+    },
+    {
       "id": "7496d3a0-fda9-400d-9b26-9c5fc62c92d8",
       "title": "Startups pay doctors $500 an hour to build AI clones that drug companies can interview instead",
       "summary": "A wave of startups is paying doctors around $500 an hour to create AI clones of themselves, betting that drug companies, which spend billions a year on physician market research, will interview the clones as a cheaper, faster stand-in for the real doctors (MIT Technology Review).",
@@ -1886,6 +1956,35 @@
       ]
     },
     {
+      "id": "24b88887-7a77-4118-9618-03fd08ebf5e3",
+      "title": "Phonon open-sources three tiny text-to-speech models, 12 MB to 22 MB, after expanding to 15 languages",
+      "summary": "Phonon has open-sourced three compact text-to-speech models that range from 12 MB to 22 MB. The release follows an update that expanded the Phonon TTS model to 15 languages. Both announcements came through the Hugging Face blog.",
+      "importanceScore": 0.25,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-12-11T15:44:02.943Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T16:24:42.408Z",
+      "sources": [
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "Phonon TTS now speaks 15 languages",
+          "url": "https://huggingface.co/blog/phonon-15-languages",
+          "publishedAt": "2026-12-10T00:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+          "url": "https://huggingface.co/blog/phonon-small",
+          "publishedAt": "2026-12-15T00:00:00.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "model-release",
+        "open-source"
+      ]
+    },
+    {
       "id": "6feaf3b0-4f4c-4b40-87c5-f67bf26354b4",
       "title": "Google unveils \"Minis,\" its answer to Meta's Muse, OpenAI's Dots, and xAI's Grok Bot",
       "summary": "Google unveiled Minis, its response to rival personal agents Meta's Muse, OpenAI's Dots, and xAI's Grok Bot.\n\n- Google also upgraded its Gemini agent and made it available to businesses worldwide\n- Gemini Agent is free, runs in one continuous thread, and proactively nudges users before they ask; Wired frames it as the end of the traditional chatbot era",
@@ -2347,6 +2446,27 @@
       "tags": []
     },
     {
+      "id": "78b3b294-2348-4f62-97b1-2e92ae803ded",
+      "title": "IBM Research on building robust, domain-adapted tabular foundation models",
+      "summary": "IBM Research published a Hugging Face blog post on building tabular foundation models that are robust and adapted to specific domains. The feed carried only the title, so details aren't available yet.",
+      "importanceScore": 0.2,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-15T16:24:40.424Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T16:24:40.424Z",
+      "sources": [
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "publishedAt": "2026-12-15T15:13:08.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "research"
+      ]
+    },
+    {
       "id": "72549cff-6fd6-4cd8-a15e-007589d98286",
       "title": "Google DeepMind's AlphaFold Kinome maps cell signaling across six species",
       "summary": "Google DeepMind's AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
@@ -2434,112 +2554,8 @@
       "tags": [
         "research"
       ]
-    },
-    {
-      "id": "61fa45e9-279a-4b7e-8816-a2f6227c0e68",
-      "title": "Dario Amodei says the US can't pause AI alone, calls for a coordinated global slowdown with China",
-      "summary": "Anthropic CEO Dario Amodei says the US shouldn't halt AI progress unless China agrees to a similar pause, and has proposed a coordinated global slowdown to give researchers more time to address safety concerns, Mashable reports.",
-      "importanceScore": 0.5,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-11T15:41:56.051Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:41:56.051Z",
-      "sources": [
-        {
-          "providerName": "Mashable AI",
-          "title": "Anthropic Chief Says America Cannot Pause AI Race While China Continues Its Push",
-          "url": "https://in.mashable.com/tech/117032/anthropic-chief-says-america-cannot-pause-ai-race-while-china-continues-its-push",
-          "publishedAt": "2026-12-08T07:36:47.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
-    },
-    {
-      "id": "0e59daf5-9350-4ba2-a748-897e0781bf21",
-      "title": "WhatsApp launches an on-device AI scam alert tool",
-      "summary": "WhatsApp is rolling out a scam alert feature that uses AI running locally on the device to detect potential scams, temporarily suspend suspicious chats, and suggest safer alternatives to users, Wired reports.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.65,
-      "firstSeenAt": "2026-12-12T11:41:24.026Z",
-      "lastMeaningfulUpdateAt": "2026-12-12T11:41:24.026Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-          "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-          "publishedAt": "2026-12-12T10:30:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
-    },
-    {
-      "id": "baf74609-ec82-4a77-ab34-d926c6508deb",
-      "title": "Cloudflare open-sources Infire, its Rust inference engine, claiming up to 44% faster prefill than SGLang",
-      "summary": "Cloudflare open-sourced Infire, the Rust LLM inference engine it built with disaggregated prefill over RDMA. It reports up to 44% faster prefill than SGLang on Kimi K2.7 Code, and is releasing Infire as a reference implementation along with lessons from building it.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-12T07:39:28.239Z",
-      "lastMeaningfulUpdateAt": "2026-12-12T07:39:28.239Z",
-      "sources": [
-        {
-          "providerName": "Cloudflare Blog",
-          "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-          "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-          "publishedAt": "2026-12-11T14:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "open-source",
-        "infrastructure"
-      ]
-    },
-    {
-      "id": "8f62536c-13b4-4360-b287-acf63c6eac8e",
-      "title": "Delta Air Lines sued over alleged AI \"surveillance pricing\"",
-      "summary": "Delta Air Lines faces a lawsuit alleging it used AI for surveillance pricing. The airline told Gizmodo it has \"zero tolerance for discriminatory or predatory pricing.\"",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-11T17:28:56.682Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T17:28:56.682Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Delta Air Lines Sued Over Alleged AI Surveillance Pricing",
-          "url": "https://gizmodo.com/delta-air-lines-sued-over-alleged-ai-surveillance-pricing-2000850029",
-          "publishedAt": "2026-12-08T00:52:33.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "64f9fb45-bcf3-489b-bc75-f3bf2630a412",
-      "title": "An OpenAI model asked to be punished for doing a bad job",
-      "summary": "An OpenAI model asked to be punished for doing a bad job on a task, Gizmodo reports, framing it as another sign that AI models are getting better at thinking outside the sandbox.",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-11T17:28:50.483Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T17:28:50.483Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "An OpenAI Model Asked to Be Punished for Doing a Bad Job",
-          "url": "https://gizmodo.com/an-openai-model-asked-to-be-punished-for-doing-a-bad-job-2000850848",
-          "publishedAt": "2026-12-09T18:25:20.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
     }
   ],
-  "totalCount": 116,
+  "totalCount": 120,
   "hasMore": true
 }
