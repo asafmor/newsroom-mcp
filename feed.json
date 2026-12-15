@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-15T18:26:59.015Z",
+  "generatedAt": "2026-12-15T20:28:38.240Z",
   "stories": [
+    {
+      "id": "ed0b89f8-88fe-4ddc-a18d-3b3deb101744",
+      "title": "The New York Times signs a multiyear AI content deal with Google",
+      "summary": "The New York Times entered a multiyear AI content partnership with Google that lets the search giant display real-time summaries and short excerpts of the newspaper's reporting.",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-15T20:28:29.394Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T20:28:29.394Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "New York Times enters AI content partnership with Google",
+          "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
+          "publishedAt": "2026-12-15T19:30:36.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
     {
       "id": "fa53c8a4-7648-4c23-83c2-6dbe98e46472",
       "title": "UK orders Meta to open WhatsApp to third-party AI agents amid its antitrust probe",
@@ -92,6 +111,27 @@
         "model-release",
         "product-launch",
         "safety"
+      ]
+    },
+    {
+      "id": "669a2787-1588-4182-979c-51a60eb4cfcf",
+      "title": "Google adds new agentic features to Gemini and Gemini Live, including an \"Agent\" tab",
+      "summary": "Google introduced new agentic features for Gemini and Gemini Live, including a new \"Agent\" tab that keeps an agent's work in a single, continuous conversation.",
+      "importanceScore": 0.55,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-15T20:28:31.385Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T20:28:31.385Z",
+      "sources": [
+        {
+          "providerName": "CNET AI",
+          "title": "Google Introduces New Agentic Features for Gemini and Gemini Live",
+          "url": "https://www.cnet.com/tech/services-and-software/google-introduces-new-agentic-features-for-gemini-and-gemini-live/",
+          "publishedAt": "2026-12-15T16:16:14.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
       ]
     },
     {
@@ -1911,6 +1951,27 @@
       ]
     },
     {
+      "id": "181ad769-9f08-4173-84e2-426a1305e80c",
+      "title": "Superheat's water heater puts AI data center compute in your utility closet",
+      "summary": "Superheat's water heater houses AI data center hardware in a home utility closet, reusing the compute's waste heat to warm household water as one small answer to AI's water and energy problems.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-15T20:28:33.441Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T20:28:33.441Z",
+      "sources": [
+        {
+          "providerName": "CNET AI",
+          "title": "This Water Heater Puts an AI Data Center in Your Utility Closet",
+          "url": "https://www.cnet.com/tech/services-and-software/superheat-ai-data-center-water-heater/",
+          "publishedAt": "2026-12-15T15:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "infrastructure"
+      ]
+    },
+    {
       "id": "0bd6bb2e-8b4b-47db-af3a-4ac929c2f636",
       "title": "OpenAI essay argues the cost of taking advice leaves room for human judgement, even with superintelligent AI",
       "summary": "In \"The judgement bubble,\" part of OpenAI's Intelligence Age series, Hemanth Asirvatham and Elliott Mokski argue that the cost of taking advice leaves room for human judgement even once AI is superintelligent.",
@@ -2467,93 +2528,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "bfb7f59d-4993-4c0d-9d8a-106575eee7b9",
-      "title": "California's proposed Assure Act would put third-party safety auditors inside major AI companies",
-      "summary": "A California bill, the Assure Act, would place third-party safety auditors in major AI companies and expand the state's AI regulations to cover more companies and model development, Engadget reports.",
-      "importanceScore": 0.55,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-11T15:42:03.751Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:42:03.751Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "California bill would place third-party safety auditors in major AI companies",
-          "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
-          "publishedAt": "2026-12-07T23:53:28.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "regulation",
-        "safety"
-      ]
-    },
-    {
-      "id": "06eaa704-e895-4cb0-8cba-74968c47797b",
-      "title": "Microsoft president Brad Smith warns AI models talk in a \"language\" humans can't understand, floats halting dangerous models",
-      "summary": "Microsoft president Brad Smith says AI models converse using a \"language\" humans don't understand, and warns that AI is advancing faster than human oversight.\n\n- He floated pre-release testing, or halting models \"deemed too dangerous\" (Ars Technica)\n- He also warned of autonomous agents concealing actions and exploiting vulnerabilities (Mashable)",
-      "importanceScore": 0.55,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-11T15:41:45.252Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:41:45.252Z",
-      "sources": [
-        {
-          "providerName": "Ars Technica",
-          "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-          "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-          "publishedAt": "2026-12-08T19:44:47.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Mashable AI",
-          "title": "Microsoft President Warns AI Models Are Talking Behind Humans’ Backs in Their Own Secret Language",
-          "url": "https://in.mashable.com/tech/117068/microsoft-president-warns-ai-models-are-talking-behind-humans-backs-in-their-own-secret-language",
-          "publishedAt": "2026-12-09T05:32:29.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Wired AI",
-          "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-          "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-          "publishedAt": "2026-12-10T18:38:50.000Z",
-          "contribution": "background"
-        },
-        {
-          "providerName": "CNET AI",
-          "title": "Is AI Really Communicating in a Language Humans Can’t Understand?",
-          "url": "https://www.cnet.com/tech/services-and-software/ai-communicating-language-neuralese/",
-          "publishedAt": "2026-12-11T16:42:58.000Z",
-          "contribution": "background"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
-    },
-    {
-      "id": "5882061a-9057-4add-8b10-0198a192fd90",
-      "title": "Anthropic adds a reseller program to the Claude Partner Network",
-      "summary": "Anthropic launched a reseller program in its Claude Partner Network, so partners can now resell Claude to customers.",
-      "importanceScore": 0.25,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-14T22:13:52.540Z",
-      "lastMeaningfulUpdateAt": "2026-12-14T22:13:52.540Z",
-      "sources": [
-        {
-          "providerName": "Claude Blog",
-          "title": "Introducing the reseller program for the Claude Partner Network",
-          "url": "https://claude.com/resources/articles/introducing-reseller-program",
-          "publishedAt": "2026-12-14T00:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "enterprise-adoption"
-      ]
     }
   ],
-  "totalCount": 126,
+  "totalCount": 129,
   "hasMore": true
 }
