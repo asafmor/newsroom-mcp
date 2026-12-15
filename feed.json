@@ -1,6 +1,48 @@
 {
-  "generatedAt": "2026-12-15T02:16:21.116Z",
+  "generatedAt": "2026-12-15T04:17:57.521Z",
   "stories": [
+    {
+      "id": "fa53c8a4-7648-4c23-83c2-6dbe98e46472",
+      "title": "UK orders Meta to open WhatsApp to third-party AI agents amid its antitrust probe",
+      "summary": "The UK has ordered Meta to open WhatsApp to third-party AI agents, escalating the fight over which assistants can run on the app.\n\n- The Competition and Markets Authority is investigating whether Meta broke the law by blocking rival AI agents from WhatsApp, and had signaled it might force access while the probe runs\n- Meta had moved to ban Instinct, a rival to its Muse agent, from WhatsApp in the US and most other countries, according to Instinct's founder\n- Meta says it doesn't allow \"general purpose AI assistants\" to use its platform",
+      "importanceScore": 0.7,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-11T15:41:42.205Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T04:17:44.826Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
+          "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
+          "publishedAt": "2026-12-09T21:08:46.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
+          "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
+          "publishedAt": "2026-12-10T22:50:58.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "CNET AI",
+          "title": "Meta Will Start Blocking AI Agents From WhatsApp",
+          "url": "https://www.cnet.com/tech/services-and-software/meta-is-blocking-ai-agents-from-whatsapp/",
+          "publishedAt": "2026-12-11T22:27:30.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+          "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+          "publishedAt": "2026-12-15T02:44:35.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "regulation"
+      ]
+    },
     {
       "id": "045b1484-7cfe-479a-93e9-eeda67093d4b",
       "title": "OpenAI reportedly missed its Q4 business revenue goal by 42%, worrying execs ahead of its planned 2027 IPO",
@@ -112,6 +154,46 @@
       ],
       "tags": [
         "product-launch"
+      ]
+    },
+    {
+      "id": "9e6af9dc-908f-4457-93aa-b32d0298b8f9",
+      "title": "Meta reportedly destroyed books in \"Project Vellum\" to train its AI models, citing fair use",
+      "summary": "Meta shredded books to turn them into training data for its large language models under an effort called Project Vellum, and is defending the practice as fair use, CNET reports. CNET says Meta is just the latest AI company caught destroying literature to feed its models.",
+      "importanceScore": 0.5,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-15T04:17:46.988Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T04:17:46.988Z",
+      "sources": [
+        {
+          "providerName": "CNET AI",
+          "title": "Meta Destroys Books in Project Vellum, Citing ‘Fair Use’ to Train Its AI Models",
+          "url": "https://www.cnet.com/tech/services-and-software/project-vellum-meta-destroys-books-ai-training-meta-fair-use/",
+          "publishedAt": "2026-12-15T00:23:43.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "b1a787e4-8fac-4fa6-b1de-39dfc5f6501c",
+      "title": "Anthropic will reportedly cover the interest on its data center landlord's junk-bond financing",
+      "summary": "Anthropic will reportedly pay the interest on the junk-bond financing its data center landlord is using, Gizmodo reports — an unusual arrangement that puts the AI company on the hook for part of its infrastructure partner's debt costs.",
+      "importanceScore": 0.45,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-15T04:17:51.021Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T04:17:51.021Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Anthropic to Reportedly Pay the Interest on Its Data Center Landlord’s Junk-Bond Financing",
+          "url": "https://gizmodo.com/anthropic-to-reportedly-pay-the-interest-on-its-data-center-landlords-junk-bond-financing-2000852690",
+          "publishedAt": "2026-12-15T04:13:03.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "infrastructure"
       ]
     },
     {
@@ -1732,41 +1814,6 @@
       ]
     },
     {
-      "id": "fa53c8a4-7648-4c23-83c2-6dbe98e46472",
-      "title": "UK opens an antitrust probe into Meta for blocking rival AI agents from WhatsApp, as Meta bans Muse rival Instinct",
-      "summary": "Meta's control over which AI agents can run on WhatsApp is drawing regulatory scrutiny.\n\n- The UK's Competition and Markets Authority is investigating Meta for blocking third-party AI agents from WhatsApp, and might force it to let rivals run on the app until the probe wraps up\n- Meta is banning Instinct, a rival to its Muse agent, from WhatsApp in the US and most other countries, according to Instinct's founder\n- Meta says it doesn't allow \"general purpose AI assistants\" to use its platform",
-      "importanceScore": 0.65,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-11T15:41:42.205Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:41:42.205Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
-          "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
-          "publishedAt": "2026-12-09T21:08:46.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
-          "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
-          "publishedAt": "2026-12-10T22:50:58.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "CNET AI",
-          "title": "Meta Will Start Blocking AI Agents From WhatsApp",
-          "url": "https://www.cnet.com/tech/services-and-software/meta-is-blocking-ai-agents-from-whatsapp/",
-          "publishedAt": "2026-12-11T22:27:30.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "regulation"
-      ]
-    },
-    {
       "id": "6feaf3b0-4f4c-4b40-87c5-f67bf26354b4",
       "title": "Google unveils \"Minis,\" its answer to Meta's Muse, OpenAI's Dots, and xAI's Grok Bot",
       "summary": "Google unveiled Minis, its response to rival personal agents Meta's Muse, OpenAI's Dots, and xAI's Grok Bot.\n\n- Google also upgraded its Gemini agent and made it available to businesses worldwide\n- Gemini Agent is free, runs in one continuous thread, and proactively nudges users before they ask; Wired frames it as the end of the traditional chatbot era",
@@ -2040,6 +2087,27 @@
         }
       ],
       "tags": []
+    },
+    {
+      "id": "b9ebdaa6-e41b-41d7-85b2-6a63a682da31",
+      "title": "Apple brings Siri AI to the HomePod mini 2",
+      "summary": "Apple's HomePod Software 27.3 update brings its revamped Siri AI assistant to the HomePod mini 2.",
+      "importanceScore": 0.25,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-15T04:17:48.821Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T04:17:48.821Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Apple's Siri AI is now on HomePod mini 2",
+          "url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
+          "publishedAt": "2026-12-15T03:53:29.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
+      ]
     },
     {
       "id": "b6274271-c4b0-439a-b10d-77f9e2ffe7a5",
@@ -2460,69 +2528,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "8dc89fea-e955-4e87-8491-e8634bace04e",
-      "title": "OpenAI and Moonshot add in-chat warnings and temporary account pauses to head off violence-related harm",
-      "summary": "OpenAI is working with Moonshot to strengthen ChatGPT's safeguards against violence-related harm, adding earlier interventions such as in-chat warnings and temporary account pauses.",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-11T15:42:37.515Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:42:37.515Z",
-      "sources": [
-        {
-          "providerName": "OpenAI News",
-          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-          "publishedAt": "2026-12-09T18:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
-    },
-    {
-      "id": "a71dfeaf-8378-4ba1-8689-a2e5a02b06bc",
-      "title": "Black Forest Labs bets its image-generation tech can power robots and revive European manufacturing",
-      "summary": "Black Forest Labs, known for its image-generation models, is betting it can use that technology to power robots and help Europe break China's grip on manufacturing, WIRED reports.",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-11T15:42:18.003Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:42:18.003Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-          "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-          "publishedAt": "2026-12-10T08:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "e036d5bb-2c16-407d-bbfb-5cb2b4b83ddd",
-      "title": "Niantic Spatial unveils Vega, an AI model that turns photos and sensor data into 3D maps of the real world",
-      "summary": "Niantic Spatial, a spinout from Pokémon Go maker Niantic, unveiled Vega, an AI model that turns photos and sensor data into an accurate 3D map of the real world much faster than before. The company says it will help machines navigate the real world.",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-11T15:42:16.202Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:42:16.202Z",
-      "sources": [
-        {
-          "providerName": "MIT AI",
-          "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-          "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-          "publishedAt": "2026-12-08T17:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "model-release"
-      ]
     }
   ],
-  "totalCount": 112,
+  "totalCount": 115,
   "hasMore": true
 }
