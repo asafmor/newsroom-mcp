@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T20:28:38.240Z",
+  "generatedAt": "2026-12-15T22:29:42.516Z",
   "stories": [
     {
       "id": "ed0b89f8-88fe-4ddc-a18d-3b3deb101744",
@@ -137,7 +137,7 @@
     {
       "id": "951f9d90-7caf-4733-969e-b07db7e45250",
       "title": "Google DeepMind introduces Lyria 4, pitching music generation as co-production",
-      "summary": "Google DeepMind announced Lyria 4, the next version of its music generation model, framing it as a move from generating music to co-producing it with artists. The feed carried only the title, so details aren't available yet.",
+      "summary": "Google DeepMind announced Lyria 4, the next version of its music generation model, framing it as a move from generating music to co-producing it with artists. CNET reports the new capabilities give song creators more control over editing and the final outcome.",
       "importanceScore": 0.55,
       "relevanceScore": 0.9,
       "firstSeenAt": "2026-12-15T18:26:44.183Z",
@@ -148,6 +148,13 @@
           "title": "Lyria 4: Evolving music generation into co-production",
           "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
           "publishedAt": "2026-12-15T18:01:30.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "CNET AI",
+          "title": "Google’s Latest AI Music Model Gives You More Control",
+          "url": "https://www.cnet.com/tech/services-and-software/googles-latest-ai-music-model-lyria-4/",
+          "publishedAt": "2026-12-15T18:00:00.000Z",
           "contribution": "supporting"
         }
       ],
@@ -308,6 +315,27 @@
         }
       ],
       "tags": []
+    },
+    {
+      "id": "695bf77f-2c23-4889-85bd-500ba5b25cce",
+      "title": "Report says the AI-driven memory chip crunch may be nearing its end, forecasting an AI spending slowdown in 2028",
+      "summary": "A market research firm forecasts that AI spending will slow in 2028, suggesting the memory chip shortage driven by AI demand may be nearing its end, Gizmodo reports. The feed didn't name the firm or give figures.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-15T22:29:35.896Z",
+      "lastMeaningfulUpdateAt": "2026-12-15T22:29:35.896Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "The End May Be in Sight for the Memory Chip Crunch, Report Says",
+          "url": "https://gizmodo.com/the-end-may-be-in-sight-for-the-memory-chip-crunch-report-says-2000852792",
+          "publishedAt": "2026-12-15T22:22:43.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "infrastructure"
+      ]
     },
     {
       "id": "7a687275-c18f-4611-9e2c-fcd8baccdde5",
@@ -2509,27 +2537,8 @@
       "tags": [
         "regulation"
       ]
-    },
-    {
-      "id": "dba8105e-683a-4244-9104-ffc8a6c372c8",
-      "title": "The New York Times sues SpaceX, claiming Grok recites its content verbatim",
-      "summary": "The New York Times has sued SpaceX for copyright infringement, claiming Grok \"recites Times content verbatim,\" Engadget reports.",
-      "importanceScore": 0.55,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-11T15:42:05.702Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:42:05.702Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "NYT sues SpaceX over copyright infringement",
-          "url": "https://www.engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement/",
-          "publishedAt": "2026-12-08T17:53:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 129,
+  "totalCount": 130,
   "hasMore": true
 }
