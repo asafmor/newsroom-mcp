@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:37:39.106Z",
+  "generatedAt": "2026-12-16T14:38:51.348Z",
   "stories": [
     {
       "id": "b631be5d-a50a-4f2b-839b-22b8be620ee2",
@@ -304,6 +304,51 @@
       ]
     },
     {
+      "id": "2e6c63a3-71b7-4032-b562-a2be2264f661",
+      "title": "Bots now outnumber humans online for the first time, Cloudflare's yearly review finds",
+      "summary": "Cloudflare's latest yearly review of global internet traffic finds that bots now outnumber humans online for the first time, MIT Technology Review reports, even as overall internet traffic has never been higher.",
+      "importanceScore": 0.45,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-16T14:38:37.363Z",
+      "lastMeaningfulUpdateAt": "2026-12-16T14:38:37.363Z",
+      "sources": [
+        {
+          "providerName": "MIT AI",
+          "title": "Bots have taken over the internet. The data confirms it",
+          "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+          "publishedAt": "2026-12-16T14:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "a70755a2-5189-4384-9870-d08148a20703",
+      "title": "AI auditor Blacklight flags Nobel laureate David Baker's Nature paper among hundreds with suspect data",
+      "summary": "AI startup Blacklight says its audits found hundreds of published scientific papers whose data appears to come from \"random\" number generators, including a Nature paper from Nobel laureate David Baker.\n\n- Blacklight says the flags don't prove deliberate fraud: some cases could be placeholder data left in by mistake or undisclosed simulations\n- Baker has responded, calling the issue \"concerning\"\n- First reported by Gizmodo; Mashable added the names and Baker's response",
+      "importanceScore": 0.45,
+      "relevanceScore": 0.65,
+      "firstSeenAt": "2026-12-16T00:31:20.731Z",
+      "lastMeaningfulUpdateAt": "2026-12-16T14:38:35.357Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "AI Startup Claims Hundreds of Scientific Papers Used ‘Random’ Number Generators to Produce Data—Including One From a Nobel Prize Winner",
+          "url": "https://gizmodo.com/ai-startup-claims-hundreds-of-scientific-papers-used-random-number-generators-to-produce-data-including-one-from-a-nobel-prize-winner-2000853018",
+          "publishedAt": "2026-12-15T22:45:12.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Mashable AI",
+          "title": "Nobel Winner David Baker’s Nature Paper Flagged By AI Over Abnormal Data? Here’s His Response",
+          "url": "https://in.mashable.com/science/117391/nobel-winner-david-bakers-nature-paper-flagged-by-ai-over-abnormal-data-heres-his-response",
+          "publishedAt": "2026-12-16T12:54:07.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "edeafb99-8b6b-41db-9dcb-1b8419ff0b5e",
       "title": "Mira Murati says \"I didn't betray anyone,\" as Thinking Machines scales back its fundraising ambitions",
       "summary": "In a WIRED interview, Thinking Machines cofounder Mira Murati discusses her bid to build an open-weight AI powerhouse to rival OpenAI, her startup's humbler latest fundraising ambitions, and her portrayal in the Hollywood film \"Artificial.\"",
@@ -583,25 +628,6 @@
       "tags": [
         "enterprise-adoption"
       ]
-    },
-    {
-      "id": "a70755a2-5189-4384-9870-d08148a20703",
-      "title": "AI startup claims hundreds of scientific papers, including a Nobel laureate's, used \"random\" number generators to produce data",
-      "summary": "An AI startup claims hundreds of published scientific papers, including one from a Nobel Prize winner, used \"random\" number generators to produce their data, Gizmodo reports. Gizmodo's teaser suggests the messenger is as notable as the message. The feed didn't name the startup or describe its method.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-12-16T00:31:20.731Z",
-      "lastMeaningfulUpdateAt": "2026-12-16T00:31:20.731Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "AI Startup Claims Hundreds of Scientific Papers Used ‘Random’ Number Generators to Produce Data—Including One From a Nobel Prize Winner",
-          "url": "https://gizmodo.com/ai-startup-claims-hundreds-of-scientific-papers-used-random-number-generators-to-produce-data-including-one-from-a-nobel-prize-winner-2000853018",
-          "publishedAt": "2026-12-15T22:45:12.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     },
     {
       "id": "1afd710b-8fa3-4d3b-b390-9b6053f28ebc",
@@ -2520,29 +2546,8 @@
         "product-launch",
         "enterprise-adoption"
       ]
-    },
-    {
-      "id": "3a25f2ef-c3b5-40ed-b6ba-dc563d72d37e",
-      "title": "California will require employers to disclose AI-driven layoffs starting January 1",
-      "summary": "Starting January 1, employers in California will have to announce when layoffs are driven by AI, Gizmodo reports. The source item doesn't yet detail the rule's scope, thresholds or enforcement.",
-      "importanceScore": 0.5,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-12T15:43:31.756Z",
-      "lastMeaningfulUpdateAt": "2026-12-12T15:43:31.756Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Employers in California Required to Announce AI-Based Layoffs Starting Jan. 1",
-          "url": "https://gizmodo.com/employers-in-california-required-to-announce-ai-based-layoffs-starting-jan-1-2000852008",
-          "publishedAt": "2026-12-12T14:25:09.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "regulation"
-      ]
     }
   ],
-  "totalCount": 143,
+  "totalCount": 144,
   "hasMore": true
 }
