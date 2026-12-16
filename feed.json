@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:35:48.484Z",
+  "generatedAt": "2026-12-16T10:36:38.993Z",
   "stories": [
     {
       "id": "b631be5d-a50a-4f2b-839b-22b8be620ee2",
@@ -34,6 +34,27 @@
       ],
       "tags": [
         "product-launch"
+      ]
+    },
+    {
+      "id": "9d8768a1-ab7e-4609-abbf-c5b1c5397d86",
+      "title": "The Pentagon reportedly wants $50 billion for AI compute",
+      "summary": "The Pentagon is reportedly seeking $50 billion for AI compute, Gizmodo reports, a sign that the military's budget for AI as a weapon keeps growing. The source item is only a brief teaser, so it doesn't say who reported the request, over what period the money would be spent, or how it would be allocated.",
+      "importanceScore": 0.55,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-16T10:36:34.636Z",
+      "lastMeaningfulUpdateAt": "2026-12-16T10:36:34.636Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "The Pentagon Reportedly Wants $50 Billion for AI Compute",
+          "url": "https://gizmodo.com/the-pentagon-reportedly-wants-50-billion-for-ai-compute-2000853190",
+          "publishedAt": "2026-12-16T10:00:11.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "infrastructure"
       ]
     },
     {
@@ -2516,30 +2537,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "2123afbb-ec92-40cc-b3f7-28ae3d420a6d",
-      "title": "A Chinese open-weight model now rivals the Anthropic AI deemed too dangerous to release",
-      "summary": "China has an open-weight AI model that anyone can download and that rivals the Anthropic model the company considered too dangerous to release publicly, Gizmodo reports, raising the question of what withholding a frontier model achieves when comparable weights are freely available.",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-11T17:28:34.788Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T17:28:34.788Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Remember That Anthropic AI That’s Too Dangerous to Release? China Has an Open-Weight Rival Anyone Can Download",
-          "url": "https://gizmodo.com/remember-that-anthropic-ai-thats-too-dangerous-to-release-china-has-an-open-weight-rival-anyone-can-download-2000850813",
-          "publishedAt": "2026-12-09T20:05:55.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "open-source",
-        "safety"
-      ]
     }
   ],
-  "totalCount": 139,
+  "totalCount": 141,
   "hasMore": true
 }
