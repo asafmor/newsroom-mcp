@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:31:25.966Z",
+  "generatedAt": "2026-12-16T02:32:36.253Z",
   "stories": [
     {
       "id": "ed0b89f8-88fe-4ddc-a18d-3b3deb101744",
@@ -1920,6 +1920,25 @@
       ]
     },
     {
+      "id": "1f50be54-fe86-41f1-b38a-e3b4c9d79e6b",
+      "title": "Wikipedia says it needs money more than usual, and AI is the reason",
+      "summary": "Gizmodo reports that Wikipedia's fundraising need is sharper than usual this year, and in a piece filed under its AI coverage, it treats AI as the obvious cause of the extra financial pressure on the nonprofit encyclopedia.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.55,
+      "firstSeenAt": "2026-12-16T02:32:32.803Z",
+      "lastMeaningfulUpdateAt": "2026-12-16T02:32:32.803Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "You’ll Never Guess Why Wikipedia Needs Money More Than Usual",
+          "url": "https://gizmodo.com/youll-never-guess-why-wikipedia-needs-money-more-than-usual-2000853167",
+          "publishedAt": "2026-12-16T01:47:55.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "55ec2461-71a8-4628-bfb0-27742e8be5cf",
       "title": "Chipotle puts AI in charge of directing its kitchen workers and names a VP of AI",
       "summary": "Chipotle is using AI to direct work in its restaurant kitchens, effectively giving staff an AI boss, and has named Graham Ganssle its new VP of AI.",
@@ -2520,29 +2539,8 @@
       "tags": [
         "product-launch"
       ]
-    },
-    {
-      "id": "b6274271-c4b0-439a-b10d-77f9e2ffe7a5",
-      "title": "The NSA is reportedly alarmed by how casually AI companies protect their most dangerous models",
-      "summary": "AI companies say their models could pose catastrophic risks, but national security officials, including at the NSA, are reportedly alarmed by how casually those companies protect them.",
-      "importanceScore": 0.55,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-11T17:28:48.432Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T17:28:48.432Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "The NSA Would Really Like the Guys Building Doomsday Machines to Lock Their Doors",
-          "url": "https://gizmodo.com/the-nsa-would-really-like-the-guys-building-doomsday-machines-to-lock-their-doors-2000851372",
-          "publishedAt": "2026-12-10T20:30:10.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
     }
   ],
-  "totalCount": 133,
+  "totalCount": 134,
   "hasMore": true
 }
