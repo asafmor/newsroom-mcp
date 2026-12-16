@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:34:20.424Z",
+  "generatedAt": "2026-12-16T08:35:48.484Z",
   "stories": [
     {
       "id": "b631be5d-a50a-4f2b-839b-22b8be620ee2",
@@ -167,6 +167,49 @@
       ],
       "tags": [
         "regulation"
+      ]
+    },
+    {
+      "id": "e619c915-1e3e-43ce-8289-950eb2d5a166",
+      "title": "Anthropic publishes policy principles for embedding independent evaluators inside frontier AI companies",
+      "summary": "Anthropic published a set of policy principles on how independent evaluators could be embedded inside frontier AI companies, adding to the debate over third-party oversight of AI developers.",
+      "importanceScore": 0.5,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-16T08:35:39.610Z",
+      "lastMeaningfulUpdateAt": "2026-12-16T08:35:39.610Z",
+      "sources": [
+        {
+          "providerName": "Anthropic News",
+          "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+          "publishedAt": "2026-12-15T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety",
+        "regulation"
+      ]
+    },
+    {
+      "id": "fd499c5e-f700-40cd-8add-2664786dc6a0",
+      "title": "Anthropic disrupts the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine",
+      "summary": "Anthropic says it disrupted an operation that used Claude in deceptive recruiting for Russia's war in Ukraine, the latest in its public reports on misuse of its models.",
+      "importanceScore": 0.5,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-16T08:35:37.355Z",
+      "lastMeaningfulUpdateAt": "2026-12-16T08:35:37.355Z",
+      "sources": [
+        {
+          "providerName": "Anthropic News",
+          "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "publishedAt": "2026-12-15T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
       ]
     },
     {
@@ -391,6 +434,28 @@
       ],
       "tags": [
         "infrastructure"
+      ]
+    },
+    {
+      "id": "6cb2420d-6579-4f3b-b470-140068995ce1",
+      "title": "Anthropic launches a Salesforce in Claude plugin for sellers",
+      "summary": "A new Salesforce in Claude plugin lets sellers research companies, prep for calls, review their pipeline, and draft CRM updates from inside Claude.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-16T08:35:41.564Z",
+      "lastMeaningfulUpdateAt": "2026-12-16T08:35:41.564Z",
+      "sources": [
+        {
+          "providerName": "Claude Blog",
+          "title": "Bringing Salesforce into Claude",
+          "url": "https://claude.com/resources/articles/salesforce-in-claude",
+          "publishedAt": "2026-12-15T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch",
+        "enterprise-adoption"
       ]
     },
     {
@@ -1390,6 +1455,27 @@
       ],
       "tags": [
         "regulation"
+      ]
+    },
+    {
+      "id": "f327f785-b685-48ae-bfb9-c2bdc616bc51",
+      "title": "Claude Science now works alongside researchers' other projects and tools in Claude",
+      "summary": "Anthropic made Claude Science easier to use and share: researchers can now use it alongside their other projects and tools in Claude.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-16T08:35:43.214Z",
+      "lastMeaningfulUpdateAt": "2026-12-16T08:35:43.214Z",
+      "sources": [
+        {
+          "providerName": "Claude Blog",
+          "title": "Making Claude Science easier to use and share",
+          "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+          "publishedAt": "2026-12-15T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
       ]
     },
     {
@@ -2452,116 +2538,8 @@
         "open-source",
         "safety"
       ]
-    },
-    {
-      "id": "14506356-8249-4f8a-a1cf-c2dadb3f8273",
-      "title": "Anthropic updates the alignment and AI R&D risk assessments from its August Risk Report",
-      "summary": "Anthropic published an update to the alignment and AI R&D risk assessments in its August Risk Report, which Gizmodo framed as its \"doomsday clock\" ticking closer to midnight.\n\n- Gizmodo says Anthropic isn't confident it understands these systems well enough to keep them from causing harm\n- Dario Amodei says other tech CEOs building AI don't \"understand the nature of these systems\"\n- The update follows Anthropic's November announcement that its recursive self-improvement alarm had been triggered",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.95,
-      "firstSeenAt": "2026-12-11T15:41:58.501Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:41:58.501Z",
-      "sources": [
-        {
-          "providerName": "Anthropic News",
-          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-          "url": "https://www.anthropic.com/news/risk-report-updates",
-          "publishedAt": "2026-12-10T00:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Anthropic’s AI Doomsday Clock Just Ticked a Little Closer to Midnight",
-          "url": "https://gizmodo.com/anthropics-ai-doomsday-clock-just-ticked-a-little-closer-to-midnight-2000851851",
-          "publishedAt": "2026-12-11T18:30:19.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
-    },
-    {
-      "id": "8069c680-147a-4238-b51f-aa0f89ccd354",
-      "title": "OpenAI chief scientist Jakub Pachocki: \"We must establish a stopping point\"",
-      "summary": "OpenAI's chief scientist Jakub Pachocki told MIT Technology Review he sounds more worried each time they speak. The scenario he fears most is an AI arms race, he's concerned about where unchecked development could lead, and he says \"we must establish a stopping point.\"",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.95,
-      "firstSeenAt": "2026-12-11T15:41:53.700Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:41:53.700Z",
-      "sources": [
-        {
-          "providerName": "MIT AI",
-          "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-          "publishedAt": "2026-12-07T11:21:08.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "OpenAI’s Chief Scientist Floats an AI Stopping Point",
-          "url": "https://gizmodo.com/openais-chief-scientist-floats-an-ai-stopping-point-2000849880",
-          "publishedAt": "2026-12-07T22:55:10.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
-    },
-    {
-      "id": "45dc740c-af94-496a-96fc-3c254aa92e18",
-      "title": "Time names Anthropic CEO Dario Amodei its 2026 Person of the Year",
-      "summary": "Time named Anthropic CEO Dario Amodei its 2026 Person of the Year, putting AI on the cover again after giving last year's title to a group of tech leaders. CNET says nobody embodies the contradictions of the AI revolution quite like him.",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-11T15:41:51.202Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T15:41:51.202Z",
-      "sources": [
-        {
-          "providerName": "Mashable AI",
-          "title": "Time Names Anthropic CEO Dario Amodei Its 2026 Person Of The Year, Why?",
-          "url": "https://in.mashable.com/tech/117169/time-names-anthropic-ceo-dario-amodei-its-2026-person-of-the-year-why",
-          "publishedAt": "2026-12-10T17:27:51.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "CNET AI",
-          "title": "Dario Amodei Is Time’s Person of the Year Amid AI’s ‘Dizzying Moment’",
-          "url": "https://www.cnet.com/tech/services-and-software/time-person-of-the-year-2026-dario-amodei/",
-          "publishedAt": "2026-12-10T21:09:28.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Dario Amodei Just Pulled Off a Person of the Year Feat Not Seen Since Richard Nixon",
-          "url": "https://gizmodo.com/dario-amodei-just-pulled-off-a-person-of-the-year-feat-not-seen-since-richard-nixon-2000851443",
-          "publishedAt": "2026-12-10T19:25:59.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "d9e67091-106a-47d3-bf2c-18b65aedf397",
-      "title": "AI agents at work may need words of affirmation even more than human employees do",
-      "summary": "WIRED reports that AI agents deployed in the workplace may respond to encouragement and affirmation, even more than human employees, raising the odd prospect of managers telling their AI workers \"I love you\" to get better results.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-14T12:05:46.747Z",
-      "lastMeaningfulUpdateAt": "2026-12-14T12:05:46.747Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-          "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-          "publishedAt": "2026-12-14T11:30:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 135,
+  "totalCount": 139,
   "hasMore": true
 }
