@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T22:29:42.516Z",
+  "generatedAt": "2026-12-16T00:31:25.966Z",
   "stories": [
     {
       "id": "ed0b89f8-88fe-4ddc-a18d-3b3deb101744",
@@ -111,6 +111,27 @@
         "model-release",
         "product-launch",
         "safety"
+      ]
+    },
+    {
+      "id": "19ad82c0-ce70-4a04-a962-3eb82c3f11c0",
+      "title": "Trump rejects global AI \"overregulation\" but keeps joint AI guardrails with China on the table ahead of Xi talks",
+      "summary": "President Trump rejected global AI \"overregulation\" but said joint AI guardrails with China are still on the table, Gizmodo reports. He said he would discuss AI regulation with Chinese President Xi Jinping that night (December 15).",
+      "importanceScore": 0.55,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-16T00:31:18.629Z",
+      "lastMeaningfulUpdateAt": "2026-12-16T00:31:18.629Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Trump Rejects Global AI ‘Overregulation,’ but Joint AI Guardrails With China Still on Table",
+          "url": "https://gizmodo.com/trump-rejects-global-ai-overregulation-but-joint-ai-guardrails-with-china-still-on-table-2000853115",
+          "publishedAt": "2026-12-15T23:19:01.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "regulation"
       ]
     },
     {
@@ -398,6 +419,46 @@
       ],
       "tags": [
         "enterprise-adoption"
+      ]
+    },
+    {
+      "id": "a70755a2-5189-4384-9870-d08148a20703",
+      "title": "AI startup claims hundreds of scientific papers, including a Nobel laureate's, used \"random\" number generators to produce data",
+      "summary": "An AI startup claims hundreds of published scientific papers, including one from a Nobel Prize winner, used \"random\" number generators to produce their data, Gizmodo reports. Gizmodo's teaser suggests the messenger is as notable as the message. The feed didn't name the startup or describe its method.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-16T00:31:20.731Z",
+      "lastMeaningfulUpdateAt": "2026-12-16T00:31:20.731Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "AI Startup Claims Hundreds of Scientific Papers Used ‘Random’ Number Generators to Produce Data—Including One From a Nobel Prize Winner",
+          "url": "https://gizmodo.com/ai-startup-claims-hundreds-of-scientific-papers-used-random-number-generators-to-produce-data-including-one-from-a-nobel-prize-winner-2000853018",
+          "publishedAt": "2026-12-15T22:45:12.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "1afd710b-8fa3-4d3b-b390-9b6053f28ebc",
+      "title": "Google adds free new features to the Gemini desktop app for Windows and macOS",
+      "summary": "Google has added new features to its Gemini desktop app for Windows and macOS, available free to nearly everyone with a personal Google account, CNET reports. The feed didn't list the specific features.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-16T00:31:16.138Z",
+      "lastMeaningfulUpdateAt": "2026-12-16T00:31:16.138Z",
+      "sources": [
+        {
+          "providerName": "CNET AI",
+          "title": "Google Adds Free New Features to Gemini Desktop App for Windows and MacOS",
+          "url": "https://www.cnet.com/tech/services-and-software/google-free-features-gemini-desktop-app-windows-mac/",
+          "publishedAt": "2026-12-15T20:51:37.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
       ]
     },
     {
@@ -1415,6 +1476,13 @@
           "title": "Claude can build widgets for iOS and Android devices",
           "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
           "publishedAt": "2026-12-14T21:21:53.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "CNET AI",
+          "title": "Claude Will Now Let You Create Your Own Widgets for iOS and Android",
+          "url": "https://www.cnet.com/tech/services-and-software/claude-create-widgets-ios-android/",
+          "publishedAt": "2026-12-15T18:40:59.000Z",
           "contribution": "supporting"
         }
       ],
@@ -2473,72 +2541,8 @@
       "tags": [
         "safety"
       ]
-    },
-    {
-      "id": "745c4b15-6e2f-4484-8ddf-a1f86c8b7629",
-      "title": "A congressional vote signals a powerful, bipartisan Joint Select Committee on AI is coming",
-      "summary": "Democrats signaled their intent to create a powerful, bipartisan AI committee, and Wednesday's vote is a strong indicator that a \"Joint Select Committee on AI\" is coming soon.",
-      "importanceScore": 0.55,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-11T17:28:46.538Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T17:28:46.538Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Democrats Signal Intent to Create Powerful, Bipartisan AI Committee",
-          "url": "https://gizmodo.com/democrats-signal-intent-to-create-powerful-bipartisan-ai-committee-2000851178",
-          "publishedAt": "2026-12-10T04:23:57.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "regulation"
-      ]
-    },
-    {
-      "id": "a450d2a3-594b-4416-9e28-45584d10132d",
-      "title": "Sen. Josh Hawley introduces a moratorium on some AI data center projects",
-      "summary": "Sen. Josh Hawley is introducing a moratorium on some data center projects, a sign that the backlash against AI data centers is becoming too politically toxic for Republicans to ignore. The moratorium covers only some projects, not all of them.",
-      "importanceScore": 0.55,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-11T17:28:44.081Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T17:28:44.081Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "AI Data Centers Are Becoming Too Toxic for Republicans to Ignore",
-          "url": "https://gizmodo.com/ai-data-centers-are-becoming-too-toxic-for-republicans-to-ignore-2000851361",
-          "publishedAt": "2026-12-10T18:30:16.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "regulation",
-        "infrastructure"
-      ]
-    },
-    {
-      "id": "1aca5fbd-8423-40e8-bb66-72f08c9ca061",
-      "title": "The compromise Pentagon policy bill includes restrictions that hit Nvidia",
-      "summary": "The compromise draft of this year's annual Pentagon policy bill contains restrictions affecting Nvidia, adding legislative pressure on the chipmaker as it reels from the Jensen Huang scandal.",
-      "importanceScore": 0.55,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-12-11T17:28:41.631Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T17:28:41.631Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Even the New Pentagon Bill Beats Up on Nvidia",
-          "url": "https://gizmodo.com/even-the-new-pentagon-bill-beats-up-on-nvidia-2000850624",
-          "publishedAt": "2026-12-09T10:00:16.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "regulation"
-      ]
     }
   ],
-  "totalCount": 130,
+  "totalCount": 133,
   "hasMore": true
 }
