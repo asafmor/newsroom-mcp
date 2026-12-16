@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:42:54.064Z",
+  "generatedAt": "2026-12-16T20:45:15.918Z",
   "stories": [
     {
       "id": "6beb5113-7fa4-48d7-8e0d-ff7b23b887ba",
@@ -129,6 +129,27 @@
       ]
     },
     {
+      "id": "c95be9d2-0fc7-47c5-804a-c0d4d434a054",
+      "title": "Google DeepMind introduces Gemini Live 1 and Gemini Live Duplex 1 for more natural conversations",
+      "summary": "Google DeepMind introduced Gemini Live 1 and Gemini Live Duplex 1, two models it says push the frontier of natural conversation. The feed carried no further detail on their capabilities or availability.",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-16T20:45:00.228Z",
+      "lastMeaningfulUpdateAt": "2026-12-16T20:45:00.228Z",
+      "sources": [
+        {
+          "providerName": "Google DeepMind",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "publishedAt": "2026-12-16T20:03:38.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "model-release"
+      ]
+    },
+    {
       "id": "4187661a-abc4-4b0b-bcbb-592a04d92dbd",
       "title": "Google DeepMind introduces Gemini Titanium for frontier cyber defense",
       "summary": "Google DeepMind published \"Advancing frontier cyber defense with Gemini Titanium,\" presenting Gemini Titanium as its push on AI-driven cyber defense. The feed carried only the title, so details on the model's capabilities, access, and safeguards aren't available yet.",
@@ -198,6 +219,27 @@
           "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
           "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
           "publishedAt": "2026-12-16T11:45:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "2a324494-ec50-418d-9222-507603d5ce3e",
+      "title": "Anthropic works with Arm to advance the Model Hardware Standard",
+      "summary": "Anthropic announced it is working with Arm to advance the Model Hardware Standard. The feed carried no further detail on what the standard covers or what the collaboration involves.",
+      "importanceScore": 0.5,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-16T20:45:02.381Z",
+      "lastMeaningfulUpdateAt": "2026-12-16T20:45:02.381Z",
+      "sources": [
+        {
+          "providerName": "Anthropic News",
+          "title": "Advancing the Model Hardware Standard with Arm",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
           "contribution": "supporting"
         }
       ],
@@ -360,6 +402,27 @@
       ]
     },
     {
+      "id": "b3fdd1b7-166b-424f-b26e-456626528d30",
+      "title": "Anthropic advances Claude for Microsoft 365",
+      "summary": "Anthropic published an update on Claude for Microsoft 365, aimed at enterprise customers. The feed carried no further detail on what changed.",
+      "importanceScore": 0.45,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-16T20:45:04.335Z",
+      "lastMeaningfulUpdateAt": "2026-12-16T20:45:04.335Z",
+      "sources": [
+        {
+          "providerName": "Claude Blog",
+          "title": "Advancing Claude for Microsoft 365",
+          "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "enterprise-adoption"
+      ]
+    },
+    {
       "id": "e619c915-1e3e-43ce-8289-950eb2d5a166",
       "title": "Anthropic publishes policy principles for embedding independent evaluators inside frontier AI companies",
       "summary": "Anthropic published a set of policy principles on how independent evaluators could be embedded inside frontier AI companies, adding to the debate over third-party oversight of AI developers.",
@@ -416,6 +479,13 @@
           "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
           "url": "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/",
           "publishedAt": "2026-12-16T17:10:53.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Adobe Is Giving Artists an Off Switch for Its AI Obsession",
+          "url": "https://gizmodo.com/adobe-is-giving-artists-an-off-switch-for-its-ai-obsession-2000853477",
+          "publishedAt": "2026-12-16T19:55:07.000Z",
           "contribution": "supporting"
         }
       ],
@@ -485,6 +555,13 @@
           "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
           "publishedAt": "2026-12-16T14:00:00.000Z",
           "contribution": "supporting"
+        },
+        {
+          "providerName": "Cloudflare Blog",
+          "title": "A year in milliseconds: 2026 Radar Year in Review",
+          "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+          "publishedAt": "2026-12-16T14:01:07.000Z",
+          "contribution": "supporting"
         }
       ],
       "tags": []
@@ -534,6 +611,27 @@
       ],
       "tags": [
         "open-source"
+      ]
+    },
+    {
+      "id": "47c38d94-1846-48b8-ac75-82a709e33b2b",
+      "title": "Developers can now let users sign in to their plugins with a Claude account",
+      "summary": "Plugin developers can now add Claude as a sign-in option, so users can sign up for and connect to a plugin with their Claude account. The feature is available today in beta.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-16T20:45:06.443Z",
+      "lastMeaningfulUpdateAt": "2026-12-16T20:45:06.443Z",
+      "sources": [
+        {
+          "providerName": "Claude Blog",
+          "title": "Let users sign up and connect to your plugin with their Claude account",
+          "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
       ]
     },
     {
@@ -670,6 +768,25 @@
       "tags": [
         "product-launch"
       ]
+    },
+    {
+      "id": "7fbb7235-ea13-4efe-8adf-72d591fdb88c",
+      "title": "Anthropic rethinks Claude Code best practices, shifting them from the prompt to the setup",
+      "summary": "Anthropic says its Claude Code best practices have moved from the prompt to the user's setup, with guidance on configuring long-running sessions that are more secure, stay on task, and produce code that passes the user's checks.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-16T20:45:08.548Z",
+      "lastMeaningfulUpdateAt": "2026-12-16T20:45:08.548Z",
+      "sources": [
+        {
+          "providerName": "Claude Blog",
+          "title": "Rethinking Claude Code best practices",
+          "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "9e6af9dc-908f-4457-93aa-b32d0298b8f9",
@@ -2490,112 +2607,8 @@
       "tags": [
         "infrastructure"
       ]
-    },
-    {
-      "id": "0bd6bb2e-8b4b-47db-af3a-4ac929c2f636",
-      "title": "OpenAI essay argues the cost of taking advice leaves room for human judgement, even with superintelligent AI",
-      "summary": "In \"The judgement bubble,\" part of OpenAI's Intelligence Age series, Hemanth Asirvatham and Elliott Mokski argue that the cost of taking advice leaves room for human judgement even once AI is superintelligent.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-15T18:26:52.739Z",
-      "lastMeaningfulUpdateAt": "2026-12-15T18:26:52.739Z",
-      "sources": [
-        {
-          "providerName": "OpenAI News",
-          "title": "The judgement bubble",
-          "url": "https://openai.com/index/the-judgement-bubble",
-          "publishedAt": "2026-12-15T18:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "opinion"
-      ]
-    },
-    {
-      "id": "5ddc4c88-a0e1-4383-8760-eaa7a29d64cf",
-      "title": "China's leaders are reportedly in nearly as much turmoil over AI as US leaders",
-      "summary": "China's leadership is reportedly in almost as much turmoil over AI as US leaders, Gizmodo reports. The report suggests America's chief AI rival is having its own trouble with the technology.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-14T10:04:34.213Z",
-      "lastMeaningfulUpdateAt": "2026-12-14T10:04:34.213Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "China’s Leaders Are Reportedly In Almost as Much Turmoil Over AI as Ours",
-          "url": "https://gizmodo.com/chinas-leaders-are-reportedly-in-almost-as-much-turmoil-over-ai-as-ours-2000852187",
-          "publishedAt": "2026-12-14T10:00:16.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "d77c3cd4-88a2-474b-9388-f5f32562e8b3",
-      "title": "Anthropic introduces a model router for Claude Enterprise",
-      "summary": "Anthropic introduced an automatic model router for Claude Enterprise, which routes each request to a Claude model instead of making users pick one.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-14T22:13:50.576Z",
-      "lastMeaningfulUpdateAt": "2026-12-14T22:13:50.576Z",
-      "sources": [
-        {
-          "providerName": "Claude Blog",
-          "title": "Introducing a model router for Claude Enterprise",
-          "url": "https://claude.com/resources/articles/auto-model-router",
-          "publishedAt": "2026-12-14T00:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch",
-        "enterprise-adoption"
-      ]
-    },
-    {
-      "id": "08f8e0d4-66b1-4462-b92d-58af7c2cda5e",
-      "title": "Lawsuit filed over the 2025 incident where an AI gun detector mistook a Doritos bag for a gun",
-      "summary": "A lawsuit has been filed over the 2025 incident in which an AI weapon-detection system flagged a bag of Cool Ranch Doritos as a gun. The suit alleges that no protocols were in place to stop a chip bag from being mistaken for a firearm, Gizmodo reports.",
-      "importanceScore": 0.42,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-12-13T23:59:38.224Z",
-      "lastMeaningfulUpdateAt": "2026-12-13T23:59:38.224Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Lawsuit Filed Over 2025 Cool Ranch Doritos AI Incident",
-          "url": "https://gizmodo.com/lawsuit-filed-over-2025-cool-ranch-doritos-ai-incident-2000852199",
-          "publishedAt": "2026-12-13T22:29:08.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
-    },
-    {
-      "id": "21af7f3b-a717-4180-ae3e-82fd1c81a951",
-      "title": "Op-ed: Robots can plan thanks to AI, but they still need to practice movement on their own bodies",
-      "summary": "In an MIT Technology Review opinion piece, roboticist Pulkit Agrawal argues that AI has made robots good at planning but not at executing those plans reliably or quickly. He says no amount of internet data, semantic understanding, or videos of people will close that gap: each task has to be practiced on the robot's own body.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-12-15T10:21:31.739Z",
-      "lastMeaningfulUpdateAt": "2026-12-15T10:21:31.739Z",
-      "sources": [
-        {
-          "providerName": "MIT AI",
-          "title": "AI taught robots to think. Now they need to learn to move.",
-          "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-          "publishedAt": "2026-12-15T08:24:23.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "opinion"
-      ]
     }
   ],
-  "totalCount": 150,
+  "totalCount": 156,
   "hasMore": true
 }
