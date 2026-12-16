@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:18:58.717Z",
+  "generatedAt": "2026-12-16T18:30:44.859Z",
   "sources": {
     "github": {
       "status": "ok",
@@ -32,51 +32,9 @@
         "cad",
         "gltf"
       ],
-      "starCount": 28527,
+      "starCount": 29728,
       "createdAt": "2026-12-02T18:09:07.000Z",
       "lastActivityAt": "2026-12-14T15:15:39.000Z"
-    },
-    {
-      "id": "github:microsoft/FreeHand",
-      "source": "github",
-      "kind": "repository",
-      "name": "FreeHand",
-      "owner": "microsoft",
-      "url": "https://github.com/microsoft/FreeHand",
-      "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for…",
-      "language": "Python",
-      "license": "MIT License",
-      "topics": [
-        "agent-harness",
-        "agentopt",
-        "ai-agents",
-        "cli",
-        "coding-agent"
-      ],
-      "starCount": 12321,
-      "createdAt": "2026-11-17T09:07:41.000Z",
-      "lastActivityAt": "2026-12-16T02:52:06.000Z"
-    },
-    {
-      "id": "github:alesha-pro/llm.asm",
-      "source": "github",
-      "kind": "repository",
-      "name": "llm.asm",
-      "owner": "alesha-pro",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-      "language": "Assembly",
-      "license": "MIT License",
-      "topics": [
-        "assembly",
-        "avx2",
-        "bare-metal",
-        "gpu",
-        "llm"
-      ],
-      "starCount": 8577,
-      "createdAt": "2026-11-25T07:28:51.000Z",
-      "lastActivityAt": "2026-12-15T17:27:19.000Z"
     },
     {
       "id": "github:walidboulanouar/freefall",
@@ -95,9 +53,51 @@
         "gemini",
         "llm"
       ],
-      "starCount": 8261,
+      "starCount": 16718,
       "createdAt": "2026-12-15T00:03:35.000Z",
-      "lastActivityAt": "2026-12-16T02:44:17.000Z"
+      "lastActivityAt": "2026-12-16T16:58:05.000Z"
+    },
+    {
+      "id": "github:microsoft/FreeHand",
+      "source": "github",
+      "kind": "repository",
+      "name": "FreeHand",
+      "owner": "microsoft",
+      "url": "https://github.com/microsoft/FreeHand",
+      "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for…",
+      "language": "Python",
+      "license": "MIT License",
+      "topics": [
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "cli",
+        "coding-agent"
+      ],
+      "starCount": 12541,
+      "createdAt": "2026-11-17T09:07:41.000Z",
+      "lastActivityAt": "2026-12-16T14:28:53.000Z"
+    },
+    {
+      "id": "github:alesha-pro/llm.asm",
+      "source": "github",
+      "kind": "repository",
+      "name": "llm.asm",
+      "owner": "alesha-pro",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+      "language": "Assembly",
+      "license": "MIT License",
+      "topics": [
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "gpu",
+        "llm"
+      ],
+      "starCount": 8703,
+      "createdAt": "2026-11-25T07:28:51.000Z",
+      "lastActivityAt": "2026-12-16T18:14:08.000Z"
     },
     {
       "id": "github:HKUDS/Game-Anything",
@@ -116,9 +116,9 @@
         "edtech",
         "game-based-learning"
       ],
-      "starCount": 7824,
+      "starCount": 8014,
       "createdAt": "2026-12-06T05:12:35.000Z",
-      "lastActivityAt": "2026-12-16T02:57:24.000Z"
+      "lastActivityAt": "2026-12-16T18:10:56.000Z"
     },
     {
       "id": "github:EL4CTEO/fast-anything",
@@ -137,7 +137,7 @@
         "claude-code-plugin",
         "codex"
       ],
-      "starCount": 7642,
+      "starCount": 7672,
       "createdAt": "2026-11-21T14:40:27.000Z",
       "lastActivityAt": "2026-12-13T01:03:27.000Z"
     },
@@ -158,7 +158,7 @@
         "cli",
         "codex"
       ],
-      "starCount": 7441,
+      "starCount": 7460,
       "createdAt": "2026-11-03T08:02:11.000Z",
       "lastActivityAt": "2026-12-16T02:31:29.000Z"
     },
@@ -179,7 +179,7 @@
         "llm",
         "local-ai"
       ],
-      "starCount": 7021,
+      "starCount": 7132,
       "createdAt": "2026-12-10T16:25:28.000Z",
       "lastActivityAt": "2026-12-14T08:12:37.000Z"
     },
@@ -200,9 +200,9 @@
         "claude-code",
         "codex"
       ],
-      "starCount": 6999,
+      "starCount": 7048,
       "createdAt": "2026-11-25T10:35:45.000Z",
-      "lastActivityAt": "2026-12-16T02:48:22.000Z"
+      "lastActivityAt": "2026-12-16T17:03:09.000Z"
     },
     {
       "id": "github:expo/exact",
@@ -221,9 +221,9 @@
         "cross-platform",
         "css"
       ],
-      "starCount": 6237,
+      "starCount": 6275,
       "createdAt": "2026-11-02T01:29:01.000Z",
-      "lastActivityAt": "2026-12-16T03:12:02.000Z"
+      "lastActivityAt": "2026-12-16T18:29:38.000Z"
     },
     {
       "id": "github:pierridotite/mobile-agent-testers",
@@ -242,7 +242,7 @@
         "android",
         "android-emulator"
       ],
-      "starCount": 4738,
+      "starCount": 4833,
       "createdAt": "2026-11-16T19:11:44.000Z",
       "lastActivityAt": "2026-12-14T09:26:31.000Z"
     },
@@ -263,7 +263,7 @@
         "arec",
         "claude-code"
       ],
-      "starCount": 3977,
+      "starCount": 3991,
       "createdAt": "2026-11-22T16:08:49.000Z",
       "lastActivityAt": "2026-12-10T23:04:33.000Z"
     },
@@ -284,7 +284,7 @@
         "inference",
         "llm"
       ],
-      "starCount": 3404,
+      "starCount": 3411,
       "createdAt": "2026-11-16T18:40:04.000Z",
       "lastActivityAt": "2026-12-04T23:01:33.000Z"
     },
@@ -305,7 +305,7 @@
         "edge-ai",
         "gguf"
       ],
-      "starCount": 3050,
+      "starCount": 3063,
       "createdAt": "2026-11-13T12:45:59.000Z",
       "lastActivityAt": "2026-12-09T17:09:14.000Z"
     },
@@ -326,30 +326,9 @@
         "llm",
         "procedural-modeling"
       ],
-      "starCount": 2683,
+      "starCount": 2720,
       "createdAt": "2026-11-03T08:23:03.000Z",
-      "lastActivityAt": "2026-12-09T19:50:53.000Z"
-    },
-    {
-      "id": "github:voyager-so/vork",
-      "source": "github",
-      "kind": "repository",
-      "name": "vork",
-      "owner": "voyager-so",
-      "url": "https://github.com/voyager-so/vork",
-      "description": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
-      "language": "Rust",
-      "license": "Other",
-      "topics": [
-        "3d",
-        "3d-graphics",
-        "3d-rendering",
-        "agent-skills",
-        "ai-agents"
-      ],
-      "starCount": 2671,
-      "createdAt": "2026-11-05T22:37:07.000Z",
-      "lastActivityAt": "2026-12-10T07:08:48.000Z"
+      "lastActivityAt": "2026-12-16T15:01:03.000Z"
     },
     {
       "id": "github:andrew-babo/muse4ai",
@@ -368,9 +347,50 @@
         "ai-workforce",
         "automation"
       ],
-      "starCount": 2654,
+      "starCount": 2702,
       "createdAt": "2026-11-03T17:45:18.000Z",
       "lastActivityAt": "2026-12-15T15:47:29.000Z"
+    },
+    {
+      "id": "github:voyager-so/vork",
+      "source": "github",
+      "kind": "repository",
+      "name": "vork",
+      "owner": "voyager-so",
+      "url": "https://github.com/voyager-so/vork",
+      "description": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
+      "language": "Rust",
+      "license": "Other",
+      "topics": [
+        "3d",
+        "3d-graphics",
+        "3d-rendering",
+        "agent-skills",
+        "ai-agents"
+      ],
+      "starCount": 2682,
+      "createdAt": "2026-11-05T22:37:07.000Z",
+      "lastActivityAt": "2026-12-10T07:08:48.000Z"
+    },
+    {
+      "id": "github:fengyiqicoder/awesome-fable-5.2",
+      "source": "github",
+      "kind": "repository",
+      "name": "awesome-fable-5.2",
+      "owner": "fengyiqicoder",
+      "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
+      "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF preview and creator credit. Updated daily.",
+      "license": "Creative Commons Zero v1.0 Universal",
+      "topics": [
+        "ai-games",
+        "ai-generated",
+        "anthropic",
+        "awesome",
+        "awesome-list"
+      ],
+      "starCount": 2609,
+      "createdAt": "2026-11-10T13:56:30.000Z",
+      "lastActivityAt": "2026-12-12T01:42:37.000Z"
     },
     {
       "id": "github:JosssphZhou/poki",
@@ -389,29 +409,30 @@
         "claude-code",
         "computer-use"
       ],
-      "starCount": 2597,
+      "starCount": 2605,
       "createdAt": "2026-11-05T15:04:31.000Z",
       "lastActivityAt": "2026-12-15T17:23:07.000Z"
     },
     {
-      "id": "github:fengyiqicoder/awesome-fable-5.2",
+      "id": "github:PopostAI/popost",
       "source": "github",
       "kind": "repository",
-      "name": "awesome-fable-5.2",
-      "owner": "fengyiqicoder",
-      "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
-      "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF preview and creator credit. Updated daily.",
-      "license": "Creative Commons Zero v1.0 Universal",
+      "name": "popost",
+      "owner": "PopostAI",
+      "url": "https://github.com/PopostAI/popost",
+      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude…",
+      "language": "HTML",
+      "license": "Other",
       "topics": [
-        "ai-games",
-        "ai-generated",
-        "anthropic",
-        "awesome",
-        "awesome-list"
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "carousel-generator",
+        "claude-code"
       ],
-      "starCount": 2593,
-      "createdAt": "2026-11-10T13:56:30.000Z",
-      "lastActivityAt": "2026-12-12T01:42:37.000Z"
+      "starCount": 2539,
+      "createdAt": "2026-11-19T07:20:33.000Z",
+      "lastActivityAt": "2026-12-16T07:39:12.000Z"
     },
     {
       "id": "github:agentes-chat/agentes-chat",
@@ -430,9 +451,9 @@
         "chat",
         "claude"
       ],
-      "starCount": 2339,
+      "starCount": 2341,
       "createdAt": "2026-11-09T00:50:28.000Z",
-      "lastActivityAt": "2026-12-16T03:15:30.000Z"
+      "lastActivityAt": "2026-12-16T18:25:19.000Z"
     },
     {
       "id": "github:kubai087/kubai-icons",
@@ -451,9 +472,9 @@
         "animation",
         "claude"
       ],
-      "starCount": 2064,
+      "starCount": 2111,
       "createdAt": "2026-11-03T09:52:39.000Z",
-      "lastActivityAt": "2026-12-15T11:47:44.000Z"
+      "lastActivityAt": "2026-12-16T18:30:24.000Z"
     },
     {
       "id": "github:erkamyaman/sleepytoken",
@@ -472,9 +493,9 @@
         "claude-code",
         "cli"
       ],
-      "starCount": 1857,
+      "starCount": 1989,
       "createdAt": "2026-12-08T11:07:44.000Z",
-      "lastActivityAt": "2026-12-14T20:46:12.000Z"
+      "lastActivityAt": "2026-12-16T15:48:56.000Z"
     },
     {
       "id": "github:openartifactsai/open-artifacts",
@@ -493,30 +514,9 @@
         "claude-artifacts",
         "claude-code"
       ],
-      "starCount": 1644,
+      "starCount": 1656,
       "createdAt": "2026-11-17T02:25:25.000Z",
-      "lastActivityAt": "2026-12-16T01:12:54.000Z"
-    },
-    {
-      "id": "github:EL4CTEO/rust-blender-mcp",
-      "source": "github",
-      "kind": "repository",
-      "name": "rust-blender-mcp",
-      "owner": "EL4CTEO",
-      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-      "description": "Blender MCP, in Rust. 20x faster tool calls.",
-      "language": "Rust",
-      "license": "Apache License 2.0",
-      "topics": [
-        "3d",
-        "3d-modeling",
-        "ai-agents",
-        "blender",
-        "blender-addon"
-      ],
-      "starCount": 1520,
-      "createdAt": "2026-12-03T19:33:16.000Z",
-      "lastActivityAt": "2026-12-14T14:24:39.000Z"
+      "lastActivityAt": "2026-12-16T16:38:25.000Z"
     },
     {
       "id": "hf-model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -527,8 +527,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "pipelineTag": "image-text-to-text",
       "libraryName": "transformers",
-      "likeCount": 2897,
-      "downloads": 22018,
+      "likeCount": 3163,
+      "downloads": 44508,
       "createdAt": "2026-12-12T15:40:56.000Z",
       "installCommand": "huggingface-cli download deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
@@ -541,8 +541,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "pipelineTag": "image-text-to-text",
       "libraryName": "transformers",
-      "likeCount": 9961,
-      "downloads": 331870,
+      "likeCount": 10104,
+      "downloads": 355962,
       "createdAt": "2026-12-03T02:45:46.000Z",
       "installCommand": "huggingface-cli download Qwen/Qwen4-35B-A3B"
     },
@@ -555,8 +555,8 @@
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "pipelineTag": "image-text-to-text",
       "libraryName": "gguf",
-      "likeCount": 3857,
-      "downloads": 12116254,
+      "likeCount": 3971,
+      "downloads": 13017502,
       "createdAt": "2026-12-04T06:23:33.000Z",
       "installCommand": "huggingface-cli download AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
@@ -569,8 +569,8 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "pipelineTag": "image-to-image",
       "libraryName": "diffusers",
-      "likeCount": 1224,
-      "downloads": 7989,
+      "likeCount": 1273,
+      "downloads": 8624,
       "createdAt": "2026-12-01T19:10:20.000Z",
       "installCommand": "huggingface-cli download ideogram-ai/Ideogram-4.6-dev"
     },
@@ -583,23 +583,10 @@
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "pipelineTag": "image-text-to-text",
       "libraryName": "gguf",
-      "likeCount": 2288,
-      "downloads": 4766974,
+      "likeCount": 2328,
+      "downloads": 5044120,
       "createdAt": "2026-12-05T18:27:15.000Z",
       "installCommand": "huggingface-cli download ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
-    },
-    {
-      "id": "hf-model:unsloth/Qwen4-35B-A3B-GGUF",
-      "source": "huggingface",
-      "kind": "model",
-      "name": "Qwen4-35B-A3B-GGUF",
-      "owner": "unsloth",
-      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "pipelineTag": "image-text-to-text",
-      "likeCount": 4048,
-      "downloads": 31858394,
-      "createdAt": "2026-12-03T04:11:31.000Z",
-      "installCommand": "huggingface-cli download unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
       "id": "hf-model:ACE-Music/ACE-Music-V1-Flash",
@@ -610,24 +597,23 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "pipelineTag": "text-to-audio",
       "libraryName": "ace-music",
-      "likeCount": 889,
-      "downloads": 6745,
+      "likeCount": 940,
+      "downloads": 7849,
       "createdAt": "2026-12-11T04:24:00.000Z",
       "installCommand": "huggingface-cli download ACE-Music/ACE-Music-V1-Flash"
     },
     {
-      "id": "hf-model:Nanbeige/Nanbeige4.3-3B",
+      "id": "hf-model:unsloth/Qwen4-35B-A3B-GGUF",
       "source": "huggingface",
       "kind": "model",
-      "name": "Nanbeige4.3-3B",
-      "owner": "Nanbeige",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "pipelineTag": "text-generation",
-      "libraryName": "transformers",
-      "likeCount": 1604,
-      "downloads": 14787,
-      "createdAt": "2026-12-08T01:40:01.000Z",
-      "installCommand": "huggingface-cli download Nanbeige/Nanbeige4.3-3B"
+      "name": "Qwen4-35B-A3B-GGUF",
+      "owner": "unsloth",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "pipelineTag": "image-text-to-text",
+      "likeCount": 4092,
+      "downloads": 33426285,
+      "createdAt": "2026-12-03T04:11:31.000Z",
+      "installCommand": "huggingface-cli download unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
       "id": "hf-model:ideogram-ai/Ideogram-4.6-dev-Comfy",
@@ -638,8 +624,8 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
       "pipelineTag": "image-to-image",
       "libraryName": "diffusion-single-file",
-      "likeCount": 1053,
-      "downloads": 384341,
+      "likeCount": 1096,
+      "downloads": 409761,
       "createdAt": "2026-12-07T17:02:52.000Z",
       "installCommand": "huggingface-cli download ideogram-ai/Ideogram-4.6-dev-Comfy"
     },
@@ -652,10 +638,24 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "pipelineTag": "image-text-to-text",
       "libraryName": "transformers",
-      "likeCount": 582,
-      "downloads": 4050,
+      "likeCount": 599,
+      "downloads": 4901,
       "createdAt": "2026-12-07T18:55:29.000Z",
       "installCommand": "huggingface-cli download ukisai/Swift-Qwen4-35B-A3B"
+    },
+    {
+      "id": "hf-model:Nanbeige/Nanbeige4.3-3B",
+      "source": "huggingface",
+      "kind": "model",
+      "name": "Nanbeige4.3-3B",
+      "owner": "Nanbeige",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "pipelineTag": "text-generation",
+      "libraryName": "transformers",
+      "likeCount": 1626,
+      "downloads": 16770,
+      "createdAt": "2026-12-08T01:40:01.000Z",
+      "installCommand": "huggingface-cli download Nanbeige/Nanbeige4.3-3B"
     },
     {
       "id": "hf-model:SteelmanLabs/Dexter-1-0.8B",
@@ -665,8 +665,8 @@
       "owner": "SteelmanLabs",
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "pipelineTag": "robotics",
-      "likeCount": 506,
-      "downloads": 1572,
+      "likeCount": 541,
+      "downloads": 2962,
       "createdAt": "2026-12-10T13:37:26.000Z",
       "installCommand": "huggingface-cli download SteelmanLabs/Dexter-1-0.8B"
     },
@@ -679,8 +679,8 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "pipelineTag": "image-text-to-text",
       "libraryName": "transformers",
-      "likeCount": 457,
-      "downloads": 5783,
+      "likeCount": 473,
+      "downloads": 7124,
       "createdAt": "2026-12-09T21:59:57.000Z",
       "installCommand": "huggingface-cli download thinkingmachines/Inkling-2-Mini-Base"
     },
@@ -693,38 +693,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "pipelineTag": "image-to-video",
       "libraryName": "diffusion-single-file",
-      "likeCount": 15817,
-      "downloads": 3297334,
+      "likeCount": 15903,
+      "downloads": 3327061,
       "createdAt": "2026-07-23T07:55:24.000Z",
       "installCommand": "huggingface-cli download Lightricks/LTX-2.5"
-    },
-    {
-      "id": "hf-model:CohereLabs/cohere-transcribe-2.0",
-      "source": "huggingface",
-      "kind": "model",
-      "name": "cohere-transcribe-2.0",
-      "owner": "CohereLabs",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "pipelineTag": "automatic-speech-recognition",
-      "libraryName": "transformers",
-      "likeCount": 1103,
-      "downloads": 33259,
-      "createdAt": "2026-12-04T16:26:20.000Z",
-      "installCommand": "huggingface-cli download CohereLabs/cohere-transcribe-2.0"
-    },
-    {
-      "id": "hf-model:google/magenta-realtime-3",
-      "source": "huggingface",
-      "kind": "model",
-      "name": "magenta-realtime-3",
-      "owner": "google",
-      "url": "https://huggingface.co/google/magenta-realtime-3",
-      "pipelineTag": "audio-to-audio",
-      "libraryName": "magenta-realtime-3",
-      "likeCount": 597,
-      "downloads": 19452,
-      "createdAt": "2026-12-07T16:20:48.000Z",
-      "installCommand": "huggingface-cli download google/magenta-realtime-3"
     },
     {
       "id": "hf-model:Cloudflare/clef-2",
@@ -735,8 +707,8 @@
       "url": "https://huggingface.co/Cloudflare/clef-2",
       "pipelineTag": "image-text-to-text",
       "libraryName": "transformers",
-      "likeCount": 413,
-      "downloads": 2170,
+      "likeCount": 439,
+      "downloads": 2855,
       "createdAt": "2026-12-08T22:06:42.000Z",
       "installCommand": "huggingface-cli download Cloudflare/clef-2"
     },
@@ -749,8 +721,8 @@
       "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
       "pipelineTag": "text-generation",
       "libraryName": "transformers",
-      "likeCount": 552,
-      "downloads": 5710,
+      "likeCount": 569,
+      "downloads": 6670,
       "createdAt": "2026-07-17T13:46:01.000Z",
       "installCommand": "huggingface-cli download BILGEM-AI/Bilge-9B-base"
     },
@@ -763,10 +735,37 @@
       "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "pipelineTag": "image-text-to-text",
       "libraryName": "gguf",
-      "likeCount": 1319,
-      "downloads": 6740275,
+      "likeCount": 1376,
+      "downloads": 7272867,
       "createdAt": "2026-12-04T14:01:48.000Z",
       "installCommand": "huggingface-cli download SC117/Qwen4-35B-A3B-abliterated-UD-GGUF"
+    },
+    {
+      "id": "hf-model:unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+      "source": "huggingface",
+      "kind": "model",
+      "name": "DeepSeek-V4.1-Flash-1214-GGUF",
+      "owner": "unsloth",
+      "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+      "pipelineTag": "image-text-to-text",
+      "likeCount": 308,
+      "downloads": 550650,
+      "createdAt": "2026-12-14T13:00:05.000Z",
+      "installCommand": "huggingface-cli download unsloth/DeepSeek-V4.1-Flash-1214-GGUF"
+    },
+    {
+      "id": "hf-model:CohereLabs/cohere-transcribe-2.0",
+      "source": "huggingface",
+      "kind": "model",
+      "name": "cohere-transcribe-2.0",
+      "owner": "CohereLabs",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "pipelineTag": "automatic-speech-recognition",
+      "libraryName": "transformers",
+      "likeCount": 1123,
+      "downloads": 36710,
+      "createdAt": "2026-12-04T16:26:20.000Z",
+      "installCommand": "huggingface-cli download CohereLabs/cohere-transcribe-2.0"
     },
     {
       "id": "hf-space:harness-hub/harness-leaderboard",
@@ -778,7 +777,7 @@
       "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
       "description": "Which coding-agent harness should you use for your model?",
       "sdk": "docker",
-      "likeCount": 837,
+      "likeCount": 855,
       "createdAt": "2026-10-15T06:00:13.000Z"
     },
     {
@@ -791,7 +790,7 @@
       "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
       "description": "Head swap with the BFS LoRA on Qwen-Image-2.1 (+turbo)",
       "sdk": "gradio",
-      "likeCount": 1368,
+      "likeCount": 1370,
       "createdAt": "2026-09-27T18:26:19.000Z"
     },
     {
@@ -804,7 +803,7 @@
       "url": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6",
       "description": "Ideogram 4.6 text-to-image and iterative editing",
       "sdk": "gradio",
-      "likeCount": 88,
+      "likeCount": 97,
       "createdAt": "2026-12-07T18:46:00.000Z"
     },
     {
@@ -817,20 +816,8 @@
       "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
       "description": "Text-to-image and multi-image editing in 6 steps",
       "sdk": "gradio",
-      "likeCount": 647,
+      "likeCount": 658,
       "createdAt": "2026-11-09T13:26:35.000Z"
-    },
-    {
-      "id": "hf-space:baidu/Unlimited-SVG",
-      "source": "huggingface",
-      "kind": "space",
-      "name": "Unlimited-SVG",
-      "owner": "baidu",
-      "displayName": "Unlimited SVG",
-      "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
-      "sdk": "gradio",
-      "likeCount": 332,
-      "createdAt": "2026-11-30T12:44:51.000Z"
     },
     {
       "id": "hf-space:ACE-Music/ACE-Music-V1-Flash",
@@ -842,21 +829,8 @@
       "url": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash",
       "description": "Full songs from a description and lyrics, streamed live",
       "sdk": "gradio",
-      "likeCount": 66,
+      "likeCount": 72,
       "createdAt": "2026-12-09T08:54:07.000Z"
-    },
-    {
-      "id": "hf-space:CohereLabs/cohere-transcribe-2.0",
-      "source": "huggingface",
-      "kind": "space",
-      "name": "cohere-transcribe-2.0",
-      "owner": "CohereLabs",
-      "displayName": "Cohere Transcribe 2.0",
-      "url": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0",
-      "description": "Speech recognition in 14 languages with Transcribe 2.",
-      "sdk": "gradio",
-      "likeCount": 169,
-      "createdAt": "2026-12-03T15:54:58.000Z"
     },
     {
       "id": "hf-space:ukisai/swift-qwen4-35b-countdown",
@@ -867,21 +841,20 @@
       "displayName": "Swift Qwen 4 35B Release",
       "url": "https://huggingface.co/spaces/ukisai/swift-qwen4-35b-countdown",
       "sdk": "static",
-      "likeCount": 55,
+      "likeCount": 54,
       "createdAt": "2026-12-10T17:44:57.000Z"
     },
     {
-      "id": "hf-space:kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+      "id": "hf-space:baidu/Unlimited-SVG",
       "source": "huggingface",
       "kind": "space",
-      "name": "Kandinsky-ImageSR-2.0-Demo",
-      "owner": "kandinskylab",
-      "displayName": "Kandinsky ImageSR 2.0",
-      "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
-      "description": "One-step image enhancement and super-resolution",
+      "name": "Unlimited-SVG",
+      "owner": "baidu",
+      "displayName": "Unlimited SVG",
+      "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
       "sdk": "gradio",
-      "likeCount": 461,
-      "createdAt": "2026-11-25T12:32:06.000Z"
+      "likeCount": 335,
+      "createdAt": "2026-11-30T12:44:51.000Z"
     },
     {
       "id": "hf-space:Lakonik/pi-H3",
@@ -893,8 +866,86 @@
       "url": "https://huggingface.co/spaces/Lakonik/pi-H3",
       "description": "MiniMax H3 video in 2–4 steps without a VAE decoder",
       "sdk": "gradio",
-      "likeCount": 503,
+      "likeCount": 516,
       "createdAt": "2026-11-09T04:59:51.000Z"
+    },
+    {
+      "id": "hf-space:pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle",
+      "source": "huggingface",
+      "kind": "space",
+      "name": "wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle",
+      "owner": "pingolito8",
+      "displayName": "Wan2.2 14B Cum explosion lora",
+      "url": "https://huggingface.co/spaces/pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle",
+      "description": "generate a video from an image with a text prompt with text",
+      "sdk": "gradio",
+      "likeCount": 69,
+      "createdAt": "2026-12-08T23:32:32.000Z"
+    },
+    {
+      "id": "hf-space:CohereLabs/cohere-transcribe-2.0",
+      "source": "huggingface",
+      "kind": "space",
+      "name": "cohere-transcribe-2.0",
+      "owner": "CohereLabs",
+      "displayName": "Cohere Transcribe 2.0",
+      "url": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0",
+      "description": "Speech recognition in 14 languages with Transcribe 2.",
+      "sdk": "gradio",
+      "likeCount": 174,
+      "createdAt": "2026-12-03T15:54:58.000Z"
+    },
+    {
+      "id": "hf-space:kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+      "source": "huggingface",
+      "kind": "space",
+      "name": "Kandinsky-ImageSR-2.0-Demo",
+      "owner": "kandinskylab",
+      "displayName": "Kandinsky ImageSR 2.0",
+      "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+      "description": "One-step image enhancement and super-resolution",
+      "sdk": "gradio",
+      "likeCount": 467,
+      "createdAt": "2026-11-25T12:32:06.000Z"
+    },
+    {
+      "id": "hf-space:Daankular/qwen-image-2.1-uncensored-aio-loras",
+      "source": "huggingface",
+      "kind": "space",
+      "name": "qwen-image-2.1-uncensored-aio-loras",
+      "owner": "Daankular",
+      "displayName": "Qwen Image 2.1 Uncensored All-In-One LoRA Studio",
+      "url": "https://huggingface.co/spaces/Daankular/qwen-image-2.1-uncensored-aio-loras",
+      "description": "Uncensored Qwen 2.1 with All-In-One LoRAs",
+      "sdk": "gradio",
+      "likeCount": 343,
+      "createdAt": "2026-10-01T16:24:30.000Z"
+    },
+    {
+      "id": "hf-space:zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+      "source": "huggingface",
+      "kind": "space",
+      "name": "wan2-2-fp8da-aoti-faster",
+      "owner": "zerogpu-aoti",
+      "displayName": "Wan2.2 14B Fast",
+      "url": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+      "description": "generate a video from an image with a text prompt",
+      "sdk": "gradio",
+      "likeCount": 4018,
+      "createdAt": "2025-07-30T19:03:28.000Z"
+    },
+    {
+      "id": "hf-space:facebook/grog3d",
+      "source": "huggingface",
+      "kind": "space",
+      "name": "grog3d",
+      "owner": "facebook",
+      "displayName": "Grog3D",
+      "url": "https://huggingface.co/spaces/facebook/grog3d",
+      "description": "Complete 3D scenes from one or a few unposed images",
+      "sdk": "gradio",
+      "likeCount": 44,
+      "createdAt": "2026-11-26T02:20:12.000Z"
     },
     {
       "id": "hf-space:webml-community/Qwen4-WebGPU",
@@ -910,69 +961,30 @@
       "createdAt": "2026-12-04T04:51:38.000Z"
     },
     {
-      "id": "hf-space:pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle",
+      "id": "hf-space:devSuman/sumanonline-qwen-image-2.1-uncensored",
       "source": "huggingface",
       "kind": "space",
-      "name": "wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle",
-      "owner": "pingolito8",
-      "displayName": "Wan2.2 14B Cum explosion lora",
-      "url": "https://huggingface.co/spaces/pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle",
-      "description": "generate a video from an image with a text prompt with text",
-      "sdk": "gradio",
-      "likeCount": 57,
-      "createdAt": "2026-12-08T23:32:32.000Z"
-    },
-    {
-      "id": "hf-space:Daankular/qwen-image-2.1-uncensored-aio-loras",
-      "source": "huggingface",
-      "kind": "space",
-      "name": "qwen-image-2.1-uncensored-aio-loras",
-      "owner": "Daankular",
+      "name": "sumanonline-qwen-image-2.1-uncensored",
+      "owner": "devSuman",
       "displayName": "Qwen Image 2.1 Uncensored All-In-One LoRA Studio",
-      "url": "https://huggingface.co/spaces/Daankular/qwen-image-2.1-uncensored-aio-loras",
+      "url": "https://huggingface.co/spaces/devSuman/sumanonline-qwen-image-2.1-uncensored",
       "description": "Uncensored Qwen 2.1 with All-In-One LoRAs",
       "sdk": "gradio",
-      "likeCount": 329,
-      "createdAt": "2026-10-01T16:24:30.000Z"
+      "likeCount": 79,
+      "createdAt": "2026-11-25T06:05:08.000Z"
     },
     {
-      "id": "hf-space:zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+      "id": "hf-space:cereeenn120/MiniMax-H3-Turbo-Lora-Unrestricted-REF2VA",
       "source": "huggingface",
       "kind": "space",
-      "name": "wan2-2-fp8da-aoti-faster",
-      "owner": "zerogpu-aoti",
-      "displayName": "Wan2.2 14B Fast",
-      "url": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster",
-      "description": "generate a video from an image with a text prompt",
+      "name": "MiniMax-H3-Turbo-Lora-Unrestricted-REF2VA",
+      "owner": "cereeenn120",
+      "displayName": "MiniMax H3 Ref2VA Studio Unrestricted",
+      "url": "https://huggingface.co/spaces/cereeenn120/MiniMax-H3-Turbo-Lora-Unrestricted-REF2VA",
+      "description": "MiniMax H3 video with image references and audio",
       "sdk": "gradio",
-      "likeCount": 4005,
-      "createdAt": "2025-07-30T19:03:28.000Z"
-    },
-    {
-      "id": "hf-space:rjwittams/earshot",
-      "source": "huggingface",
-      "kind": "space",
-      "name": "earshot",
-      "owner": "rjwittams",
-      "displayName": "Earshot",
-      "url": "https://huggingface.co/spaces/rjwittams/earshot",
-      "description": "Speech to text on your device, on its GPU",
-      "sdk": "static",
-      "likeCount": 81,
-      "createdAt": "2026-12-08T16:34:23.000Z"
-    },
-    {
-      "id": "hf-space:facebook/grog3d",
-      "source": "huggingface",
-      "kind": "space",
-      "name": "grog3d",
-      "owner": "facebook",
-      "displayName": "Grog3D",
-      "url": "https://huggingface.co/spaces/facebook/grog3d",
-      "description": "Complete 3D scenes from one or a few unposed images",
-      "sdk": "gradio",
-      "likeCount": 37,
-      "createdAt": "2026-11-26T02:20:12.000Z"
+      "likeCount": 139,
+      "createdAt": "2026-10-19T05:30:23.000Z"
     },
     {
       "id": "hf-space:selfit-camera/Omni-Image-Editor",
@@ -984,21 +996,8 @@
       "url": "https://huggingface.co/spaces/selfit-camera/Omni-Image-Editor",
       "description": "Image edit, text to image, image upscale, remove watermark",
       "sdk": "gradio",
-      "likeCount": 3055,
+      "likeCount": 3057,
       "createdAt": "2025-12-13T03:04:18.000Z"
-    },
-    {
-      "id": "hf-space:Daankular/H3EROS",
-      "source": "huggingface",
-      "kind": "space",
-      "name": "H3EROS",
-      "owner": "Daankular",
-      "displayName": "H3EROS",
-      "url": "https://huggingface.co/spaces/Daankular/H3EROS",
-      "description": "Video generation with a synchronized soundtrack",
-      "sdk": "gradio",
-      "likeCount": 162,
-      "createdAt": "2026-09-24T19:00:12.000Z"
     }
   ]
 }
