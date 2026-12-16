@@ -1,6 +1,49 @@
 {
-  "generatedAt": "2026-12-16T14:38:51.348Z",
+  "generatedAt": "2026-12-16T16:41:05.701Z",
   "stories": [
+    {
+      "id": "6beb5113-7fa4-48d7-8e0d-ff7b23b887ba",
+      "title": "Four US states sue AI giants in a bid to halt development, saying they're \"playing Russian roulette\" with our lives",
+      "summary": "The attorneys general of four US states filed a complaint Wednesday seeking to halt development at major AI companies, alleging the firms are \"playing Russian roulette\" with people's lives. \"These executives have the ability to act responsibly, yet they consistently choose not to,\" the complaint says, per Gizmodo.",
+      "importanceScore": 0.8,
+      "relevanceScore": 0.95,
+      "firstSeenAt": "2026-12-16T16:40:50.645Z",
+      "lastMeaningfulUpdateAt": "2026-12-16T16:40:50.645Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "AI Giants Are ‘Playing Russian Roulette’ With Our Lives, States Allege in Bid to Halt Development",
+          "url": "https://gizmodo.com/ai-giants-are-playing-russian-roulette-with-our-lives-states-allege-in-bid-to-halt-development-2000853331",
+          "publishedAt": "2026-12-16T16:05:41.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "regulation",
+        "safety"
+      ]
+    },
+    {
+      "id": "4187661a-abc4-4b0b-bcbb-592a04d92dbd",
+      "title": "Google DeepMind introduces Gemini Titanium for frontier cyber defense",
+      "summary": "Google DeepMind published \"Advancing frontier cyber defense with Gemini Titanium,\" presenting Gemini Titanium as its push on AI-driven cyber defense. The feed carried only the title, so details on the model's capabilities, access, and safeguards aren't available yet.",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-16T16:40:53.208Z",
+      "lastMeaningfulUpdateAt": "2026-12-16T16:40:53.208Z",
+      "sources": [
+        {
+          "providerName": "Google DeepMind",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "publishedAt": "2026-12-16T16:00:35.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
     {
       "id": "b631be5d-a50a-4f2b-839b-22b8be620ee2",
       "title": "Gemini's Mac computer-use agent, which acts in files and apps, is now free",
@@ -627,6 +670,27 @@
       ],
       "tags": [
         "enterprise-adoption"
+      ]
+    },
+    {
+      "id": "f544f1ff-fe42-43c7-baa8-d82573b0222c",
+      "title": "Hugging Face releases tokenizers v1.0.0, billed as faster, correct, and everywhere",
+      "summary": "Hugging Face's tokenizers library has reached v1.0.0, pitched on the Hugging Face blog as \"Faster. Correct. Everywhere.\" The feed carried only the title, so details on performance gains and breaking changes aren't available yet.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-12-16T16:40:55.716Z",
+      "lastMeaningfulUpdateAt": "2026-12-16T16:40:55.716Z",
+      "sources": [
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "open-source"
       ]
     },
     {
@@ -2453,101 +2517,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "0c8778fa-34bb-478d-b749-29df4dc9d41c",
-      "title": "Congress's shutdown-averting bill lets Trump nominate a pro-AI head of the U.S. Copyright Office",
-      "summary": "The bill Congress passed to avert a government shutdown gives President Trump the authority to nominate the head of the U.S. Copyright Office, opening the door to a pro-AI copyright chief, Gizmodo reports.",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-12-12T03:37:32.874Z",
-      "lastMeaningfulUpdateAt": "2026-12-12T03:37:32.874Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Congress Votes to Let Trump Try to Trample the U.S. Copyright Office",
-          "url": "https://gizmodo.com/congress-votes-to-let-trump-try-to-trample-the-u-s-copyright-office-2000852049",
-          "publishedAt": "2026-12-12T02:59:21.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "regulation"
-      ]
-    },
-    {
-      "id": "24b88887-7a77-4118-9618-03fd08ebf5e3",
-      "title": "Phonon open-sources three tiny text-to-speech models, 12 MB to 22 MB, after expanding to 15 languages",
-      "summary": "Phonon has open-sourced three compact text-to-speech models that range from 12 MB to 22 MB. The release follows an update that expanded the Phonon TTS model to 15 languages. Both announcements came through the Hugging Face blog.",
-      "importanceScore": 0.25,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-12-11T15:44:02.943Z",
-      "lastMeaningfulUpdateAt": "2026-12-15T16:24:42.408Z",
-      "sources": [
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "Phonon TTS now speaks 15 languages",
-          "url": "https://huggingface.co/blog/phonon-15-languages",
-          "publishedAt": "2026-12-10T00:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-          "url": "https://huggingface.co/blog/phonon-small",
-          "publishedAt": "2026-12-15T00:00:00.000Z",
-          "contribution": "meaningful-update"
-        }
-      ],
-      "tags": [
-        "model-release",
-        "open-source"
-      ]
-    },
-    {
-      "id": "6feaf3b0-4f4c-4b40-87c5-f67bf26354b4",
-      "title": "Google unveils \"Minis,\" its answer to Meta's Muse, OpenAI's Dots, and xAI's Grok Bot",
-      "summary": "Google unveiled Minis, its response to rival personal agents Meta's Muse, OpenAI's Dots, and xAI's Grok Bot.\n\n- Google also upgraded its Gemini agent and made it available to businesses worldwide\n- Gemini Agent is free, runs in one continuous thread, and proactively nudges users before they ask; Wired frames it as the end of the traditional chatbot era",
-      "importanceScore": 0.62,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-11T17:28:37.181Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T17:28:37.181Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Google Unveils ‘Minis,’ Its Response to Muse, Dots, and Grok Bot",
-          "url": "https://gizmodo.com/google-unveils-minis-its-response-to-muse-dots-and-grok-bot-2000850998",
-          "publishedAt": "2026-12-09T22:43:14.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Wired AI",
-          "title": "Google Takes on Meta’s Muse With Gemini Agent",
-          "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-          "publishedAt": "2026-12-14T17:01:57.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
-          "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
-          "publishedAt": "2026-12-14T18:52:47.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Google’s New Gemini Agent Turns Its Suite of Apps Into ‘One Continuous Conversation’",
-          "url": "https://gizmodo.com/googles-new-gemini-agent-turns-its-suite-of-apps-into-one-continuous-conversation-2000852562",
-          "publishedAt": "2026-12-14T21:53:05.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch",
-        "enterprise-adoption"
-      ]
     }
   ],
-  "totalCount": 144,
+  "totalCount": 148,
   "hasMore": true
 }
