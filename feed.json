@@ -1,6 +1,41 @@
 {
-  "generatedAt": "2026-12-16T02:32:36.253Z",
+  "generatedAt": "2026-12-16T04:33:41.602Z",
   "stories": [
+    {
+      "id": "b631be5d-a50a-4f2b-839b-22b8be620ee2",
+      "title": "Gemini's Mac computer-use agent, which acts in files and apps, is now free",
+      "summary": "Google's Gemini can now operate a Mac on a user's behalf, and the feature no longer requires a paid plan.\n\n- Users give Gemini commands, and it carries them out by working through their files and apps, which brings Gemini's computer-use agent to Apple's desktop\n- New: Computer Use in the Gemini Mac app no longer requires a paid subscription, so free users can now hand it repetitive tasks (Engadget)",
+      "importanceScore": 0.62,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-11-20T06:41:16.140Z",
+      "lastMeaningfulUpdateAt": "2026-12-16T04:33:33.070Z",
+      "sources": [
+        {
+          "providerName": "Mashable AI",
+          "title": "You Can Finally Use Google Gemini To Control Your MacBook",
+          "url": "https://in.mashable.com/tech/116374/you-can-finally-use-google-gemini-to-control-your-macbook",
+          "publishedAt": "2026-11-19T23:07:46.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "Google boosts Gemini's ability to do 'repetitive tasks' on its Mac app",
+          "url": "https://www.engadget.com/2322728/google-boosts-geminis-ability-to-do-repetitive-tasks-on-its-mac-app/",
+          "publishedAt": "2026-11-20T12:36:11.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
+          "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+          "publishedAt": "2026-12-16T03:15:56.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "product-launch"
+      ]
+    },
     {
       "id": "ed0b89f8-88fe-4ddc-a18d-3b3deb101744",
       "title": "The New York Times signs a multiyear AI content deal with Google",
@@ -1134,6 +1169,13 @@
           "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
           "publishedAt": "2026-12-14T11:00:00.000Z",
           "contribution": "background"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Jensen Huang’s Reported Affair Tally Does Not Technically Budge Despite New Infidelity Report",
+          "url": "https://gizmodo.com/jensen-huangs-reported-affair-tally-does-not-technically-budge-despite-new-infidelity-report-2000853180",
+          "publishedAt": "2026-12-16T03:02:27.000Z",
+          "contribution": "supporting"
         }
       ],
       "tags": [
@@ -2518,29 +2560,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "b9ebdaa6-e41b-41d7-85b2-6a63a682da31",
-      "title": "Apple brings Siri AI to the HomePod mini 2",
-      "summary": "Apple's HomePod Software 27.3 update brings its revamped Siri AI assistant to the HomePod mini 2.",
-      "importanceScore": 0.25,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-15T04:17:48.821Z",
-      "lastMeaningfulUpdateAt": "2026-12-15T04:17:48.821Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "Apple's Siri AI is now on HomePod mini 2",
-          "url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
-          "publishedAt": "2026-12-15T03:53:29.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
     }
   ],
-  "totalCount": 134,
+  "totalCount": 135,
   "hasMore": true
 }
