@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:04:17.819Z",
+  "generatedAt": "2026-12-17T23:05:52.118Z",
   "stories": [
     {
       "id": "5508024d-5b35-4dcb-a8f1-bb0063babac9",
@@ -128,6 +128,13 @@
           "url": "https://gizmodo.com/howard-lutnick-says-suspected-chinese-spy-alice-huang-will-be-indicted-very-very-soon-2000853843",
           "publishedAt": "2026-12-17T16:34:14.000Z",
           "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Howard Lutnick Is the Most Blameless Man in Washington, According to Howard Lutnick",
+          "url": "https://gizmodo.com/howard-lutnick-is-the-most-blameless-man-in-washington-according-to-howard-lutnick-2000853974",
+          "publishedAt": "2026-12-17T22:00:06.000Z",
+          "contribution": "supporting"
         }
       ],
       "tags": [
@@ -1341,6 +1348,13 @@
           "url": "https://www.anthropic.com/conjectures",
           "publishedAt": "2026-12-17T00:00:00.000Z",
           "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Anthropic Is Betting $100 Million That AI Can Rewrite the Rules of Biology",
+          "url": "https://gizmodo.com/anthropic-is-betting-100-million-that-ai-can-rewrite-the-rules-of-biology-2000853869",
+          "publishedAt": "2026-12-17T21:50:20.000Z",
+          "contribution": "supporting"
         }
       ],
       "tags": [
@@ -1657,6 +1671,27 @@
       ],
       "tags": [
         "model-release"
+      ]
+    },
+    {
+      "id": "c17e715f-f280-4fc5-b04e-336bf0aa5cea",
+      "title": "MCP's official Swift SDK hits 1.0 and Tier 1 status, now co-maintained with Apple",
+      "summary": "The official Swift SDK for the Model Context Protocol reached version 1.0 and Tier 1 status, joining the TypeScript, Python, C#, Go, Rust, and Ruby SDKs.\n\n- Apple engineers joined as maintainers in October and wrote most of the 1.0 release, building on a community project started in February 2025\n- Fully supports the 2026-07-28 spec, including the stateless lifecycle, multi round-trip requests, and the Tasks, Skills, Server Cards, and MCP Apps extensions\n- Tier 1 means a 100% conformance-test pass rate, day-one support for new spec versions, and critical bugs fixed within a week\n- Runs on Linux and every Apple platform; Windows isn't supported yet, and the Events extension is next",
+      "importanceScore": 0.45,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-17T23:05:45.510Z",
+      "lastMeaningfulUpdateAt": "2026-12-17T23:05:45.510Z",
+      "sources": [
+        {
+          "providerName": "MCP Blog",
+          "title": "The Official Swift SDK for MCP Reaches Tier 1",
+          "url": "https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1/",
+          "publishedAt": "2026-12-17T09:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "open-source"
       ]
     },
     {
@@ -2627,27 +2662,8 @@
       "tags": [
         "product-launch"
       ]
-    },
-    {
-      "id": "177cc8d4-17ad-459d-a02e-171cb4a0998f",
-      "title": "A prediction market says the AI bubble has already burst",
-      "summary": "Gizmodo looks at how we'd know the AI bubble has popped, noting that a prediction market already says it has.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-12-16T22:46:58.102Z",
-      "lastMeaningfulUpdateAt": "2026-12-16T22:46:58.102Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "How Will We Know When the AI Bubble Has Burst?",
-          "url": "https://gizmodo.com/how-will-we-know-when-the-ai-bubble-has-burst-2000853017",
-          "publishedAt": "2026-12-16T22:15:14.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 192,
+  "totalCount": 194,
   "hasMore": true
 }
