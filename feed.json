@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:53:47.599Z",
+  "generatedAt": "2026-12-17T12:54:34.009Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -1986,6 +1986,25 @@
       "tags": []
     },
     {
+      "id": "f1f862b1-b134-492e-b1d5-954090272b9d",
+      "title": "Nigerian creators are monetizing fake AI-generated celebrity gossip built for rage clicks",
+      "summary": "WIRED profiles Nigerian creators running AI slop accounts that post fabricated celebrity gossip to farm viral engagement and payouts. One says he feels bad about it; the other says it's not his problem that people don't fact-check.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-17T12:54:26.523Z",
+      "lastMeaningfulUpdateAt": "2026-12-17T12:54:26.523Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+          "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+          "publishedAt": "2026-12-17T11:45:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "7fbb7235-ea13-4efe-8adf-72d591fdb88c",
       "title": "Anthropic rethinks Claude Code best practices, shifting them from the prompt to the setup",
       "summary": "Anthropic says its Claude Code best practices have moved from the prompt to the user's setup, with guidance on configuring long-running sessions that are more secure, stay on task, and produce code that passes the user's checks.",
@@ -2502,36 +2521,8 @@
       "tags": [
         "product-launch"
       ]
-    },
-    {
-      "id": "c11d2ca2-35dc-476f-b1e3-41187b496ea3",
-      "title": "Multiverse Computing's compact Ash robot model now drives a real robot arm from an 8 GB Jetson",
-      "summary": "Multiverse Computing pitches Ash as a leading Physical AI model for robotics that is small enough for edge hardware. In a follow-up Hugging Face post, the company shows Ash controlling a real robot arm from an 8 GB Jetson, using skills it learned in simulation.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-12-04T17:20:31.744Z",
-      "lastMeaningfulUpdateAt": "2026-12-15T16:24:38.319Z",
-      "sources": [
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "Ash: a leading Physical AI model built for the edge",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-          "publishedAt": "2026-12-04T15:30:06.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-          "publishedAt": "2026-12-15T15:47:52.000Z",
-          "contribution": "meaningful-update"
-        }
-      ],
-      "tags": [
-        "model-release"
-      ]
     }
   ],
-  "totalCount": 165,
+  "totalCount": 166,
   "hasMore": true
 }
