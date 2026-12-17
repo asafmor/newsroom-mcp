@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:02:10.318Z",
+  "generatedAt": "2026-12-17T21:04:17.819Z",
   "stories": [
     {
       "id": "5508024d-5b35-4dcb-a8f1-bb0063babac9",
@@ -1334,6 +1334,13 @@
           "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
           "publishedAt": "2026-12-17T17:00:00.000Z",
           "contribution": "supporting"
+        },
+        {
+          "providerName": "Anthropic News",
+          "title": "Introducing Claude Conjectures",
+          "url": "https://www.anthropic.com/conjectures",
+          "publishedAt": "2026-12-17T00:00:00.000Z",
+          "contribution": "supporting"
         }
       ],
       "tags": [
@@ -1511,6 +1518,27 @@
       ]
     },
     {
+      "id": "9ca5796c-6fdd-4087-abce-55ff35c65aa2",
+      "title": "House Democrats release an AI Bill of Rights, previewing their scrutiny of AI in the next Congress",
+      "summary": "House Democrats have put out an AI Bill of Rights, a framework for the scrutiny they are expected to bring to AI during the incoming Congress. Gizmodo notes that they still need laws to back it up.",
+      "importanceScore": 0.55,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-17T21:04:03.621Z",
+      "lastMeaningfulUpdateAt": "2026-12-17T21:04:03.621Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "House Democrats Have an AI Bill of Rights. Now They Need Some Laws",
+          "url": "https://gizmodo.com/house-democrats-ai-bill-of-rights-jeffries-2000853786",
+          "publishedAt": "2026-12-17T20:00:28.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "regulation"
+      ]
+    },
+    {
       "id": "8f7cfb69-29ea-4500-8157-e3b2b1062f65",
       "title": "AI insiders, including OpenAI and Anthropic staff, propose auditing frontier labs with embedded AI agents",
       "summary": "A group that includes staffers at OpenAI and Anthropic wants to embed trusted AI agents inside frontier AI companies to check that their most powerful models are behaving, Wired reports. The idea is to automate auditing with AI rather than rely only on human reviewers.",
@@ -1530,6 +1558,41 @@
       "tags": [
         "safety",
         "research"
+      ]
+    },
+    {
+      "id": "fb064b46-0c90-4619-8b28-a1889f658ddc",
+      "title": "Anthropic lets businesses offer zero data retention with Enterprise Frontier Safeguards to their own eligible customers",
+      "summary": "Anthropic is extending its zero data retention option, telling businesses they can now offer it to their own eligible customers.\n\n- The option, zero data retention with Enterprise Frontier Safeguards, launched in beta in November\n- It softened Anthropic's data retention policy for its Mythos and Fable models\n- Enterprise customers can keep prompts and responses on their own servers",
+      "importanceScore": 0.5,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-11-23T22:06:39.658Z",
+      "lastMeaningfulUpdateAt": "2026-12-17T21:03:52.326Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Anthropic softens its data retention policy for Mythos and Fable model use",
+          "url": "https://www.engadget.com/2325684/anthropic-softens-its-data-retention-policy-for-mythos-and-fable-model-use/",
+          "publishedAt": "2026-11-23T20:02:30.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Claude Blog",
+          "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
+          "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+          "publishedAt": "2026-11-23T00:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Claude Blog",
+          "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+          "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+          "publishedAt": "2026-12-17T00:00:00.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "enterprise-adoption"
       ]
     },
     {
@@ -1615,6 +1678,27 @@
       ],
       "tags": [
         "safety"
+      ]
+    },
+    {
+      "id": "ba6a3aa1-d265-4a4a-9028-6b60a2b7af41",
+      "title": "Claude's voice features expand to more apps and languages, with dictation almost anywhere on a computer",
+      "summary": "Anthropic is bringing Claude's voice features to more apps and languages. Users can dictate in almost any app on their computer, have Claude help them write, and translate conversations out loud.",
+      "importanceScore": 0.45,
+      "relevanceScore": 0.88,
+      "firstSeenAt": "2026-12-17T21:03:54.242Z",
+      "lastMeaningfulUpdateAt": "2026-12-17T21:03:54.242Z",
+      "sources": [
+        {
+          "providerName": "Claude Blog",
+          "title": "Talk instead of type with Claude in more apps and languages",
+          "url": "https://claude.com/resources/articles/talk-instead-of-type",
+          "publishedAt": "2026-12-17T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
       ]
     },
     {
@@ -1999,6 +2083,54 @@
       ],
       "tags": [
         "safety"
+      ]
+    },
+    {
+      "id": "78a2b137-e8f4-42c2-b76c-82e3751e29f6",
+      "title": "Anna's Archive, the shadow library that fed AI, is now \"being devoured,\" Gizmodo reports",
+      "summary": "Anna's Archive, the shadow library that helped feed the AI industry, is now \"being devoured\" itself, Gizmodo reports, invoking the late open-internet activist Aaron Swartz. The feed carried no further details.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-17T21:04:05.246Z",
+      "lastMeaningfulUpdateAt": "2026-12-17T21:04:05.246Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Anna’s Archive, Which Fed the AI Behemoth, Is Now Being Devoured",
+          "url": "https://gizmodo.com/annas-archive-which-fed-the-ai-behemoth-is-now-being-devoured-2000853771",
+          "publishedAt": "2026-12-17T19:40:12.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "1a887af3-ac04-4903-ae54-bcab03ced87b",
+      "title": "Ai2's open vision-language model Molmo 3 gets segmentation and text-free pointing support in vLLM",
+      "summary": "Ai2 has added segmentation and text-free pointing for Molmo 3 to vLLM, the open-source inference engine. Molmo 3, released earlier in December, is an open vision-language model that adds 3D understanding and grounding.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-03T17:01:23.063Z",
+      "lastMeaningfulUpdateAt": "2026-12-17T21:03:49.793Z",
+      "sources": [
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "publishedAt": "2026-12-03T15:55:32.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "publishedAt": "2026-12-17T19:24:18.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "model-release",
+        "open-source"
       ]
     },
     {
@@ -2514,110 +2646,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "f1f862b1-b134-492e-b1d5-954090272b9d",
-      "title": "Nigerian creators are monetizing fake AI-generated celebrity gossip built for rage clicks",
-      "summary": "WIRED profiles Nigerian creators running AI slop accounts that post fabricated celebrity gossip to farm viral engagement and payouts. One says he feels bad about it; the other says it's not his problem that people don't fact-check.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-12-17T12:54:26.523Z",
-      "lastMeaningfulUpdateAt": "2026-12-17T12:54:26.523Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
-          "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-          "publishedAt": "2026-12-17T11:45:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "7fbb7235-ea13-4efe-8adf-72d591fdb88c",
-      "title": "Anthropic rethinks Claude Code best practices, shifting them from the prompt to the setup",
-      "summary": "Anthropic says its Claude Code best practices have moved from the prompt to the user's setup, with guidance on configuring long-running sessions that are more secure, stay on task, and produce code that passes the user's checks.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-16T20:45:08.548Z",
-      "lastMeaningfulUpdateAt": "2026-12-16T20:45:08.548Z",
-      "sources": [
-        {
-          "providerName": "Claude Blog",
-          "title": "Rethinking Claude Code best practices",
-          "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
-          "publishedAt": "2026-12-16T00:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Anthropic Engineer Explains How to Configure Claude Code Rules",
-          "url": "https://www.geeky-gadgets.com/claude-code-safety-rules/",
-          "publishedAt": "2026-12-17T07:40:00.000Z",
-          "contribution": "background"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "c956d849-2c6d-41f9-af02-f26248a73f1f",
-      "title": "Some couples therapists are embracing AI to help clients resolve relationship conflicts",
-      "summary": "A growing group of mental health practitioners believes that, with the right guidance, AI can help people work through relationship issues, Wired reports, though the practice remains contentious.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-17T10:53:34.177Z",
-      "lastMeaningfulUpdateAt": "2026-12-17T10:53:34.177Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
-          "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-          "publishedAt": "2026-12-17T10:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "9e6af9dc-908f-4457-93aa-b32d0298b8f9",
-      "title": "Meta reportedly destroyed books in \"Project Vellum\" to train its AI models, citing fair use",
-      "summary": "Meta shredded books to turn them into training data for its large language models under an effort called Project Vellum, and is defending the practice as fair use, CNET reports. CNET says Meta is just the latest AI company caught destroying literature to feed its models.",
-      "importanceScore": 0.5,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-15T04:17:46.988Z",
-      "lastMeaningfulUpdateAt": "2026-12-15T04:17:46.988Z",
-      "sources": [
-        {
-          "providerName": "CNET AI",
-          "title": "Meta Destroys Books in Project Vellum, Citing ‘Fair Use’ to Train Its AI Models",
-          "url": "https://www.cnet.com/tech/services-and-software/project-vellum-meta-destroys-books-ai-training-meta-fair-use/",
-          "publishedAt": "2026-12-15T00:23:43.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "51f364f4-62c6-4b6a-9d66-0757fca09276",
-      "title": "\"FOBO\": AI is fueling job anxiety as the bottom rung of the career ladder frays",
-      "summary": "Workers increasingly report FOBO, a fear of becoming obsolete, as employers test how much work they can hand to AI. Entry-level roles are thinning out first, and experienced professionals worry about holding on to their jobs, prompting many to adapt how they work (Mashable).",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-12-17T04:50:36.531Z",
-      "lastMeaningfulUpdateAt": "2026-12-17T04:50:36.531Z",
-      "sources": [
-        {
-          "providerName": "Mashable AI",
-          "title": "What Is FOBO? AI Job Anxiety Is Hitting Hard",
-          "url": "https://in.mashable.com/digital-culture/117400/what-is-fobo-ai-job-anxiety-is-hitting-hard",
-          "publishedAt": "2026-12-16T22:15:20.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 183,
+  "totalCount": 192,
   "hasMore": true
 }
