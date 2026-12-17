@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:52:23.820Z",
+  "generatedAt": "2026-12-17T10:53:47.599Z",
   "stories": [
     {
       "id": "46aaa2e4-5d72-4b7e-9605-bd7d1e7b2776",
@@ -1764,6 +1764,25 @@
       ]
     },
     {
+      "id": "13ac4461-ba76-4416-9af7-622e72967975",
+      "title": "MIT Technology Review's 10 charts on what changed in AI in 2026",
+      "summary": "MIT Technology Review's year-end roundup uses 10 charts to show how much AI changed in 2026.\n\n- AI was used to launch massive cyberattacks around the world\n- It helped solve some of the hardest problems in mathematics, and even began to improve itself\n- The boom kept concentrating power among a handful of countries and companies, with China quickly catching up",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-17T10:53:38.795Z",
+      "lastMeaningfulUpdateAt": "2026-12-17T10:53:38.795Z",
+      "sources": [
+        {
+          "providerName": "MIT AI",
+          "title": "These 10 charts show what changed in AI in 2026",
+          "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+          "publishedAt": "2026-12-17T09:40:09.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "47c38d94-1846-48b8-ac75-82a709e33b2b",
       "title": "Developers can now let users sign in to their plugins with a Claude account",
       "summary": "Plugin developers can now add Claude as a sign-in option, so users can sign up for and connect to a plugin with their Claude account. The feature is available today in beta.",
@@ -1980,6 +1999,25 @@
           "title": "Rethinking Claude Code best practices",
           "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
           "publishedAt": "2026-12-16T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "c956d849-2c6d-41f9-af02-f26248a73f1f",
+      "title": "Some couples therapists are embracing AI to help clients resolve relationship conflicts",
+      "summary": "A growing group of mental health practitioners believes that, with the right guidance, AI can help people work through relationship issues, Wired reports, though the practice remains contentious.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-17T10:53:34.177Z",
+      "lastMeaningfulUpdateAt": "2026-12-17T10:53:34.177Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+          "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+          "publishedAt": "2026-12-17T10:00:00.000Z",
           "contribution": "supporting"
         }
       ],
@@ -2492,64 +2530,8 @@
       "tags": [
         "model-release"
       ]
-    },
-    {
-      "id": "7496d3a0-fda9-400d-9b26-9c5fc62c92d8",
-      "title": "Startups pay doctors $500 an hour to build AI clones that drug companies can interview instead",
-      "summary": "A wave of startups is paying doctors around $500 an hour to create AI clones of themselves, betting that drug companies, which spend billions a year on physician market research, will interview the clones as a cheaper, faster stand-in for the real doctors (MIT Technology Review).",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-14T12:05:42.743Z",
-      "lastMeaningfulUpdateAt": "2026-12-14T12:05:42.743Z",
-      "sources": [
-        {
-          "providerName": "MIT AI",
-          "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-          "publishedAt": "2026-12-14T10:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "MIT AI",
-          "title": "The AI clone economy",
-          "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-          "publishedAt": "2026-12-14T18:07:49.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "enterprise-adoption"
-      ]
-    },
-    {
-      "id": "c32d9413-6450-4977-b7ff-28e53cf11ced",
-      "title": "OpenAI introduces GPT-6.3 Astra, its new flagship model",
-      "summary": "OpenAI introduced GPT-6.3 Astra, calling it its new flagship model \"for your hardest work.\"\n\n- Succeeds GPT-6.2 Astra, which launched in November\n- OpenAI is pitching the release as a way to win back users' trust after GPT-6.2 Astra drew scathing early reviews\n- OpenAI's announcement doesn't yet detail benchmarks, pricing, or availability",
-      "importanceScore": 0.82,
-      "relevanceScore": 0.95,
-      "firstSeenAt": "2026-12-11T21:32:48.970Z",
-      "lastMeaningfulUpdateAt": "2026-12-11T21:32:48.970Z",
-      "sources": [
-        {
-          "providerName": "OpenAI News",
-          "title": "Introducing GPT‑6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "publishedAt": "2026-12-11T19:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "OpenAI Really Wants You to Know Its New Model Doesn’t Suck",
-          "url": "https://gizmodo.com/openai-really-wants-you-to-know-its-new-model-doesnt-suck-2000851978",
-          "publishedAt": "2026-12-11T21:59:01.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "model-release"
-      ]
     }
   ],
-  "totalCount": 162,
+  "totalCount": 165,
   "hasMore": true
 }
