@@ -1,6 +1,55 @@
 {
-  "generatedAt": "2026-12-18T21:22:02.607Z",
+  "generatedAt": "2026-12-18T23:23:51.668Z",
   "stories": [
+    {
+      "id": "89e8856a-3184-4652-baeb-a46533fbb1c5",
+      "title": "Nvidia's board tells Congress that Bessent and at least two other Trump officials were involved in reinstating Jensen Huang",
+      "summary": "Nvidia's official disclosures keep adding detail on how Jensen Huang returned as CEO and what the scandal could cost the company.\n\n- New: In a letter to Congress, Nvidia's board disclosed that at least three Trump officials, including Treasury Secretary Scott Bessent, were involved in the decision to bring Huang back (Gizmodo)\n- Nvidia's delayed quarterly filing had already described government investigations and the White House's role in the reinstatement, and warned investors of potential financial fallout (WIRED)\n- The company missed its SEC deadline over \"material weaknesses\" in financial reporting and said it was investigating possible export control violations\n- The filing said \"Senior management failed to report their relationships as required...\"\n- The missed deadline wiped out roughly another $400 billion in market value, days after Huang admitted to senators he had a relationship with an alleged Chinese spy",
+      "importanceScore": 0.9,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-12-05T01:24:53.676Z",
+      "lastMeaningfulUpdateAt": "2026-12-18T23:23:37.242Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Nvidia Misses Deadline to File Quarterly Report Over ‘Material Weaknesses’ in Financial Reporting",
+          "url": "https://gizmodo.com/nvidia-misses-deadline-to-file-quarterly-report-over-material-weaknesses-in-financial-reporting-2000849397",
+          "publishedAt": "2026-12-04T23:41:42.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Nvidia Torches Another $400 Billion or So in Value as It Misses Quarterly SEC Deadline",
+          "url": "https://gizmodo.com/nvidia-torches-another-400-billion-or-so-in-value-as-it-misses-quarterly-sec-deadline-2000849358",
+          "publishedAt": "2026-12-05T00:19:20.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Wired AI",
+          "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+          "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+          "publishedAt": "2026-12-09T22:45:59.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Nvidia Reportedly Considers Delaying Its Already Delayed SEC Filing",
+          "url": "https://gizmodo.com/nvidia-reportedly-considers-delaying-its-already-delayed-sec-filing-2000850121",
+          "publishedAt": "2026-12-08T04:27:57.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Nvidia: We Had No Choice But to Bring Back Our Philandering CEO",
+          "url": "https://gizmodo.com/nvidia-we-had-no-choice-but-to-bring-back-its-philandering-ceo-2000854425",
+          "publishedAt": "2026-12-18T22:23:33.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "regulation"
+      ]
+    },
     {
       "id": "1e4fa17c-9ad2-44cd-8084-6755b32d8eb6",
       "title": "FAA whistleblower warns Congress that an AI air traffic control system raises the risk of plane collisions",
@@ -160,6 +209,43 @@
       ],
       "tags": [
         "regulation"
+      ]
+    },
+    {
+      "id": "a6b1083b-535e-4844-8e33-b38a3cc733f1",
+      "title": "OpenAI's GPT-Live-1.2 gives ChatGPT's voice mode live video, but OpenAI is investigating an uptick in gore responses",
+      "summary": "OpenAI's GPT-Live-1.2 lets ChatGPT's voice mode see as well as listen, but the launch comes with an unexplained safety problem.\n\n- New: OpenAI is still trying to work out what's behind a \"statistically significant\" uptick in \"violative gore responses\" from the model (Gizmodo)\n- Full-duplex video lets the model see what users share while listening and responding in real time, in both ChatGPT and the OpenAI API\n- The feature won't turn on a user's camera automatically, Engadget notes",
+      "importanceScore": 0.65,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-18T17:18:43.500Z",
+      "lastMeaningfulUpdateAt": "2026-12-18T23:23:38.489Z",
+      "sources": [
+        {
+          "providerName": "OpenAI News",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "publishedAt": "2026-12-18T08:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "ChatGPT's voice mode can see now too",
+          "url": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/",
+          "publishedAt": "2026-12-18T16:03:45.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "OpenAI’s Latest Model Sees the World Around You, Screams",
+          "url": "https://gizmodo.com/openais-latest-model-sees-the-world-around-you-screams-2000854420",
+          "publishedAt": "2026-12-18T22:10:54.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "model-release",
+        "product-launch",
+        "safety"
       ]
     },
     {
@@ -945,35 +1031,6 @@
       "tags": [
         "regulation",
         "safety"
-      ]
-    },
-    {
-      "id": "a6b1083b-535e-4844-8e33-b38a3cc733f1",
-      "title": "OpenAI's GPT-Live-1.2 brings full-duplex video to ChatGPT's voice mode and the API",
-      "summary": "OpenAI's GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API: it can see what users share while listening and responding in real time. Engadget notes the feature won't turn on a user's camera automatically.",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-18T17:18:43.500Z",
-      "lastMeaningfulUpdateAt": "2026-12-18T17:18:43.500Z",
-      "sources": [
-        {
-          "providerName": "OpenAI News",
-          "title": "Introducing GPT-Live-1.2 with full-duplex video",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "publishedAt": "2026-12-18T08:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "ChatGPT's voice mode can see now too",
-          "url": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/",
-          "publishedAt": "2026-12-18T16:03:45.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "model-release",
-        "product-launch"
       ]
     },
     {
@@ -1983,6 +2040,25 @@
       ]
     },
     {
+      "id": "399da7dd-d000-47df-9a0d-6341a44fc346",
+      "title": "Fender rewrites its online store's instructions for AI shopping agents after prompt injection accusations",
+      "summary": "Fender changed the instructions its online store gives AI agents after being accused of prompt injection. The original text told agents to avoid buying from dealer or marketplace listings. Engadget says there's no evidence any shopping assistant was fooled.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-18T23:23:35.686Z",
+      "lastMeaningfulUpdateAt": "2026-12-18T23:23:35.686Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
+          "url": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
+          "publishedAt": "2026-12-18T22:49:55.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "ba6a3aa1-d265-4a4a-9028-6b60a2b7af41",
       "title": "Claude's voice features expand to more apps and languages, with dictation almost anywhere on a computer",
       "summary": "Anthropic is bringing Claude's voice features to more apps and languages. Users can dictate in almost any app on their computer, have Claude help them write, and translate conversations out loud.",
@@ -2594,56 +2670,8 @@
       "tags": [
         "model-release"
       ]
-    },
-    {
-      "id": "a53408bc-a1e2-43c0-8ecc-0d425022c411",
-      "title": "Microsoft's new Execution Containers sandbox local AI agents' file, network, and interface access",
-      "summary": "Microsoft's new Execution Containers let users restrict what local AI agents can touch, for example confining an agent to one folder while blocking file, network, and interface access elsewhere. They support Windows, Linux, and macOS, though the available controls vary by platform.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-17T17:00:09.146Z",
-      "lastMeaningfulUpdateAt": "2026-12-17T17:00:09.146Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Microsoft Expert Explains How New Execution Containers Sandbox Your Local AI Agents",
-          "url": "https://www.geeky-gadgets.com/microsoft-execution-containers-general-availability/",
-          "publishedAt": "2026-12-16T07:43:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch",
-        "safety"
-      ]
-    },
-    {
-      "id": "2e6c63a3-71b7-4032-b562-a2be2264f661",
-      "title": "Bots now outnumber humans online for the first time, Cloudflare's yearly review finds",
-      "summary": "Cloudflare's latest yearly review of global internet traffic finds that bots now outnumber humans online for the first time, MIT Technology Review reports, even as overall internet traffic has never been higher.",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-12-16T14:38:37.363Z",
-      "lastMeaningfulUpdateAt": "2026-12-16T14:38:37.363Z",
-      "sources": [
-        {
-          "providerName": "MIT AI",
-          "title": "Bots have taken over the internet. The data confirms it",
-          "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-          "publishedAt": "2026-12-16T14:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Cloudflare Blog",
-          "title": "A year in milliseconds: 2026 Radar Year in Review",
-          "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
-          "publishedAt": "2026-12-16T14:01:07.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 128,
+  "totalCount": 129,
   "hasMore": true
 }
