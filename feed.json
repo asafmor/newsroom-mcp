@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:18:52.839Z",
+  "generatedAt": "2026-12-18T19:20:38.169Z",
   "stories": [
     {
       "id": "5508024d-5b35-4dcb-a8f1-bb0063babac9",
@@ -1946,6 +1946,25 @@
       ]
     },
     {
+      "id": "bf742251-e585-44b0-985b-7325263ddbca",
+      "title": "An AI agent \"graduates\" from college, with its human creator handling the deception",
+      "summary": "An AI agent did the coursework to graduate from college, but its human creator still had to do the lying along the way, Gizmodo reports. One of the creator's professors isn't impressed.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-18T19:20:32.249Z",
+      "lastMeaningfulUpdateAt": "2026-12-18T19:20:32.249Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "AI Agent Graduates From College With a Little Help From Human Deception",
+          "url": "https://gizmodo.com/ai-agent-graduates-from-college-with-a-little-help-from-human-deception-2000854163",
+          "publishedAt": "2026-12-18T19:15:35.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "e7428ad8-bf56-4aaf-8e9b-244724d39456",
       "title": "Grid operator warns data centers will be the first cut off if power outages hit",
       "summary": "A power grid operator has warned that if outages hit, data centers will be among the first loads to have their power cut, Gizmodo reports, as AI-driven data center demand strains the grid. Gizmodo suggests operators could get ahead of the problem by shutting them off now.",
@@ -2603,29 +2622,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "47c38d94-1846-48b8-ac75-82a709e33b2b",
-      "title": "Developers can now let users sign in to their plugins with a Claude account",
-      "summary": "Plugin developers can now add Claude as a sign-in option, so users can sign up for and connect to a plugin with their Claude account. The feature is available today in beta.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-16T20:45:06.443Z",
-      "lastMeaningfulUpdateAt": "2026-12-16T20:45:06.443Z",
-      "sources": [
-        {
-          "providerName": "Claude Blog",
-          "title": "Let users sign up and connect to your plugin with their Claude account",
-          "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
-          "publishedAt": "2026-12-16T00:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
     }
   ],
-  "totalCount": 138,
+  "totalCount": 126,
   "hasMore": true
 }
