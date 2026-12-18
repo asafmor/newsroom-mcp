@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:07:18.164Z",
+  "generatedAt": "2026-12-18T03:08:45.882Z",
   "stories": [
     {
       "id": "5508024d-5b35-4dcb-a8f1-bb0063babac9",
@@ -1730,6 +1730,13 @@
           "url": "https://claude.com/resources/articles/talk-instead-of-type",
           "publishedAt": "2026-12-17T00:00:00.000Z",
           "contribution": "supporting"
+        },
+        {
+          "providerName": "CNET AI",
+          "title": "Anthropic Adds New Voice, Writing and Task Execution Tools to Claude",
+          "url": "https://www.cnet.com/tech/services-and-software/anthropic-adds-new-voice-writing-and-task-execution-tools-to-claude/",
+          "publishedAt": "2026-12-17T21:38:05.000Z",
+          "contribution": "supporting"
         }
       ],
       "tags": [
@@ -1755,6 +1762,27 @@
       ],
       "tags": [
         "safety"
+      ]
+    },
+    {
+      "id": "e7428ad8-bf56-4aaf-8e9b-244724d39456",
+      "title": "Grid operator warns data centers will be the first cut off if power outages hit",
+      "summary": "A power grid operator has warned that if outages hit, data centers will be among the first loads to have their power cut, Gizmodo reports, as AI-driven data center demand strains the grid. Gizmodo suggests operators could get ahead of the problem by shutting them off now.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-18T03:08:38.297Z",
+      "lastMeaningfulUpdateAt": "2026-12-18T03:08:38.297Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Grid Operator Warns If Power Outages Hit, Data Centers Will Get Their Lights Turned Off",
+          "url": "https://gizmodo.com/grid-operator-warns-if-power-outages-hit-data-centers-will-get-their-lights-turned-off-2000854013",
+          "publishedAt": "2026-12-18T01:59:16.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "infrastructure"
       ]
     },
     {
@@ -2641,29 +2669,8 @@
       "tags": [
         "product-launch"
       ]
-    },
-    {
-      "id": "0fbad669-d38e-4cc3-b186-d540076db215",
-      "title": "Google rolls out immersive Audio Overviews in Gemini Notebook, letting users build custom \"shows\" with music",
-      "summary": "Google is rolling out immersive Audio Overviews for Gemini Notebook, the tool formerly called NotebookLM. Users can create their own custom \"show\" that includes music and more, CNET reports.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-12-17T00:48:30.162Z",
-      "lastMeaningfulUpdateAt": "2026-12-17T00:48:30.162Z",
-      "sources": [
-        {
-          "providerName": "CNET AI",
-          "title": "Google Is Rolling Out Immersive Audio Overviews for Gemini Notebook",
-          "url": "https://www.cnet.com/tech/services-and-software/google-audio-overviews-gemini-notebook/",
-          "publishedAt": "2026-12-16T21:14:22.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
     }
   ],
-  "totalCount": 194,
+  "totalCount": 195,
   "hasMore": true
 }
