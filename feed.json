@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-18T19:20:38.169Z",
+  "generatedAt": "2026-12-18T21:22:02.607Z",
   "stories": [
+    {
+      "id": "1e4fa17c-9ad2-44cd-8084-6755b32d8eb6",
+      "title": "FAA whistleblower warns Congress that an AI air traffic control system raises the risk of plane collisions",
+      "summary": "An FAA whistleblower says an AI air traffic control system called SMART increases the risk that \"planes will crash into other planes,\" CNET reports. A letter to Congress published Friday urges lawmakers to \"act with extreme urgency\" to mitigate the risk.",
+      "importanceScore": 0.68,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-18T21:21:48.790Z",
+      "lastMeaningfulUpdateAt": "2026-12-18T21:21:48.790Z",
+      "sources": [
+        {
+          "providerName": "CNET AI",
+          "title": "FAA Whistleblower: AI Air Traffic Control System Increases Risk ‘Planes Will Crash Into Other Planes’",
+          "url": "https://www.cnet.com/tech/services-and-software/faa-whistleblower-ai-air-traffic-control-system-increases-air-crash-risk/",
+          "publishedAt": "2026-12-18T17:33:37.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
     {
       "id": "5508024d-5b35-4dcb-a8f1-bb0063babac9",
       "title": "Alice Huang, at the center of the Nvidia chip-smuggling network, will be indicted \"very, very soon,\" Lutnick says",
@@ -884,6 +905,49 @@
       ]
     },
     {
+      "id": "1215df81-1e0d-4216-a05b-79a5bb4896e1",
+      "title": "Character.AI sells what's left of its business out of bankruptcy as state AGs fight the sale of users' chat histories",
+      "summary": "Character.AI, now in bankruptcy, is selling what's left of its brand and business, and Disney now reportedly has the tech behind chatbots it once condemned.\n\n- New: Disney has gotten its hands on the technology behind chatbots it called \"harmful and dangerous to children,\" Gizmodo reports\n- The buyer in the deal announced in early December is a little-known company called Smirks and Pangs Acquisition LLC (Engadget)\n- A coalition of 42 state attorneys general has been trying to block the company from auctioning off millions of users' chat histories\n- Officials say the proposed sale would include explicit conversations with children and sensitive disclosures about users' mental health",
+      "importanceScore": 0.64,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-11-25T20:45:59.994Z",
+      "lastMeaningfulUpdateAt": "2026-12-18T21:21:50.469Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "State AGs are trying to stop Character.AI from auctioning off users' chat histories",
+          "url": "https://www.engadget.com/2328630/state-ags-are-trying-to-stop-characterai-from-auctioning-off-users-chat-histories/",
+          "publishedAt": "2026-11-25T20:04:07.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Character.ai Wants to Sell Millions of User Chats to the Highest Bidder",
+          "url": "https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664",
+          "publishedAt": "2026-11-25T22:25:24.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "Character.AI reaches a deal to sell what's left of its brand and business",
+          "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
+          "publishedAt": "2026-12-03T12:31:32.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Disney Gets Its Hands on the Tech Behind Chatbots It Called ‘Harmful and Dangerous to Children’",
+          "url": "https://gizmodo.com/disney-gets-its-hands-on-the-tech-behind-chatbots-it-called-harmful-and-dangerous-to-children-2000854298",
+          "publishedAt": "2026-12-18T20:15:36.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "regulation",
+        "safety"
+      ]
+    },
+    {
       "id": "a6b1083b-535e-4844-8e33-b38a3cc733f1",
       "title": "OpenAI's GPT-Live-1.2 brings full-duplex video to ChatGPT's voice mode and the API",
       "summary": "OpenAI's GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API: it can see what users share while listening and responding in real time. Engadget notes the feature won't turn on a user's camera automatically.",
@@ -1500,6 +1564,28 @@
       ],
       "tags": [
         "research"
+      ]
+    },
+    {
+      "id": "30646e47-5df4-499b-8b17-7e768429cfe2",
+      "title": "OpenAI measures how much human oversight survives when Codex helps run AI research",
+      "summary": "OpenAI published research measuring human oversight of agent-mediated AI research. It tracks the decisions Codex makes when designing experiments, and how often researchers can identify them.",
+      "importanceScore": 0.5,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-18T21:21:46.742Z",
+      "lastMeaningfulUpdateAt": "2026-12-18T21:21:46.742Z",
+      "sources": [
+        {
+          "providerName": "OpenAI News",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "publishedAt": "2026-12-18T11:30:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "research",
+        "safety"
       ]
     },
     {
@@ -2556,74 +2642,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "a70755a2-5189-4384-9870-d08148a20703",
-      "title": "AI auditor Blacklight flags Nobel laureate David Baker's Nature paper among hundreds with suspect data",
-      "summary": "AI startup Blacklight says its audits found hundreds of published scientific papers whose data appears to come from \"random\" number generators, including a Nature paper from Nobel laureate David Baker.\n\n- Blacklight says the flags don't prove deliberate fraud: some cases could be placeholder data left in by mistake or undisclosed simulations\n- Baker has responded, calling the issue \"concerning\"\n- First reported by Gizmodo; Mashable added the names and Baker's response",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.65,
-      "firstSeenAt": "2026-12-16T00:31:20.731Z",
-      "lastMeaningfulUpdateAt": "2026-12-16T14:38:35.357Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "AI Startup Claims Hundreds of Scientific Papers Used ‘Random’ Number Generators to Produce Data—Including One From a Nobel Prize Winner",
-          "url": "https://gizmodo.com/ai-startup-claims-hundreds-of-scientific-papers-used-random-number-generators-to-produce-data-including-one-from-a-nobel-prize-winner-2000853018",
-          "publishedAt": "2026-12-15T22:45:12.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Mashable AI",
-          "title": "Nobel Winner David Baker’s Nature Paper Flagged By AI Over Abnormal Data? Here’s His Response",
-          "url": "https://in.mashable.com/science/117391/nobel-winner-david-bakers-nature-paper-flagged-by-ai-over-abnormal-data-heres-his-response",
-          "publishedAt": "2026-12-16T12:54:07.000Z",
-          "contribution": "meaningful-update"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "edeafb99-8b6b-41db-9dcb-1b8419ff0b5e",
-      "title": "Mira Murati says \"I didn't betray anyone,\" as Thinking Machines scales back its fundraising ambitions",
-      "summary": "In a WIRED interview, Thinking Machines cofounder Mira Murati discusses her bid to build an open-weight AI powerhouse to rival OpenAI, her startup's humbler latest fundraising ambitions, and her portrayal in the Hollywood film \"Artificial.\"",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-16T12:37:34.287Z",
-      "lastMeaningfulUpdateAt": "2026-12-16T12:37:34.287Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-          "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
-          "publishedAt": "2026-12-16T11:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "open-source"
-      ]
-    },
-    {
-      "id": "13ac4461-ba76-4416-9af7-622e72967975",
-      "title": "MIT Technology Review's 10 charts on what changed in AI in 2026",
-      "summary": "MIT Technology Review's year-end roundup uses 10 charts to show how much AI changed in 2026.\n\n- AI was used to launch massive cyberattacks around the world\n- It helped solve some of the hardest problems in mathematics, and even began to improve itself\n- The boom kept concentrating power among a handful of countries and companies, with China quickly catching up",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-17T10:53:38.795Z",
-      "lastMeaningfulUpdateAt": "2026-12-17T10:53:38.795Z",
-      "sources": [
-        {
-          "providerName": "MIT AI",
-          "title": "These 10 charts show what changed in AI in 2026",
-          "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-          "publishedAt": "2026-12-17T09:40:09.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 126,
+  "totalCount": 128,
   "hasMore": true
 }
