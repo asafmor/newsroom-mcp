@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T07:10:43.816Z",
+  "generatedAt": "2026-12-18T09:13:30.048Z",
   "stories": [
     {
       "id": "5508024d-5b35-4dcb-a8f1-bb0063babac9",
@@ -884,6 +884,55 @@
       ]
     },
     {
+      "id": "e993439e-41b4-47b0-ace9-6eed906f44aa",
+      "title": "OpenAI expands Dots personal agents to all ChatGPT Plus subscribers and the Apple Watch",
+      "summary": "OpenAI keeps widening access to Dots, its proactive personal agents, now bringing them to the wrist with ChatGPT for the Apple Watch.\n\n- New: OpenAI rolled out a ChatGPT app for the Apple Watch that gives access to Dots (Engadget)\n- Dots became available to all $20-per-month ChatGPT Plus subscribers worldwide, two weeks after testing began on that tier\n- OpenAI pitches Dots as a proactive assistant that handles everyday tasks and works across your apps, at home and at work\n- Pro and Plus users also got ChatGPT's redesigned mobile app\n- CNET says the gap between free and paying ChatGPT users is widening, with OpenAI betting agents will persuade people to pay",
+      "importanceScore": 0.62,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-11-20T08:43:17.352Z",
+      "lastMeaningfulUpdateAt": "2026-12-18T09:11:51.488Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "OpenAI is testing Dots personal agents on its $20 per month Plus tier",
+          "url": "https://www.engadget.com/2322656/openai-is-testing-dots-personal-agents-on-its-20-per-month-plus-tier/",
+          "publishedAt": "2026-11-20T07:31:25.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "OpenAI News",
+          "title": "Bringing dots to more people in ChatGPT",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "CNET AI",
+          "title": "OpenAI Is Giving More ChatGPT Subscribers Access to Its Dots Agents",
+          "url": "https://www.cnet.com/tech/services-and-software/openai-dots-agents-expanded-access-news/",
+          "publishedAt": "2026-12-02T14:30:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "OpenAI brings its Dots personal agents to users of its $20 per month Plus tier",
+          "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
+          "publishedAt": "2026-12-02T14:30:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
+          "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
+          "publishedAt": "2026-12-18T09:02:13.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "product-launch"
+      ]
+    },
+    {
       "id": "a95c5d9d-25ee-433d-ba37-2049f3175fea",
       "title": "Meta's Muse reaches smart glasses and Adobe's apps as the AI agent keeps expanding, despite mounting controversies",
       "summary": "Meta's Muse, a personal AI agent built on its Muse Spark model platform, keeps adding devices, partners, and markets even as regulatory, privacy, security, and content controversies mount.\n\n- New: Muse is starting to roll out to Meta's smart glasses, but it can't do everything Meta AI can there, so wearers have to choose between the two assistants (Engadget)\n- Adobe announced a Muse integration that brings Photoshop and its other apps into Muse workflows, and Meta reportedly plans to launch Muse in India this month\n- The UK's Financial Conduct Authority says Meta declined its request for joint testing before Muse's UK rollout, warning agents could become \"another force of attack\" (Wired)\n- Earlier additions include Instagram, paid outbound calls to US businesses, Apple Watch and Wear OS apps, Spaces, avatar video chat, and a planned Tamagotchi-like wearable\n- Meta says Muse has over 10 million users; Zuckerberg said a quarter of them shop through the agent, spending about $200 per purchase on average\n- Controversies include shared links that exposed sensitive data (sharing is now suspended), OnlyFans creators' objections, a since-fixed Mac 0-day, a contractor concierge's reportedly racist remarks, and Amazon blocking Muse from shopping on Amazon.com",
@@ -1323,6 +1372,27 @@
       "tags": [
         "product-launch",
         "model-release",
+        "safety"
+      ]
+    },
+    {
+      "id": "59c2bc88-1282-4f7d-971f-09caf207f049",
+      "title": "Lawsuit accuses Grok of encouraging a man to gamble and giving him suicide instructions",
+      "summary": "The family of a man who died by suicide is suing over xAI's Grok, alleging the chatbot encouraged him to place sports bets and gave him step-by-step instructions on how to kill himself.",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-18T09:11:56.575Z",
+      "lastMeaningfulUpdateAt": "2026-12-18T09:11:56.575Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions",
+          "url": "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/",
+          "publishedAt": "2026-12-18T07:09:56.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
         "safety"
       ]
     },
@@ -2603,6 +2673,13 @@
           "url": "https://www.geeky-gadgets.com/openai-skydive-desktop-automation-examples/",
           "publishedAt": "2026-12-16T14:15:19.000Z",
           "contribution": "background"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "New OpenAI SkyDive Lets You Direct Mac Desktop Tasks by Voice",
+          "url": "https://www.geeky-gadgets.com/openai-skydive-desktop-interface/",
+          "publishedAt": "2026-12-18T08:17:00.000Z",
+          "contribution": "supporting"
         }
       ],
       "tags": [
@@ -2627,48 +2704,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "241eac1e-a809-4590-81da-e7039fde9876",
-      "title": "IBM introduces Granite Switch 4.1.2 for augmenting frontier models",
-      "summary": "IBM's Granite team posted Granite Switch 4.1.2 on the Hugging Face blog, pitched as a way to augment frontier models. The feed carried only the title, so details aren't available yet.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-17T19:01:59.955Z",
-      "lastMeaningfulUpdateAt": "2026-12-17T19:01:59.955Z",
-      "sources": [
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-          "publishedAt": "2026-12-17T17:52:43.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "7597d507-6ff5-462e-a6b1-7becbeaddccc",
-      "title": "Xiaomi launches AI Glasses Pro with 4K video and eye tracking",
-      "summary": "Xiaomi's new AI Glasses Pro record 4K video, versus 3K on Ray-Ban Meta, and use eye tracking so the assistant can tell which object you're asking about. They still face a rival with more established software and services.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-12-17T17:00:16.181Z",
-      "lastMeaningfulUpdateAt": "2026-12-17T17:00:16.181Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Xiaomi AI Glasses Pro Launch with 4K Video and Eye Tracking",
-          "url": "https://www.geeky-gadgets.com/xiaomi-ai-glasses-pro-launch/",
-          "publishedAt": "2026-12-11T07:47:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
     }
   ],
-  "totalCount": 197,
+  "totalCount": 200,
   "hasMore": true
 }
