@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:27:33.347Z",
+  "generatedAt": "2026-12-19T09:28:35.160Z",
   "stories": [
     {
       "id": "89e8856a-3184-4652-baeb-a46533fbb1c5",
@@ -2562,6 +2562,25 @@
       ]
     },
     {
+      "id": "d58c05e2-b16b-481b-9859-3c733363035a",
+      "title": "Anthropic playbook describes always-on agents that wake for events and sleep between runs",
+      "summary": "An Anthropic playbook sets out a design for AI agents that work unattended, without an open chat. It uses timers for follow-ups, saved progress for resuming unfinished jobs, and a stored inbox so a replacement worker can recover waiting requests, per Geeky Gadgets.",
+      "importanceScore": 0.25,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-19T09:28:30.310Z",
+      "lastMeaningfulUpdateAt": "2026-12-19T09:28:30.310Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "New Anthropic Playbook Helps You Run Agents Without Open Chats",
+          "url": "https://www.geeky-gadgets.com/anthropic-always-on-agents-playbook/",
+          "publishedAt": "2026-12-19T09:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "e619c915-1e3e-43ce-8289-950eb2d5a166",
       "title": "Anthropic publishes policy principles for embedding independent evaluators inside frontier AI companies",
       "summary": "Anthropic published a set of policy principles on how independent evaluators could be embedded inside frontier AI companies, adding to the debate over third-party oversight of AI developers.",
@@ -2651,34 +2670,8 @@
         "model-release",
         "open-source"
       ]
-    },
-    {
-      "id": "abe1e3a1-32ba-4140-8ae9-250d298afa8d",
-      "title": "Adobe adds an AI kill switch to Photoshop, with Illustrator, InDesign, Premiere, and After Effects next",
-      "summary": "Adobe Photoshop now has a toggle that turns off its AI features for users who don't want them, and the same switch is coming to Illustrator, InDesign, Premiere, and After Effects (Engadget). Canva added a similar AI opt-out in November.",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-16T18:42:46.251Z",
-      "lastMeaningfulUpdateAt": "2026-12-16T18:42:46.251Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
-          "url": "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/",
-          "publishedAt": "2026-12-16T17:10:53.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Adobe Is Giving Artists an Off Switch for Its AI Obsession",
-          "url": "https://gizmodo.com/adobe-is-giving-artists-an-off-switch-for-its-ai-obsession-2000853477",
-          "publishedAt": "2026-12-16T19:55:07.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 130,
+  "totalCount": 129,
   "hasMore": true
 }
