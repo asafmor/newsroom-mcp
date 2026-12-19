@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:31:25.486Z",
+  "generatedAt": "2026-12-19T17:32:31.900Z",
   "stories": [
     {
       "id": "89e8856a-3184-4652-baeb-a46533fbb1c5",
@@ -687,6 +687,27 @@
       ],
       "tags": [
         "regulation"
+      ]
+    },
+    {
+      "id": "a7b040a7-8bb7-41ad-a538-86e0b69f1960",
+      "title": "Google releases Gemini Decision 2, a faster and more accurate decision model",
+      "summary": "Google released Gemini Decision 2, a new version of its decision model that Engadget reports is both faster and more accurate than Gemini Decision 1.",
+      "importanceScore": 0.55,
+      "relevanceScore": 0.92,
+      "firstSeenAt": "2026-12-19T17:32:24.107Z",
+      "lastMeaningfulUpdateAt": "2026-12-19T17:32:24.107Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Google released Gemini Decision 2 — here's what's new and better than before",
+          "url": "https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/",
+          "publishedAt": "2026-12-19T16:30:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "model-release"
       ]
     },
     {
@@ -2664,25 +2685,6 @@
       "tags": [
         "safety"
       ]
-    },
-    {
-      "id": "78a2b137-e8f4-42c2-b76c-82e3751e29f6",
-      "title": "Anna's Archive, the shadow library that fed AI, is now \"being devoured,\" Gizmodo reports",
-      "summary": "Anna's Archive, the shadow library that helped feed the AI industry, is now \"being devoured\" itself, Gizmodo reports, invoking the late open-internet activist Aaron Swartz. The feed carried no further details.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-17T21:04:05.246Z",
-      "lastMeaningfulUpdateAt": "2026-12-17T21:04:05.246Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Anna’s Archive, Which Fed the AI Behemoth, Is Now Being Devoured",
-          "url": "https://gizmodo.com/annas-archive-which-fed-the-ai-behemoth-is-now-being-devoured-2000853771",
-          "publishedAt": "2026-12-17T19:40:12.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
   "totalCount": 130,
