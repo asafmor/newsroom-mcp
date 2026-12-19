@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:28:35.160Z",
+  "generatedAt": "2026-12-19T11:29:35.657Z",
   "stories": [
     {
       "id": "89e8856a-3184-4652-baeb-a46533fbb1c5",
@@ -1610,6 +1610,13 @@
           "url": "https://www.geeky-gadgets.com/openai-chatgpt-dots-setup/",
           "publishedAt": "2026-12-18T12:47:00.000Z",
           "contribution": "background"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "ChatGPT Dot Setup Lets You Automate OpenAI Codex App Builds",
+          "url": "https://www.geeky-gadgets.com/openai-chatgpt-dot-app-building/",
+          "publishedAt": "2026-12-19T11:00:00.000Z",
+          "contribution": "background"
         }
       ],
       "tags": [
@@ -2520,6 +2527,27 @@
       "tags": []
     },
     {
+      "id": "b1a37049-b135-4289-a6ac-535ba644ce26",
+      "title": "WIRED essay: Dune's ban on \"thinking machines\" is a warning about AI weapons",
+      "summary": "In a WIRED essay, Jonathan Bratten argues that people today should share the Dune universe's hostility to AI weapons. Frank Herbert's novels are set in a world where \"thinking machines\" are banned, and the piece suggests 21st-century humans should pay attention.",
+      "importanceScore": 0.25,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-19T11:29:29.422Z",
+      "lastMeaningfulUpdateAt": "2026-12-19T11:29:29.422Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+          "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+          "publishedAt": "2026-12-19T11:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
       "id": "19ad82c0-ce70-4a04-a962-3eb82c3f11c0",
       "title": "Trump rejects global AI \"overregulation\" but keeps joint AI guardrails with China on the table ahead of Xi talks",
       "summary": "President Trump rejected global AI \"overregulation\" but said joint AI guardrails with China are still on the table, Gizmodo reports. He said he would discuss AI regulation with Chinese President Xi Jinping that night (December 15).",
@@ -2641,37 +2669,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "1a887af3-ac04-4903-ae54-bcab03ced87b",
-      "title": "Ai2's open vision-language model Molmo 3 gets segmentation and text-free pointing support in vLLM",
-      "summary": "Ai2 has added segmentation and text-free pointing for Molmo 3 to vLLM, the open-source inference engine. Molmo 3, released earlier in December, is an open vision-language model that adds 3D understanding and grounding.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-03T17:01:23.063Z",
-      "lastMeaningfulUpdateAt": "2026-12-17T21:03:49.793Z",
-      "sources": [
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-          "url": "https://huggingface.co/blog/allenai/molmo3",
-          "publishedAt": "2026-12-03T15:55:32.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-          "publishedAt": "2026-12-17T19:24:18.000Z",
-          "contribution": "meaningful-update"
-        }
-      ],
-      "tags": [
-        "model-release",
-        "open-source"
-      ]
     }
   ],
-  "totalCount": 129,
+  "totalCount": 130,
   "hasMore": true
 }
