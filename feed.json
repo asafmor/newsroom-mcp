@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:26:23.348Z",
+  "generatedAt": "2026-12-19T07:27:33.347Z",
   "stories": [
     {
       "id": "89e8856a-3184-4652-baeb-a46533fbb1c5",
@@ -1512,6 +1512,27 @@
       ]
     },
     {
+      "id": "6c94a0ed-3e4b-4280-8204-78909c0fb2fa",
+      "title": "Anthropic says it's expanding its safeguards on AI research",
+      "summary": "Anthropic published a post titled \"Expanding our safeguards on AI research.\" The feed carried only the title, so details on what the safeguards cover and how they're changing aren't available yet.",
+      "importanceScore": 0.55,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-19T07:27:26.397Z",
+      "lastMeaningfulUpdateAt": "2026-12-19T07:27:26.397Z",
+      "sources": [
+        {
+          "providerName": "Anthropic News",
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "publishedAt": "2026-12-18T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
+    {
       "id": "cd0c48ab-a7fe-494e-ac9f-a28ce30b4046",
       "title": "The US is weighing a mandate to remotely brick AI chips that reach blacklisted countries, and security experts and Nvidia hate it",
       "summary": "The US government is considering a mandate that would build a kill switch into AI chips, bricking them if they cross into blacklisted territories. WIRED reports that security experts, and Nvidia, call the idea a security nightmare.",
@@ -2656,29 +2677,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "669a2787-1588-4182-979c-51a60eb4cfcf",
-      "title": "Google adds new agentic features to Gemini and Gemini Live, including an \"Agent\" tab",
-      "summary": "Google introduced new agentic features for Gemini and Gemini Live, including a new \"Agent\" tab that keeps an agent's work in a single, continuous conversation.",
-      "importanceScore": 0.55,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-15T20:28:31.385Z",
-      "lastMeaningfulUpdateAt": "2026-12-15T20:28:31.385Z",
-      "sources": [
-        {
-          "providerName": "CNET AI",
-          "title": "Google Introduces New Agentic Features for Gemini and Gemini Live",
-          "url": "https://www.cnet.com/tech/services-and-software/google-introduces-new-agentic-features-for-gemini-and-gemini-live/",
-          "publishedAt": "2026-12-15T16:16:14.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
     }
   ],
-  "totalCount": 129,
+  "totalCount": 130,
   "hasMore": true
 }
