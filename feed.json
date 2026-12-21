@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T20:01:51.439Z",
+  "generatedAt": "2026-12-21T22:03:20.050Z",
   "stories": [
     {
       "id": "26fb54da-56cd-4296-8e4c-3f3a9784bb18",
       "title": "Senate unanimously passes a bill to curb AI chip exports amid China concerns",
-      "summary": "The US Senate unanimously passed a bill that would put tighter restrictions on exports of AI chips made by companies like Nvidia, amid concerns about China. Engadget reports lawmakers are fast-tracking the legislation.",
+      "summary": "The US Senate unanimously passed a bill tightening restrictions on exports of AI chips made by companies like Nvidia, amid concerns about China.\n\n- Lawmakers are fast-tracking the legislation (Engadget)\n- WIRED reports that the Jensen Huang scandal galvanized Congress to act, describing the measures as sweeping and designed to slow China's development of advanced AI",
       "importanceScore": 0.72,
       "relevanceScore": 0.9,
       "firstSeenAt": "2026-12-21T13:56:48.274Z",
@@ -15,6 +15,13 @@
           "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
           "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
           "publishedAt": "2026-12-21T12:34:08.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Wired AI",
+          "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+          "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+          "publishedAt": "2026-12-21T21:52:38.000Z",
           "contribution": "supporting"
         }
       ],
@@ -64,6 +71,13 @@
           "title": "OpenAI just announced a program that will give select companies access to its most advanced models",
           "url": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
           "publishedAt": "2026-12-21T17:17:57.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "OpenAI Is Ready to Democratize AI for the Filthy Rich",
+          "url": "https://gizmodo.com/openai-is-ready-to-democratize-ai-for-the-filthy-rich-2000854791",
+          "publishedAt": "2026-12-21T20:20:49.000Z",
           "contribution": "supporting"
         }
       ],
@@ -725,6 +739,25 @@
       ]
     },
     {
+      "id": "44fabf90-ad0a-4498-9447-dfa9f5d477f4",
+      "title": "Anthropic says it's time to bring back oral exams, warning AI can \"erode\" thinking",
+      "summary": "Anthropic is making the case for a return to oral exams and has warned that AI can \"erode\" thinking, Gizmodo reports. The feed carried no further detail on where the company set this out.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-21T22:03:12.142Z",
+      "lastMeaningfulUpdateAt": "2026-12-21T22:03:12.142Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Anthropic Thinks It’s Time to Bring Back Oral Exams",
+          "url": "https://gizmodo.com/anthropic-ai-erode-thinking-oral-exams-2000854735",
+          "publishedAt": "2026-12-21T21:40:57.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "9da528f9-d47f-44c4-81d1-df57e364ac91",
       "title": "AI-driven cyberattacks hit state unemployment websites, leaving some down for weeks",
       "summary": "AI-driven cyberattacks have hit US state unemployment websites, knocking some offline for weeks. Payments and claims are on pause in some states because of the outages, CNET reports.",
@@ -744,6 +777,25 @@
       "tags": [
         "safety"
       ]
+    },
+    {
+      "id": "02c027d0-949c-4936-9705-abc08130aa47",
+      "title": "Epic Games bans the use of its game code and content for AI training",
+      "summary": "Epic Games now bans the use of its game code and content for training AI, Engadget reports. The company is still using AI to make its own products.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-21T22:03:10.126Z",
+      "lastMeaningfulUpdateAt": "2026-12-21T22:03:10.126Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Epic Games bans the use of its game code and content for AI training",
+          "url": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
+          "publishedAt": "2026-12-21T21:33:20.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "5508024d-5b35-4dcb-a8f1-bb0063babac9",
@@ -2625,62 +2677,8 @@
       "tags": [
         "infrastructure"
       ]
-    },
-    {
-      "id": "b631be5d-a50a-4f2b-839b-22b8be620ee2",
-      "title": "Gemini's Mac computer-use agent, which acts in files and apps, is now free",
-      "summary": "Google's Gemini can now operate a Mac on a user's behalf, and the feature no longer requires a paid plan.\n\n- Users give Gemini commands, and it carries them out by working through their files and apps, which brings Gemini's computer-use agent to Apple's desktop\n- New: Computer Use in the Gemini Mac app no longer requires a paid subscription, so free users can now hand it repetitive tasks (Engadget)",
-      "importanceScore": 0.62,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-11-20T06:41:16.140Z",
-      "lastMeaningfulUpdateAt": "2026-12-16T04:33:33.070Z",
-      "sources": [
-        {
-          "providerName": "Mashable AI",
-          "title": "You Can Finally Use Google Gemini To Control Your MacBook",
-          "url": "https://in.mashable.com/tech/116374/you-can-finally-use-google-gemini-to-control-your-macbook",
-          "publishedAt": "2026-11-19T23:07:46.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "Google boosts Gemini's ability to do 'repetitive tasks' on its Mac app",
-          "url": "https://www.engadget.com/2322728/google-boosts-geminis-ability-to-do-repetitive-tasks-on-its-mac-app/",
-          "publishedAt": "2026-11-20T12:36:11.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
-          "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
-          "publishedAt": "2026-12-16T03:15:56.000Z",
-          "contribution": "meaningful-update"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
-    },
-    {
-      "id": "f242662f-2a03-40f7-8a2e-89e1a5073c0d",
-      "title": "Hands-on tests put Microsoft Copilot Cowork task costs at $0.75 to $7.54",
-      "summary": "Tests of Microsoft Copilot Cowork found individual tasks cost between $0.75 and $7.54 across inbox and presentation work. Follow-up requests count toward the same task, but each scheduled run is billed separately, so recurring jobs can add up, per Geeky Gadgets.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-18T13:15:42.614Z",
-      "lastMeaningfulUpdateAt": "2026-12-18T13:15:42.614Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Microsoft Copilot Cowork Tests Reveal the Real Cost of Your Tasks",
-          "url": "https://www.geeky-gadgets.com/microsoft-copilot-cowork-credit-costs/",
-          "publishedAt": "2026-12-18T11:47:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 135,
+  "totalCount": 134,
   "hasMore": true
 }
