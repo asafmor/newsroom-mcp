@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-21T09:53:16.295Z",
+  "generatedAt": "2026-12-21T11:55:16.855Z",
   "stories": [
+    {
+      "id": "08281246-5b02-4cb8-9889-71082f206d7a",
+      "title": "Wired gets a look at Huawei's Atlas 950, China's best attempt to catch Nvidia in AI hardware",
+      "summary": "Wired's Will Knight saw Huawei's Atlas 950 AI system in person, describing it as China's best attempt to catch up in the AI arms race against Nvidia and concluding it just might eventually work. Huawei has also developed a custom AI model to help companies use the machine.",
+      "importanceScore": 0.55,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-21T11:55:04.459Z",
+      "lastMeaningfulUpdateAt": "2026-12-21T11:55:04.459Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+          "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+          "publishedAt": "2026-12-21T10:45:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "infrastructure"
+      ]
+    },
     {
       "id": "89e8856a-3184-4652-baeb-a46533fbb1c5",
       "title": "Nvidia's board tells Congress that Bessent and at least two other Trump officials were involved in reinstating Jensen Huang",
@@ -44,6 +65,13 @@
           "url": "https://gizmodo.com/nvidia-we-had-no-choice-but-to-bring-back-its-philandering-ceo-2000854425",
           "publishedAt": "2026-12-18T22:23:33.000Z",
           "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Wired AI",
+          "title": "2026 Was the Year of ‘Too Big to Fire’",
+          "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+          "publishedAt": "2026-12-21T11:00:00.000Z",
+          "contribution": "background"
         }
       ],
       "tags": [
@@ -506,6 +534,13 @@
           "url": "https://www.geeky-gadgets.com/meta-muse-instagram-travel-itinerary/",
           "publishedAt": "2026-12-21T08:15:00.000Z",
           "contribution": "background"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Muse AI Beta Trades Ray-Ban Meta Calling for Visual Tasks",
+          "url": "https://www.geeky-gadgets.com/muse-ai-beta-missing-features/",
+          "publishedAt": "2026-12-21T10:47:00.000Z",
+          "contribution": "supporting"
         }
       ],
       "tags": [
@@ -762,7 +797,7 @@
     {
       "id": "a7b040a7-8bb7-41ad-a538-86e0b69f1960",
       "title": "Google releases Gemini Decision 2, a faster and more accurate decision model",
-      "summary": "Google released Gemini Decision 2, a new version of its decision model that Engadget reports is both faster and more accurate than Gemini Decision 1.",
+      "summary": "Google released Gemini Decision 2, a new version of its decision model that returns probabilities instead of text answers.\n\n- Google says answers arrive in 120-170 milliseconds\n- Accepts text, images, audio, video and PDFs together, so mixed material can be sorted without converting everything to text\n- Engadget reports it is both faster and more accurate than Gemini Decision 1",
       "importanceScore": 0.55,
       "relevanceScore": 0.92,
       "firstSeenAt": "2026-12-19T17:32:24.107Z",
@@ -773,6 +808,13 @@
           "title": "Google released Gemini Decision 2 — here's what's new and better than before",
           "url": "https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/",
           "publishedAt": "2026-12-19T16:30:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Google Gemini Decision 2 Swaps Text Answers for Probabilities",
+          "url": "https://www.geeky-gadgets.com/gemini-decision-2-multimodal-triage/",
+          "publishedAt": "2026-12-21T10:17:00.000Z",
           "contribution": "supporting"
         }
       ],
@@ -1698,6 +1740,28 @@
       ],
       "tags": [
         "product-launch"
+      ]
+    },
+    {
+      "id": "b5280bce-4850-4084-a02e-fbe4c36fbaa7",
+      "title": "Wired: the backlash against data centers shifted in 2026 from water and power to AI itself",
+      "summary": "In a year-end essay, Wired argues the opposition to data centers changed in 2026: after roughly two years of objections centered on their water and electricity use, people now also oppose the powerful AI that the data centers enable.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-21T11:55:00.092Z",
+      "lastMeaningfulUpdateAt": "2026-12-21T11:55:00.092Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "Why People Hate Data Centers This Time Around",
+          "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+          "publishedAt": "2026-12-21T11:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "opinion",
+        "infrastructure"
       ]
     },
     {
@@ -2689,50 +2753,8 @@
       "tags": [
         "opinion"
       ]
-    },
-    {
-      "id": "19ad82c0-ce70-4a04-a962-3eb82c3f11c0",
-      "title": "Trump rejects global AI \"overregulation\" but keeps joint AI guardrails with China on the table ahead of Xi talks",
-      "summary": "President Trump rejected global AI \"overregulation\" but said joint AI guardrails with China are still on the table, Gizmodo reports. He said he would discuss AI regulation with Chinese President Xi Jinping that night (December 15).",
-      "importanceScore": 0.55,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-16T00:31:18.629Z",
-      "lastMeaningfulUpdateAt": "2026-12-16T00:31:18.629Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Trump Rejects Global AI ‘Overregulation,’ but Joint AI Guardrails With China Still on Table",
-          "url": "https://gizmodo.com/trump-rejects-global-ai-overregulation-but-joint-ai-guardrails-with-china-still-on-table-2000853115",
-          "publishedAt": "2026-12-15T23:19:01.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "regulation"
-      ]
-    },
-    {
-      "id": "b3fdd1b7-166b-424f-b26e-456626528d30",
-      "title": "Anthropic advances Claude for Microsoft 365",
-      "summary": "Anthropic published an update on Claude for Microsoft 365, aimed at enterprise customers. The feed carried no further detail on what changed.",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-16T20:45:04.335Z",
-      "lastMeaningfulUpdateAt": "2026-12-16T20:45:04.335Z",
-      "sources": [
-        {
-          "providerName": "Claude Blog",
-          "title": "Advancing Claude for Microsoft 365",
-          "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
-          "publishedAt": "2026-12-16T00:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "enterprise-adoption"
-      ]
     }
   ],
-  "totalCount": 128,
+  "totalCount": 129,
   "hasMore": true
 }
