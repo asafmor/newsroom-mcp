@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:58:44.971Z",
+  "generatedAt": "2026-12-21T18:00:17.403Z",
   "stories": [
     {
       "id": "26fb54da-56cd-4296-8e4c-3f3a9784bb18",
@@ -24,8 +24,8 @@
     },
     {
       "id": "3f5797fc-f976-4275-a8d8-1c9c13b913fe",
-      "title": "OpenAI introduces Voyager, a program giving companies and researchers access to its next leaps in AI capabilities",
-      "summary": "OpenAI introduced Voyager, a new program that gives companies and researchers access to what it calls the next major leaps in AI capabilities, aimed at solving longstanding problems and achieving previously impossible results. The announcement gives no details yet on which models are included or who qualifies.",
+      "title": "OpenAI introduces Voyager, giving select companies early access to its most advanced models, starting with GPT-Ada",
+      "summary": "OpenAI introduced Voyager, a program that gives select companies and researchers access to what it calls the next major leaps in AI capabilities, aimed at solving longstanding problems. Engadget reports it starts with a limited rollout of the brand-new GPT-Ada.",
       "importanceScore": 0.6,
       "relevanceScore": 0.9,
       "firstSeenAt": "2026-12-21T15:58:35.007Z",
@@ -37,9 +37,18 @@
           "url": "https://openai.com/index/voyager",
           "publishedAt": "2026-12-21T14:00:00.000Z",
           "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "OpenAI just announced a program that will give select companies access to its most advanced models",
+          "url": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
+          "publishedAt": "2026-12-21T17:17:57.000Z",
+          "contribution": "supporting"
         }
       ],
-      "tags": []
+      "tags": [
+        "model-release"
+      ]
     },
     {
       "id": "07296521-90be-4bb6-a395-0d6f7ea77576",
@@ -1732,6 +1741,32 @@
       ]
     },
     {
+      "id": "f3b496f9-6b27-47d7-8c5b-7d5fa0c1724d",
+      "title": "Nvidia's Microduck robot posts move from sim-to-real obstacle avoidance to prompt-driven agentic control",
+      "summary": "Nvidia's Hugging Face blog series on the Microduck robot now covers agentic control: a new post, \"From Prompt to Action,\" takes it from a prompt to robot actions in Isaac Sim and on a Jetson Orin Nano. An earlier post covered a sim-to-real obstacle-avoidance workflow with Isaac Lab and the Newton physics engine. Neither feed item carried a description, so method details aren't available.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-11-24T18:24:03.287Z",
+      "lastMeaningfulUpdateAt": "2026-12-21T17:59:58.874Z",
+      "sources": [
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
+          "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
+          "publishedAt": "2026-11-24T16:34:13.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "publishedAt": "2026-12-21T17:08:49.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "cd0c48ab-a7fe-494e-ac9f-a28ce30b4046",
       "title": "The US is weighing a mandate to remotely brick AI chips that reach blacklisted countries, and security experts and Nvidia hate it",
       "summary": "The US government is considering a mandate that would build a kill switch into AI chips, bricking them if they cross into blacklisted territories. WIRED reports that security experts, and Nvidia, call the idea a security nightmare.",
@@ -1953,6 +1988,46 @@
       "tags": [
         "research",
         "safety"
+      ]
+    },
+    {
+      "id": "eb6d7c3a-13ad-4cae-b354-cd0d0066226c",
+      "title": "Creative AI hit an \"inflection point\" in 2026, CNET's year-end look finds",
+      "summary": "In a year-end feature, CNET says creative AI models improved a lot in 2026, \"for better or worse,\" moving past telltale flaws like extra fingers, and asks industry experts where the technology is headed next.",
+      "importanceScore": 0.25,
+      "relevanceScore": 0.65,
+      "firstSeenAt": "2026-12-21T18:00:03.116Z",
+      "lastMeaningfulUpdateAt": "2026-12-21T18:00:03.116Z",
+      "sources": [
+        {
+          "providerName": "CNET AI",
+          "title": "No More Extra Fingers: Creative AI Hit an ‘Inflection Point’ This Year",
+          "url": "https://www.cnet.com/tech/services-and-software/creative-ai-2026-editing-looking-ahead-agents/",
+          "publishedAt": "2026-12-21T14:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "0f29f409-d3aa-4852-932d-6e6debcfd3d1",
+      "title": "Timothée Chalamet uses SNL to call for AI guardrails",
+      "summary": "Timothée Chalamet used an appearance on Saturday Night Live to call for guardrails on AI. CNET notes the Dune star \"stopped short of calling for a Butlerian Jihad.\"",
+      "importanceScore": 0.25,
+      "relevanceScore": 0.5,
+      "firstSeenAt": "2026-12-21T18:00:01.117Z",
+      "lastMeaningfulUpdateAt": "2026-12-21T18:00:01.117Z",
+      "sources": [
+        {
+          "providerName": "CNET AI",
+          "title": "Timothée Chalamet Uses SNL to Call for AI Guardrails",
+          "url": "https://www.cnet.com/tech/services-and-software/timothee-chalamet-uses-snl-to-call-for-ai-guardrails/",
+          "publishedAt": "2026-12-21T17:46:05.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "opinion"
       ]
     },
     {
@@ -2599,67 +2674,8 @@
       "tags": [
         "infrastructure"
       ]
-    },
-    {
-      "id": "9d8768a1-ab7e-4609-abbf-c5b1c5397d86",
-      "title": "The Pentagon reportedly wants $50 billion for AI compute",
-      "summary": "The Pentagon is reportedly seeking $50 billion for AI compute, Gizmodo reports, a sign that the military's budget for AI as a weapon keeps growing. The source item is only a brief teaser, so it doesn't say who reported the request, over what period the money would be spent, or how it would be allocated.",
-      "importanceScore": 0.55,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-16T10:36:34.636Z",
-      "lastMeaningfulUpdateAt": "2026-12-16T10:36:34.636Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "The Pentagon Reportedly Wants $50 Billion for AI Compute",
-          "url": "https://gizmodo.com/the-pentagon-reportedly-wants-50-billion-for-ai-compute-2000853190",
-          "publishedAt": "2026-12-16T10:00:11.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "infrastructure"
-      ]
-    },
-    {
-      "id": "69998c2c-697e-4c19-b988-a2c29c98c982",
-      "title": "AI avatar accounts are remaking women creators' stolen videos to lure men to paid sites",
-      "summary": "Women creators say AI avatar accounts are taking their videos, bedrooms and all, and remaking them with AI-generated women to lure men to paid sites. Mashable talks to creators who found their own rooms and art reused this way on TikTok.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-18T07:10:34.675Z",
-      "lastMeaningfulUpdateAt": "2026-12-18T07:10:34.675Z",
-      "sources": [
-        {
-          "providerName": "Mashable AI",
-          "title": "AI Accounts Are Stealing Women Creators' Videos, Bedrooms And All",
-          "url": "https://in.mashable.com/digital-culture/117441/ai-accounts-are-stealing-women-creators-videos-bedrooms-and-all",
-          "publishedAt": "2026-12-17T10:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "ed0b89f8-88fe-4ddc-a18d-3b3deb101744",
-      "title": "The New York Times signs a multiyear AI content deal with Google",
-      "summary": "The New York Times entered a multiyear AI content partnership with Google that lets the search giant display real-time summaries and short excerpts of the newspaper's reporting.",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-15T20:28:29.394Z",
-      "lastMeaningfulUpdateAt": "2026-12-15T20:28:29.394Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "New York Times enters AI content partnership with Google",
-          "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
-          "publishedAt": "2026-12-15T19:30:36.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 130,
+  "totalCount": 133,
   "hasMore": true
 }
