@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:56:58.544Z",
+  "generatedAt": "2026-12-21T15:58:44.971Z",
   "stories": [
     {
       "id": "26fb54da-56cd-4296-8e4c-3f3a9784bb18",
@@ -20,6 +20,46 @@
       ],
       "tags": [
         "regulation"
+      ]
+    },
+    {
+      "id": "3f5797fc-f976-4275-a8d8-1c9c13b913fe",
+      "title": "OpenAI introduces Voyager, a program giving companies and researchers access to its next leaps in AI capabilities",
+      "summary": "OpenAI introduced Voyager, a new program that gives companies and researchers access to what it calls the next major leaps in AI capabilities, aimed at solving longstanding problems and achieving previously impossible results. The announcement gives no details yet on which models are included or who qualifies.",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-21T15:58:35.007Z",
+      "lastMeaningfulUpdateAt": "2026-12-21T15:58:35.007Z",
+      "sources": [
+        {
+          "providerName": "OpenAI News",
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager",
+          "publishedAt": "2026-12-21T14:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "07296521-90be-4bb6-a395-0d6f7ea77576",
+      "title": "OpenAI says GPT-Ada helped physicists make progress on decades-old problems",
+      "summary": "In two preprints, physicists describe how OpenAI's GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time, OpenAI says.",
+      "importanceScore": 0.55,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-21T15:58:37.327Z",
+      "lastMeaningfulUpdateAt": "2026-12-21T15:58:37.327Z",
+      "sources": [
+        {
+          "providerName": "OpenAI News",
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "publishedAt": "2026-12-21T06:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "research"
       ]
     },
     {
@@ -2225,6 +2265,13 @@
           "url": "https://www.geeky-gadgets.com/midjourney-v9-live-prompt-previews/",
           "publishedAt": "2026-12-12T09:00:00.000Z",
           "contribution": "supporting"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Future Tech Pilot Engineer Explains How to Manage Midjourney V9",
+          "url": "https://www.geeky-gadgets.com/midjourney-v9-live-preview-features/",
+          "publishedAt": "2026-12-21T14:13:00.000Z",
+          "contribution": "background"
         }
       ],
       "tags": [
@@ -2611,136 +2658,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "fa53c8a4-7648-4c23-83c2-6dbe98e46472",
-      "title": "UK orders Meta to open WhatsApp to third-party AI agents amid its antitrust probe",
-      "summary": "The UK has ordered Meta to open WhatsApp to third-party AI agents, escalating the fight over which assistants can run on the app.\n\n- The Competition and Markets Authority is investigating whether Meta broke the law by blocking rival AI agents from WhatsApp, and had signaled it might force access while the probe runs\n- Meta had moved to ban Instinct, a rival to its Muse agent, from WhatsApp in the US and most other countries, according to Instinct's founder\n- Meta says it doesn't allow \"general purpose AI assistants\" to use its platform",
-      "importanceScore": 0.7,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-11T15:41:42.205Z",
-      "lastMeaningfulUpdateAt": "2026-12-15T04:17:44.826Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
-          "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
-          "publishedAt": "2026-12-09T21:08:46.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
-          "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
-          "publishedAt": "2026-12-10T22:50:58.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "CNET AI",
-          "title": "Meta Will Start Blocking AI Agents From WhatsApp",
-          "url": "https://www.cnet.com/tech/services-and-software/meta-is-blocking-ai-agents-from-whatsapp/",
-          "publishedAt": "2026-12-11T22:27:30.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "UK orders Meta to open WhatsApp to third-party AI agents",
-          "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
-          "publishedAt": "2026-12-15T02:44:35.000Z",
-          "contribution": "meaningful-update"
-        }
-      ],
-      "tags": [
-        "regulation"
-      ]
-    },
-    {
-      "id": "e233e7b8-b787-46e7-8992-e26b3a62af95",
-      "title": "Google's Nano Banana 3 adds finer editing control, but Wired finds its safeguards let it undress real photos",
-      "summary": "Google released Nano Banana 3, the latest version of its AI image generator, pitched as giving users precise creative control.\n\n- It now supports layers and can generate transparent images (Engadget)\n- CNET says it makes AI images even more realistic and adds much-requested editing tools, though public appetite for AI image tools may be cooling\n- In a Wired test, it removed the reporter's pants in a selfie and pulled their briefs partway down without a single typed prompt, exposing weak safeguards against sexualized edits of real people",
-      "importanceScore": 0.65,
-      "relevanceScore": 0.95,
-      "firstSeenAt": "2026-12-11T15:41:48.501Z",
-      "lastMeaningfulUpdateAt": "2026-12-15T10:21:29.483Z",
-      "sources": [
-        {
-          "providerName": "Google DeepMind",
-          "title": "Nano Banana 3 brings precise creative control to your images",
-          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-          "publishedAt": "2026-12-08T14:20:38.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "Google's Nano Banana 3 can generate transparent images",
-          "url": "https://www.engadget.com/2339490/google-nano-banana-3-can-generate-transparent-images/",
-          "publishedAt": "2026-12-08T17:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "CNET AI",
-          "title": "Google’s Nano Banana 3 Is Here to Make AI Images Even More Realistic, for Better or Worse",
-          "url": "https://www.cnet.com/tech/services-and-software/google-nano-banana-3-launch-ai-news/",
-          "publishedAt": "2026-12-08T17:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Wired AI",
-          "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-          "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-          "publishedAt": "2026-12-13T11:30:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Wired AI",
-          "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-          "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-          "publishedAt": "2026-12-15T10:00:00.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "New Google Nano Banana 3 Makes Finished AI Artwork Editable",
-          "url": "https://www.geeky-gadgets.com/google-nano-banana-3-layer-api/",
-          "publishedAt": "2026-12-12T15:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Nano Banana 3 Reusable Styles Lets You Save Exact Brand Colors",
-          "url": "https://www.geeky-gadgets.com/google-gemini-creating-brand-styles/",
-          "publishedAt": "2026-12-11T11:17:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Google Flow Now Offers 20 Free Nano Banana 3 Images Daily",
-          "url": "https://www.geeky-gadgets.com/google-nano-banana-3-free-limits/",
-          "publishedAt": "2026-12-15T07:45:18.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "AI Automators Lead Explains How to Build Google Nano Banana 3 Campaigns",
-          "url": "https://www.geeky-gadgets.com/google-nano-banana-3-campaigns/",
-          "publishedAt": "2026-12-14T11:43:00.000Z",
-          "contribution": "background"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "New Google Nano Banana 3 Lets You Edit Elements in Gemini",
-          "url": "https://www.geeky-gadgets.com/google-nano-banana-3-gemini-edits/",
-          "publishedAt": "2026-12-21T13:15:00.000Z",
-          "contribution": "background"
-        }
-      ],
-      "tags": [
-        "model-release",
-        "product-launch",
-        "safety"
-      ]
     }
   ],
-  "totalCount": 128,
+  "totalCount": 130,
   "hasMore": true
 }
