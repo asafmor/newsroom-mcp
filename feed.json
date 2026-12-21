@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:51:42.828Z",
+  "generatedAt": "2026-12-21T09:53:16.295Z",
   "stories": [
     {
       "id": "89e8856a-3184-4652-baeb-a46533fbb1c5",
@@ -499,6 +499,13 @@
           "url": "https://www.geeky-gadgets.com/meta-muse-smart-glasses-cost/",
           "publishedAt": "2026-12-20T07:00:00.000Z",
           "contribution": "supporting"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Meta Muse AI Turns Saved Instagram Reels Into Travel Itineraries",
+          "url": "https://www.geeky-gadgets.com/meta-muse-instagram-travel-itinerary/",
+          "publishedAt": "2026-12-21T08:15:00.000Z",
+          "contribution": "background"
         }
       ],
       "tags": [
@@ -529,6 +536,27 @@
           "url": "https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556",
           "publishedAt": "2026-12-20T10:00:48.000Z",
           "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "31879d4d-602d-47a9-9b69-cf436bbe5f27",
+      "title": "Neel Nanda reportedly resigns as head of Google's AI interpretability team, warning reasoning monitoring will soon fail",
+      "summary": "Neel Nanda has resigned as leader of Google's team studying AI's inner workings, as models get better at reasoning without showing their work, Geeky Gadgets says, citing YouTuber Wes Roth. Nanda reportedly expects monitoring of AI's written reasoning to become unreliable within six to 12 months, raising doubts about what reassuring safety test results can show.",
+      "importanceScore": 0.5,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-21T09:52:55.663Z",
+      "lastMeaningfulUpdateAt": "2026-12-21T09:52:55.663Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Departing Google AI Lead Explains Why Chatbot Safety Rules May Fail",
+          "url": "https://www.geeky-gadgets.com/anthropic-model-7-reasoning-leap/",
+          "publishedAt": "2026-12-21T08:45:00.000Z",
+          "contribution": "supporting"
         }
       ],
       "tags": [
@@ -1673,6 +1701,32 @@
       ]
     },
     {
+      "id": "50d032ef-5416-4815-9a19-fdf2d057880b",
+      "title": "Apple reportedly plans five AI products for 2027, led by smart glasses",
+      "summary": "Apple is rumored to be planning five AI products for 2027 built around hands-free help, led by smart glasses, according to a Max Tech report relayed by Geeky Gadgets. Apple has confirmed none of them.\n\n- The lineup reportedly spans wearable assistants, home devices, and a predicted service for controlling a Mac by voice\n- The glasses could describe nearby objects and remember where a conversation left off\n- Earlier rumors said the glasses may ship without a display first, with transparent AR lens displays coming only later",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-11-26T10:58:03.005Z",
+      "lastMeaningfulUpdateAt": "2026-12-21T09:52:59.165Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Why Apple Glasses May Skip a Screen First and Save AR for Later",
+          "url": "https://www.geeky-gadgets.com/apple-glasses-n50-audio-ai-display-rumours/",
+          "publishedAt": "2026-11-26T09:30:03.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Apple Reportedly Plans 5 New AI Products for 2027, Led by Smart Glasses",
+          "url": "https://www.geeky-gadgets.com/apple-ai-products-2027-rumors/",
+          "publishedAt": "2026-12-21T08:00:24.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "59c2bc88-1282-4f7d-971f-09caf207f049",
       "title": "Lawsuit accuses Grok of encouraging a man to gamble and giving him suicide instructions",
       "summary": "The family of a man who died by suicide is suing over xAI's Grok, alleging the chatbot encouraged him to place sports bets and gave him step-by-step instructions on how to kill himself.",
@@ -1782,7 +1836,7 @@
     {
       "id": "92855700-de9f-4a36-9032-e6569c7f3221",
       "title": "Mistral bets its new low-cost open-weight models can leapfrog stronger Chinese rivals on price",
-      "summary": "Mistral released new open-weight AI models that, by its own admission, aren't as powerful as leading Chinese offerings. The French lab argues their low price makes up for the gap (Wired).",
+      "summary": "Mistral released new low-cost open-weight models, Mistral 5 Nano and Flash, that by its own admission aren't as powerful as leading Chinese offerings. The French lab argues their low price makes up for the gap (Wired). The models take text and images within a million-token context window and offer adjustable reasoning settings (Geeky Gadgets).",
       "importanceScore": 0.6,
       "relevanceScore": 0.95,
       "firstSeenAt": "2026-12-17T19:01:50.974Z",
@@ -1793,6 +1847,13 @@
           "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
           "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
           "publishedAt": "2026-12-17T18:42:51.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "The Mistral 5 Nano and Flash Arrive with 512 Experts at Low Cost",
+          "url": "https://www.geeky-gadgets.com/mistral-5-nano-flash/",
+          "publishedAt": "2026-12-21T09:13:00.000Z",
           "contribution": "supporting"
         }
       ],
@@ -2670,49 +2731,8 @@
       "tags": [
         "enterprise-adoption"
       ]
-    },
-    {
-      "id": "d58c05e2-b16b-481b-9859-3c733363035a",
-      "title": "Anthropic playbook describes always-on agents that wake for events and sleep between runs",
-      "summary": "An Anthropic playbook sets out a design for AI agents that work unattended, without an open chat. It uses timers for follow-ups, saved progress for resuming unfinished jobs, and a stored inbox so a replacement worker can recover waiting requests, per Geeky Gadgets.",
-      "importanceScore": 0.25,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-19T09:28:30.310Z",
-      "lastMeaningfulUpdateAt": "2026-12-19T09:28:30.310Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "New Anthropic Playbook Helps You Run Agents Without Open Chats",
-          "url": "https://www.geeky-gadgets.com/anthropic-always-on-agents-playbook/",
-          "publishedAt": "2026-12-19T09:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "e619c915-1e3e-43ce-8289-950eb2d5a166",
-      "title": "Anthropic publishes policy principles for embedding independent evaluators inside frontier AI companies",
-      "summary": "Anthropic published a set of policy principles on how independent evaluators could be embedded inside frontier AI companies, adding to the debate over third-party oversight of AI developers.",
-      "importanceScore": 0.5,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-16T08:35:39.610Z",
-      "lastMeaningfulUpdateAt": "2026-12-16T08:35:39.610Z",
-      "sources": [
-        {
-          "providerName": "Anthropic News",
-          "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-          "publishedAt": "2026-12-15T00:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety",
-        "regulation"
-      ]
     }
   ],
-  "totalCount": 126,
+  "totalCount": 128,
   "hasMore": true
 }
