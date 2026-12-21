@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:48:18.743Z",
+  "generatedAt": "2026-12-21T03:49:31.173Z",
   "stories": [
     {
       "id": "89e8856a-3184-4652-baeb-a46533fbb1c5",
@@ -1971,6 +1971,25 @@
       ]
     },
     {
+      "id": "e49adc76-a870-4570-99fb-daf3a28ebf98",
+      "title": "Sarvam AI offers people with disabilities in India free lifetime access to its Indus platform",
+      "summary": "Indian AI startup Sarvam launched Sarvam Empower, a program giving people with disabilities in India free lifetime access to its Indus platform and several of its other AI tools, Mashable India reports.",
+      "importanceScore": 0.25,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-21T03:49:26.273Z",
+      "lastMeaningfulUpdateAt": "2026-12-21T03:49:26.273Z",
+      "sources": [
+        {
+          "providerName": "Mashable AI",
+          "title": "Sarvam AI Announces Lifetime Free Access For Physically Challenged Users: How To Apply",
+          "url": "https://in.mashable.com/tech/117495/sarvam-ai-announces-lifetime-free-access-for-physically-challenged-users-how-to-apply",
+          "publishedAt": "2026-12-21T03:24:55.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "fb064b46-0c90-4619-8b28-a1889f658ddc",
       "title": "Anthropic lets businesses offer zero data retention with Enterprise Frontier Safeguards to their own eligible customers",
       "summary": "Anthropic is extending its zero data retention option, telling businesses they can now offer it to their own eligible customers.\n\n- The option, zero data retention with Enterprise Frontier Safeguards, launched in beta in November\n- It softened Anthropic's data retention policy for its Mythos and Fable models\n- Enterprise customers can keep prompts and responses on their own servers",
@@ -2692,29 +2711,8 @@
         "safety",
         "regulation"
       ]
-    },
-    {
-      "id": "fd499c5e-f700-40cd-8add-2664786dc6a0",
-      "title": "Anthropic disrupts the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine",
-      "summary": "Anthropic says it disrupted an operation that used Claude in deceptive recruiting for Russia's war in Ukraine, the latest in its public reports on misuse of its models.",
-      "importanceScore": 0.5,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-16T08:35:37.355Z",
-      "lastMeaningfulUpdateAt": "2026-12-16T08:35:37.355Z",
-      "sources": [
-        {
-          "providerName": "Anthropic News",
-          "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-          "publishedAt": "2026-12-15T00:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
     }
   ],
-  "totalCount": 126,
+  "totalCount": 127,
   "hasMore": true
 }
