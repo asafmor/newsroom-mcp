@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:12:06.614Z",
+  "generatedAt": "2026-12-22T12:13:56.631Z",
   "stories": [
     {
       "id": "83ee2dc6-8c6f-4a6a-b7ca-edf7424118bb",
@@ -991,6 +991,25 @@
           "title": "Epic Games bans the use of its game code and content for AI training",
           "url": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
           "publishedAt": "2026-12-21T21:33:20.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "6cfcd492-a2d5-4c83-9824-ed07515beae3",
+      "title": "MIT Technology Review answers five \"existential questions\" about AI in science",
+      "summary": "An MIT Technology Review feature takes on five big questions about AI's role in scientific research. It opens with Adam, a mid-2000s robot scientist with three mechanical arms, a centrifuge, and an AI \"brain\" that was set to work on unknown facets of yeast genetics. The feed carried only the opening, so the questions themselves aren't available yet.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-22T12:13:46.466Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T12:13:46.466Z",
+      "sources": [
+        {
+          "providerName": "MIT AI",
+          "title": "AI in science: 5 existential questions, answered",
+          "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+          "publishedAt": "2026-12-22T10:00:00.000Z",
           "contribution": "supporting"
         }
       ],
@@ -2067,6 +2086,27 @@
       ]
     },
     {
+      "id": "5077edb5-c6dc-4148-924a-878c1b053646",
+      "title": "Wired argues audiences don't want AI in movies, and Hollywood should listen",
+      "summary": "A Wired column argues moviegoers are rejecting AI-made content. It points out that some of 2026's biggest box-office hits, including The Odyssey, Backrooms, and Dune: Part Three, looked nothing like the AI \"slop\" filling social media feeds, and says filmmakers should take note.",
+      "importanceScore": 0.25,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-22T12:13:49.135Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T12:13:49.135Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+          "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+          "publishedAt": "2026-12-22T11:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
       "id": "e993439e-41b4-47b0-ace9-6eed906f44aa",
       "title": "OpenAI expands Dots personal agents to all ChatGPT Plus subscribers and the Apple Watch",
       "summary": "OpenAI keeps widening access to Dots, its proactive personal agents, now bringing them to the wrist with ChatGPT for the Apple Watch.\n\n- New: OpenAI rolled out a ChatGPT app for the Apple Watch that gives access to Dots (Engadget)\n- Dots became available to all $20-per-month ChatGPT Plus subscribers worldwide, two weeks after testing began on that tier\n- OpenAI pitches Dots as a proactive assistant that handles everyday tasks and works across your apps, at home and at work\n- Pro and Plus users also got ChatGPT's redesigned mobile app\n- CNET says the gap between free and paying ChatGPT users is widening, with OpenAI betting agents will persuade people to pay",
@@ -2626,56 +2666,6 @@
       ],
       "tags": [
         "enterprise-adoption"
-      ]
-    },
-    {
-      "id": "8b8e2151-620e-485d-b33b-eafe26f5b147",
-      "title": "Anthropic case study: Morgan Stanley uses Claude agents to investigate financial exceptions in fund administration",
-      "summary": "Morgan Stanley worked with Anthropic to build Claude agents that trace information and investigate exceptions, according to an Anthropic customer story. The goal is to free finance and fund specialists for work that requires their judgment.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-12-18T17:18:45.666Z",
-      "lastMeaningfulUpdateAt": "2026-12-18T17:18:45.666Z",
-      "sources": [
-        {
-          "providerName": "Claude Blog",
-          "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
-          "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
-          "publishedAt": "2026-12-18T00:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "enterprise-adoption"
-      ]
-    },
-    {
-      "id": "0373558a-789f-4227-b897-9bece6ba6f5c",
-      "title": "Midjourney V9 launches with live previews as you type and 4K upscaling",
-      "summary": "Midjourney released V9 of its image-generation model.\n\n- Free live previews of your image as you type, including across styles and moodboards\n- Upscaling to 4096 pixels, with visible fine detail such as skin texture\n- A Thinking mode aimed at more coherent results",
-      "importanceScore": 0.5,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-17T17:00:06.845Z",
-      "lastMeaningfulUpdateAt": "2026-12-17T17:00:06.845Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Midjourney V9 Launches: 4K Upscaling, Image Previews While You Type and More",
-          "url": "https://www.geeky-gadgets.com/midjourney-v9-live-prompt-previews/",
-          "publishedAt": "2026-12-12T09:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Future Tech Pilot Engineer Explains How to Manage Midjourney V9",
-          "url": "https://www.geeky-gadgets.com/midjourney-v9-live-preview-features/",
-          "publishedAt": "2026-12-21T14:13:00.000Z",
-          "contribution": "background"
-        }
-      ],
-      "tags": [
-        "model-release",
-        "product-launch"
       ]
     }
   ],
