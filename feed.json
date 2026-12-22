@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:05:14.340Z",
+  "generatedAt": "2026-12-22T02:06:54.048Z",
   "stories": [
     {
       "id": "83ee2dc6-8c6f-4a6a-b7ca-edf7424118bb",
@@ -20,6 +20,41 @@
       ],
       "tags": [
         "model-release"
+      ]
+    },
+    {
+      "id": "26fb54da-56cd-4296-8e4c-3f3a9784bb18",
+      "title": "AI chip export control bill heads to Trump's desk after a 331-0 House vote",
+      "summary": "The House passed a bill tightening AI chip export controls 331 to 0, sending it to President Trump's desk.\n\n- The Senate had already passed the legislation unanimously, amid concerns about China\n- The bill tightens restrictions on exports of AI chips made by companies like Nvidia\n- Gizmodo says the unanimous passage is a sign a veto might not work\n- WIRED reports that the Jensen Huang scandal galvanized Congress to act, describing the measures as sweeping and designed to slow China's development of advanced AI",
+      "importanceScore": 0.78,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-21T13:56:48.274Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T02:06:42.606Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
+          "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
+          "publishedAt": "2026-12-21T12:34:08.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Wired AI",
+          "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+          "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+          "publishedAt": "2026-12-21T21:52:38.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Chip Export Control Bill Goes to Trump’s Desk After 331-to-Zero Vote in House",
+          "url": "https://gizmodo.com/chip-export-control-bill-goes-to-trumps-desk-after-331-to-zero-vote-in-house-2000855095",
+          "publishedAt": "2026-12-22T01:25:16.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "regulation"
       ]
     },
     {
@@ -76,34 +111,6 @@
       ],
       "tags": [
         "safety"
-      ]
-    },
-    {
-      "id": "26fb54da-56cd-4296-8e4c-3f3a9784bb18",
-      "title": "Senate unanimously passes a bill to curb AI chip exports amid China concerns",
-      "summary": "The US Senate unanimously passed a bill tightening restrictions on exports of AI chips made by companies like Nvidia, amid concerns about China.\n\n- Lawmakers are fast-tracking the legislation (Engadget)\n- WIRED reports that the Jensen Huang scandal galvanized Congress to act, describing the measures as sweeping and designed to slow China's development of advanced AI",
-      "importanceScore": 0.72,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-21T13:56:48.274Z",
-      "lastMeaningfulUpdateAt": "2026-12-21T13:56:48.274Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
-          "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
-          "publishedAt": "2026-12-21T12:34:08.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Wired AI",
-          "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-          "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-          "publishedAt": "2026-12-21T21:52:38.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "regulation"
       ]
     },
     {
@@ -862,6 +869,25 @@
           "title": "Anthropic Thinks It’s Time to Bring Back Oral Exams",
           "url": "https://gizmodo.com/anthropic-ai-erode-thinking-oral-exams-2000854735",
           "publishedAt": "2026-12-21T21:40:57.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "ac32ceae-2a84-470f-8af9-860adfbfc05b",
+      "title": "Cryptography research group IACR calls for \"fair and non-discriminatory\" access to AI tools",
+      "summary": "The International Association for Cryptologic Research is calling for \"fair and non-discriminatory\" access to AI, Gizmodo reports. The group says existing inequalities will deepen if AI tools for cryptography research are not dispersed more broadly.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-12-22T02:06:44.611Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T02:06:44.611Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Cryptography Group Calls for ‘Fair and Non-Discriminatory’ AI Access",
+          "url": "https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048",
+          "publishedAt": "2026-12-22T02:00:06.000Z",
           "contribution": "supporting"
         }
       ],
@@ -2658,29 +2684,8 @@
       "tags": [
         "open-source"
       ]
-    },
-    {
-      "id": "4187661a-abc4-4b0b-bcbb-592a04d92dbd",
-      "title": "Google DeepMind introduces Gemini Titanium for frontier cyber defense",
-      "summary": "Google DeepMind published \"Advancing frontier cyber defense with Gemini Titanium,\" presenting Gemini Titanium as its push on AI-driven cyber defense. The feed carried only the title, so details on the model's capabilities, access, and safeguards aren't available yet.",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-16T16:40:53.208Z",
-      "lastMeaningfulUpdateAt": "2026-12-16T16:40:53.208Z",
-      "sources": [
-        {
-          "providerName": "Google DeepMind",
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-          "publishedAt": "2026-12-16T16:00:35.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
     }
   ],
-  "totalCount": 134,
+  "totalCount": 135,
   "hasMore": true
 }
