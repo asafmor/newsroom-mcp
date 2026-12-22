@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:17:47.242Z",
+  "generatedAt": "2026-12-22T18:18:47.593Z",
   "stories": [
     {
       "id": "83ee2dc6-8c6f-4a6a-b7ca-edf7424118bb",
@@ -152,6 +152,28 @@
         }
       ],
       "tags": []
+    },
+    {
+      "id": "15ba05fd-fafc-4883-8f39-18582e740d47",
+      "title": "Anthropic's new open-source patch report shows Claude writing better vulnerability fixes, but defenders still swamped",
+      "summary": "Anthropic's latest report on patching open-source software finds Claude is getting better at writing decent fixes for vulnerabilities, not just finding bugs, Wired reports. The bad news: the latest numbers show defenders are still overwhelmed by the volume of flaws.",
+      "importanceScore": 0.5,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-22T18:18:38.639Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T18:18:38.639Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+          "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+          "publishedAt": "2026-12-22T18:00:43.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "research",
+        "safety"
+      ]
     },
     {
       "id": "78463dbb-7bb7-4569-9112-1b0bfac30176",
@@ -853,6 +875,13 @@
           "title": "Muse AI Beta Trades Ray-Ban Meta Calling for Visual Tasks",
           "url": "https://www.geeky-gadgets.com/muse-ai-beta-missing-features/",
           "publishedAt": "2026-12-21T10:47:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "CNET AI",
+          "title": "Meta Muse Charm Review: The AI Agent Device You Knew You Didn’t Need",
+          "url": "https://www.cnet.com/tech/services-and-software/meta-ai-muse-charm-review/",
+          "publishedAt": "2026-12-22T14:00:14.000Z",
           "contribution": "supporting"
         }
       ],
@@ -2531,134 +2560,8 @@
         "model-release",
         "open-source"
       ]
-    },
-    {
-      "id": "d5403200-dabd-41ac-b076-981df239c0c9",
-      "title": "Google will pay $1B to settle an FTC case over AI and child privacy, and let schools use Search without Gemini",
-      "summary": "Google agreed to pay $1 billion to settle an FTC case involving AI and child privacy. The deal also lets parents and schools use its search engine without Gemini or AI Overviews (Engadget).\n\n- That concession addresses a months-long backlash: Google had threatened that schools dropping its AI would lose Search too, since AI Overviews are built into Search, then tried to walk the policy back\n- Parents sued Google for \"strong-arming\" schools into AI, and the Alphabet Workers Union objected to bundling its AI tools with Search\n- New York City, Los Angeles, and Chicago, America's three largest school districts, discussed alternatives to Google\n- NYC mayor Zohran Mamdani and former FTC chair Lina Khan accused Google of acting as an unregulated monopoly, and DuckDuckGo courted frustrated schools",
-      "importanceScore": 0.75,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-11-03T18:08:07.088Z",
-      "lastMeaningfulUpdateAt": "2026-12-16T18:42:44.294Z",
-      "sources": [
-        {
-          "providerName": "TechCrunch AI",
-          "title": "Google will let schools disable its AI tools, but not without sacrificing Search",
-          "url": "https://techcrunch.com/2026/11/03/google-will-let-schools-disable-its-ai-tools-but-not-without-sacrificing-search/",
-          "publishedAt": "2026-11-03T16:30:34.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "Google says students in schools that ban AI won't have access to Search",
-          "url": "https://www.engadget.com/2305432/google-says-that-students-in-schools-that-ban-ai-wont-have-access-to-search/",
-          "publishedAt": "2026-11-03T17:10:43.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Google Is Holding Its Search Engine Hostage From Schools That Don’t Want AI",
-          "url": "https://gizmodo.com/google-is-holding-its-search-engine-hostage-from-schools-that-dont-want-ai-2000834544",
-          "publishedAt": "2026-11-03T19:45:15.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "CNET AI",
-          "title": "Google Is Forcing Schools to Choose Between Its Search Engine and AI",
-          "url": "https://www.cnet.com/tech/services-and-software/google-forcing-schools-choose-between-search-engine-ai/",
-          "publishedAt": "2026-11-04T00:30:16.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "TechCrunch AI",
-          "title": "Google faces backlash for plan that would turn off Search for schools that restrict AI",
-          "url": "https://techcrunch.com/2026/11/04/google-faces-backlash-for-plan-that-would-turn-off-search-for-schools-that-restrict-ai/",
-          "publishedAt": "2026-11-04T16:17:22.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Wired AI",
-          "title": "Google Is Forcing AI Overviews in Classrooms. Schools Are Searching for a Way Out",
-          "url": "https://www.wired.com/story/google-is-forcing-ai-overviews-in-classrooms-schools-are-searching-for-a-way-out/",
-          "publishedAt": "2026-11-04T20:06:21.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "TechCrunch AI",
-          "title": "DuckDuckGo pitches itself to schools amid backlash over Google’s AI policy",
-          "url": "https://techcrunch.com/2026/11/04/duckduckgo-pitches-itself-to-schools-amid-backlash-over-googles-ai-policy/",
-          "publishedAt": "2026-11-04T19:29:52.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Google Tries to Walk Back Controversial School AI Policy Following Political Backlash",
-          "url": "https://gizmodo.com/google-tries-to-walk-back-controversial-school-ai-policy-following-political-backlash-2000834986",
-          "publishedAt": "2026-11-04T21:15:17.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "NYC, LA, and Chicago School Districts All Discussing Alternatives to AI-Pilled Google",
-          "url": "https://gizmodo.com/nyc-la-and-chicago-school-districts-all-discussing-alternatives-to-ai-pilled-google-2000842174",
-          "publishedAt": "2026-11-19T10:00:17.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "Employees call out Google over AI Search in schools",
-          "url": "https://www.engadget.com/2322304/employees-call-out-google-over-ai-search-in-schools/",
-          "publishedAt": "2026-11-19T20:00:12.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Google Employees Petition to Let Schools Use Search Without AI",
-          "url": "https://gizmodo.com/google-employees-petition-to-let-schools-use-search-without-ai-2000842549",
-          "publishedAt": "2026-11-20T03:06:47.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Parents Sue Google for Trying to ‘Strongarm’ Schools Into Using AI",
-          "url": "https://gizmodo.com/parents-sue-google-for-trying-to-strongarm-schools-into-using-ai-2000848090",
-          "publishedAt": "2026-12-02T17:40:32.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
-          "url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
-          "publishedAt": "2026-12-16T18:06:54.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Google’s Attempt to Force AI on Students Turns Into a Billion-Dollar Boondoggle",
-          "url": "https://gizmodo.com/googles-attempt-to-force-ai-on-students-turns-into-a-billion-dollar-boondoggle-2000853565",
-          "publishedAt": "2026-12-16T21:40:26.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "CNET AI",
-          "title": "Google Agrees to Let Schools Use Search Without AI in $1B Settlement With FTC",
-          "url": "https://www.cnet.com/tech/services-and-software/google-ftc-settlement-schools-opt-out-ai-search/",
-          "publishedAt": "2026-12-16T23:16:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Mashable AI",
-          "title": "Google Will Turn Off AI Search Features For Schools, Child Accounts",
-          "url": "https://in.mashable.com/tech-industry/117402/google-will-turn-off-ai-search-features-for-schools-child-accounts",
-          "publishedAt": "2026-12-16T18:53:01.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "regulation"
-      ]
     }
   ],
-  "totalCount": 140,
+  "totalCount": 136,
   "hasMore": true
 }
