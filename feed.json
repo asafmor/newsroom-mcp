@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:08:22.390Z",
+  "generatedAt": "2026-12-22T06:09:39.109Z",
   "stories": [
     {
       "id": "83ee2dc6-8c6f-4a6a-b7ca-edf7424118bb",
@@ -873,6 +873,27 @@
         }
       ],
       "tags": []
+    },
+    {
+      "id": "d1da3745-40b7-4988-9fa8-4ee9ee4b7592",
+      "title": "Google Gemini adds a free tool to import chat history from ChatGPT and Claude",
+      "summary": "Google announced a free Gemini feature that lets ChatGPT and Claude users transfer their chat history into Gemini. It's open to users 18 and older who have Personalisation enabled, under Settings > Import memory to Gemini (Mashable).",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-22T06:09:34.453Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T06:09:34.453Z",
+      "sources": [
+        {
+          "providerName": "Mashable AI",
+          "title": "Here's How Google Gemini's New Chat History Transfer Feature Works For ChatGPT And Claude Users",
+          "url": "https://in.mashable.com/tech/117535/heres-how-google-geminis-new-chat-history-transfer-feature-works-for-chatgpt-and-claude-users",
+          "publishedAt": "2026-12-22T04:32:31.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
+      ]
     },
     {
       "id": "ac32ceae-2a84-470f-8af9-860adfbfc05b",
@@ -2663,29 +2684,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "c17e715f-f280-4fc5-b04e-336bf0aa5cea",
-      "title": "MCP's official Swift SDK hits 1.0 and Tier 1 status, now co-maintained with Apple",
-      "summary": "The official Swift SDK for the Model Context Protocol reached version 1.0 and Tier 1 status, joining the TypeScript, Python, C#, Go, Rust, and Ruby SDKs.\n\n- Apple engineers joined as maintainers in October and wrote most of the 1.0 release, building on a community project started in February 2025\n- Fully supports the 2026-07-28 spec, including the stateless lifecycle, multi round-trip requests, and the Tasks, Skills, Server Cards, and MCP Apps extensions\n- Tier 1 means a 100% conformance-test pass rate, day-one support for new spec versions, and critical bugs fixed within a week\n- Runs on Linux and every Apple platform; Windows isn't supported yet, and the Events extension is next",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-17T23:05:45.510Z",
-      "lastMeaningfulUpdateAt": "2026-12-17T23:05:45.510Z",
-      "sources": [
-        {
-          "providerName": "MCP Blog",
-          "title": "The Official Swift SDK for MCP Reaches Tier 1",
-          "url": "https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1/",
-          "publishedAt": "2026-12-17T09:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "open-source"
-      ]
     }
   ],
-  "totalCount": 135,
+  "totalCount": 132,
   "hasMore": true
 }
