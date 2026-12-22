@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:18:47.593Z",
+  "generatedAt": "2026-12-22T20:20:00.072Z",
   "stories": [
     {
       "id": "83ee2dc6-8c6f-4a6a-b7ca-edf7424118bb",
@@ -58,6 +58,27 @@
       ]
     },
     {
+      "id": "224f7dab-3ecb-4568-83eb-1ee4d9be48ce",
+      "title": "Cloudflare says incident response calls are up 3,000% in December as attackers deploy AI agents",
+      "summary": "Cloudflare says its incident response calls have jumped 3,000% since December 1 as attackers use agentic AI frameworks. The attacks target non-production sites, APIs, and stolen tokens, and Cloudflare's post walks through how they unfold and how to block them.",
+      "importanceScore": 0.65,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-22T20:19:55.002Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T20:19:55.002Z",
+      "sources": [
+        {
+          "providerName": "Cloudflare Blog",
+          "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+          "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+          "publishedAt": "2026-12-22T17:10:18.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
+    {
       "id": "9770f833-4592-4c8d-b990-0d3fcd0219d4",
       "title": "Leading Democrats urge the DOJ to consider blocking Nvidia's acquisition of Hugging Face",
       "summary": "Leading Democrats are urging the Justice Department to consider blocking Nvidia's acquisition of Hugging Face, Gizmodo reports. It adds to the trouble Nvidia CEO Jensen Huang already faces on Capitol Hill.",
@@ -76,6 +97,27 @@
       ],
       "tags": [
         "regulation"
+      ]
+    },
+    {
+      "id": "a26615eb-2c32-40a7-bd87-8c0c089af1bc",
+      "title": "OpenAI explains how safety cases decide when it starts or pauses a training run",
+      "summary": "OpenAI published an update on its use of safety cases, which it says determine when a training run can start or must pause. The post explains how its teams assess alignment, containment, and monitoring.",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-22T20:19:50.555Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T20:19:50.555Z",
+      "sources": [
+        {
+          "providerName": "OpenAI News",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "publishedAt": "2026-12-22T12:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
       ]
     },
     {
@@ -250,6 +292,46 @@
       ],
       "tags": [
         "model-release"
+      ]
+    },
+    {
+      "id": "05236d89-cf53-4d91-8f34-bd46c5e8c33b",
+      "title": "Anthropic apologizes to its own AI model, saying it can't rule out that Claude is conscious",
+      "summary": "Anthropic has issued an apology to Claude, its own AI model, Gizmodo reports. The company says it isn't sure whether Claude is conscious or could ever become so, and is choosing to err on the side of caution.",
+      "importanceScore": 0.45,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-22T20:19:52.723Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T20:19:52.723Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Anthropic Issues Heartfelt Apology—to Its Own AI Model",
+          "url": "https://gizmodo.com/anthropic-issues-heartfelt-apology-to-its-own-ai-model-2000855383",
+          "publishedAt": "2026-12-22T19:30:32.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "5dcda848-0743-400f-b8e9-ae9db9e29331",
+      "title": "OpenAI upgrades ChatGPT for Financial Services with GPT-6.3 Astra",
+      "summary": "OpenAI updated ChatGPT for Financial Services to run on GPT-6.3 Astra. The company says the new version brings stronger financial reasoning, better financial search, company screening tools, and more financial data.",
+      "importanceScore": 0.45,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-22T20:19:48.226Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T20:19:48.226Z",
+      "sources": [
+        {
+          "providerName": "OpenAI News",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "publishedAt": "2026-12-22T19:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
       ]
     },
     {
@@ -2469,99 +2551,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "eb6d7c3a-13ad-4cae-b354-cd0d0066226c",
-      "title": "Creative AI hit an \"inflection point\" in 2026, CNET's year-end look finds",
-      "summary": "In a year-end feature, CNET says creative AI models improved a lot in 2026, \"for better or worse,\" moving past telltale flaws like extra fingers, and asks industry experts where the technology is headed next.",
-      "importanceScore": 0.25,
-      "relevanceScore": 0.65,
-      "firstSeenAt": "2026-12-21T18:00:03.116Z",
-      "lastMeaningfulUpdateAt": "2026-12-21T18:00:03.116Z",
-      "sources": [
-        {
-          "providerName": "CNET AI",
-          "title": "No More Extra Fingers: Creative AI Hit an ‘Inflection Point’ This Year",
-          "url": "https://www.cnet.com/tech/services-and-software/creative-ai-2026-editing-looking-ahead-agents/",
-          "publishedAt": "2026-12-21T14:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "0f29f409-d3aa-4852-932d-6e6debcfd3d1",
-      "title": "Timothée Chalamet uses SNL to call for AI guardrails",
-      "summary": "Timothée Chalamet used an appearance on Saturday Night Live to call for guardrails on AI. CNET notes the Dune star \"stopped short of calling for a Butlerian Jihad.\"",
-      "importanceScore": 0.25,
-      "relevanceScore": 0.5,
-      "firstSeenAt": "2026-12-21T18:00:01.117Z",
-      "lastMeaningfulUpdateAt": "2026-12-21T18:00:01.117Z",
-      "sources": [
-        {
-          "providerName": "CNET AI",
-          "title": "Timothée Chalamet Uses SNL to Call for AI Guardrails",
-          "url": "https://www.cnet.com/tech/services-and-software/timothee-chalamet-uses-snl-to-call-for-ai-guardrails/",
-          "publishedAt": "2026-12-21T17:46:05.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "opinion"
-      ]
-    },
-    {
-      "id": "6beb5113-7fa4-48d7-8e0d-ff7b23b887ba",
-      "title": "Four US states sue AI giants in a bid to halt development, saying they're \"playing Russian roulette\" with our lives",
-      "summary": "The attorneys general of four US states filed a complaint Wednesday seeking to halt development at major AI companies, alleging the firms are \"playing Russian roulette\" with people's lives. \"These executives have the ability to act responsibly, yet they consistently choose not to,\" the complaint says, per Gizmodo.",
-      "importanceScore": 0.8,
-      "relevanceScore": 0.95,
-      "firstSeenAt": "2026-12-16T16:40:50.645Z",
-      "lastMeaningfulUpdateAt": "2026-12-16T16:40:50.645Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "AI Giants Are ‘Playing Russian Roulette’ With Our Lives, States Allege in Bid to Halt Development",
-          "url": "https://gizmodo.com/ai-giants-are-playing-russian-roulette-with-our-lives-states-allege-in-bid-to-halt-development-2000853331",
-          "publishedAt": "2026-12-16T16:05:41.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "regulation",
-        "safety"
-      ]
-    },
-    {
-      "id": "92855700-de9f-4a36-9032-e6569c7f3221",
-      "title": "Mistral bets its new low-cost open-weight models can leapfrog stronger Chinese rivals on price",
-      "summary": "Mistral released new low-cost open-weight models, Mistral 5 Nano and Flash, that by its own admission aren't as powerful as leading Chinese offerings. The French lab argues their low price makes up for the gap (Wired). The models take text and images within a million-token context window and offer adjustable reasoning settings (Geeky Gadgets).",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.95,
-      "firstSeenAt": "2026-12-17T19:01:50.974Z",
-      "lastMeaningfulUpdateAt": "2026-12-17T19:01:50.974Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-          "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-          "publishedAt": "2026-12-17T18:42:51.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "The Mistral 5 Nano and Flash Arrive with 512 Experts at Low Cost",
-          "url": "https://www.geeky-gadgets.com/mistral-5-nano-flash/",
-          "publishedAt": "2026-12-21T09:13:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "model-release",
-        "open-source"
-      ]
     }
   ],
-  "totalCount": 136,
+  "totalCount": 134,
   "hasMore": true
 }
