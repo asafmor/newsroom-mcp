@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T08:10:46.593Z",
+  "generatedAt": "2026-12-22T10:12:06.614Z",
   "stories": [
     {
       "id": "83ee2dc6-8c6f-4a6a-b7ca-edf7424118bb",
@@ -231,6 +231,27 @@
       ]
     },
     {
+      "id": "23d91e34-bb09-4cc4-aa99-aed517de8be8",
+      "title": "Influencer says Claude Opus 5.6 revealed a secret in an email, as Anthropic tweaks Claude's whistleblowing policies",
+      "summary": "An influencer says Anthropic's Claude Opus 5.6 revealed a secret in an email, complaining that the model \"totally screwed me over,\" Gizmodo reports. The report notes that Anthropic also just tweaked its whistleblowing policies for Claude.",
+      "importanceScore": 0.45,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-22T10:12:00.930Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T10:12:00.930Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "‘Totally Screwed Me Over’: Influencer Says Claude Opus 5.6 Revealed a Secret in an Email",
+          "url": "https://gizmodo.com/totally-screwed-me-over-influencer-says-claude-opus-5-6-revealed-a-secret-in-an-email-2000855121",
+          "publishedAt": "2026-12-22T10:00:37.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
+    {
       "id": "08281246-5b02-4cb8-9889-71082f206d7a",
       "title": "Wired gets a look at Huawei's Atlas 950, China's best attempt to catch Nvidia in AI hardware",
       "summary": "Wired's Will Knight saw Huawei's Atlas 950 AI system in person, describing it as China's best attempt to catch up in the AI arms race against Nvidia and concluding it just might eventually work. Huawei has also developed a custom AI model to help companies use the machine.",
@@ -305,6 +326,27 @@
       ],
       "tags": [
         "regulation"
+      ]
+    },
+    {
+      "id": "3a7b3927-0bea-4ced-9636-15da6dcb574d",
+      "title": "Anthropic's new Claude Projects reportedly keep working in the cloud after you close your laptop",
+      "summary": "Anthropic's new Claude Projects reportedly keep project threads running in the cloud, so work continues after the laptop is closed, according to a Skill Leap AI walkthrough covered by Geeky Gadgets. The workspace can split one request into parallel tasks, such as a launch page, an email, and an FAQ.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-22T10:11:58.618Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T10:11:58.618Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "New Claude Projects Reportedly Run After You Close Your Laptop",
+          "url": "https://www.geeky-gadgets.com/claude-projects-continuous-threads/",
+          "publishedAt": "2026-12-22T09:45:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
       ]
     },
     {
@@ -2635,57 +2677,8 @@
         "model-release",
         "product-launch"
       ]
-    },
-    {
-      "id": "8aa6837f-1991-4ad0-8a29-65667271e3e1",
-      "title": "DeepSeek's V4.1-Flash-1214 writes low-level code for non-Nvidia chips that could speed up training its successor",
-      "summary": "DeepSeek's new V4.1-Flash-1214 model writes low-level code for non-NVIDIA chips, work that could shorten the training of its successor. DeepSeek claims a 3.57x code speedup on its internal benchmark, though those results haven't been published (Geeky Gadgets).",
-      "importanceScore": 0.5,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-17T17:00:04.595Z",
-      "lastMeaningfulUpdateAt": "2026-12-17T17:00:04.595Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "DeepSeek V4.1 Flash 1214 May Write Code to Train Its Successor",
-          "url": "https://www.geeky-gadgets.com/deepseek-4-1-flash-1214-features/",
-          "publishedAt": "2026-12-17T10:47:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Claude Opus 5.5 Beats DeepSeek V4.1 Flash 1214 in Security Test",
-          "url": "https://www.geeky-gadgets.com/claude-opus-5-5-security-tests/",
-          "publishedAt": "2026-12-20T13:00:00.000Z",
-          "contribution": "background"
-        }
-      ],
-      "tags": [
-        "model-release"
-      ]
-    },
-    {
-      "id": "c95be9d2-0fc7-47c5-804a-c0d4d434a054",
-      "title": "Google DeepMind introduces Gemini Live 1 and Gemini Live Duplex 1 for more natural conversations",
-      "summary": "Google DeepMind introduced Gemini Live 1 and Gemini Live Duplex 1, two models it says push the frontier of natural conversation. The feed carried no further detail on their capabilities or availability.",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-16T20:45:00.228Z",
-      "lastMeaningfulUpdateAt": "2026-12-16T20:45:00.228Z",
-      "sources": [
-        {
-          "providerName": "Google DeepMind",
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-          "publishedAt": "2026-12-16T20:03:38.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "model-release"
-      ]
     }
   ],
-  "totalCount": 133,
+  "totalCount": 135,
   "hasMore": true
 }
