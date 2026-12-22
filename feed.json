@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:20:00.072Z",
+  "generatedAt": "2026-12-22T22:21:53.104Z",
   "stories": [
     {
       "id": "83ee2dc6-8c6f-4a6a-b7ca-edf7424118bb",
@@ -169,6 +169,13 @@
           "title": "Meta launches Muse Network, letting users' personal AI agents work together",
           "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
           "publishedAt": "2026-12-21T23:50:55.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "With Muse Network, Meta Brings Its Social Media Playbook to AI Agents",
+          "url": "https://gizmodo.com/with-muse-network-meta-brings-its-social-media-playbook-to-ai-agents-2000855709",
+          "publishedAt": "2026-12-22T22:15:43.000Z",
           "contribution": "supporting"
         }
       ],
@@ -375,6 +382,25 @@
       "tags": [
         "safety"
       ]
+    },
+    {
+      "id": "2fd9adad-de34-4704-899f-b2de22c50eba",
+      "title": "Google tests new ad formats in AI Overviews and AI Mode to get users clicking on sponsored products",
+      "summary": "Google is testing new ad formats in AI Overviews and AI Mode aimed at getting users to click on sponsored products, Gizmodo reports, framing it as an attempt to fix an AI monetization problem of Google's own making.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-22T22:21:45.351Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T22:21:45.351Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Google Tries To Find Its Way Out of a Self-Inflicted AI Monetization Problem",
+          "url": "https://gizmodo.com/google-tries-to-find-its-way-out-of-a-self-inflicted-ai-monetization-problem-2000855265",
+          "publishedAt": "2026-12-22T21:30:32.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "08281246-5b02-4cb8-9889-71082f206d7a",
@@ -2532,27 +2558,8 @@
         "research",
         "safety"
       ]
-    },
-    {
-      "id": "cdad071b-5178-4c09-b79d-271eb37715ef",
-      "title": "Liquid AI says DFlash2 drafters make LFM3 up to 4.5x faster on laptops and phones",
-      "summary": "Liquid AI posted on the Hugging Face blog that its DFlash2 drafters speed up its LFM3 model by up to 4.5x on laptops and phones. The feed carried only the title, so details on how the drafters work and which devices were tested aren't available yet.",
-      "importanceScore": 0.25,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-21T20:01:44.942Z",
-      "lastMeaningfulUpdateAt": "2026-12-21T20:01:44.942Z",
-      "sources": [
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-          "publishedAt": "2026-12-21T18:12:39.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 134,
+  "totalCount": 132,
   "hasMore": true
 }
