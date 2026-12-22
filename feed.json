@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:16:07.127Z",
+  "generatedAt": "2026-12-22T16:17:47.242Z",
   "stories": [
     {
       "id": "83ee2dc6-8c6f-4a6a-b7ca-edf7424118bb",
@@ -291,6 +291,27 @@
       ],
       "tags": [
         "infrastructure"
+      ]
+    },
+    {
+      "id": "2436e543-c76d-492b-ac74-4afb2979e1c8",
+      "title": "Google's new Antigravity mobile apps put AI coding agents on your phone",
+      "summary": "Google released Antigravity mobile apps for iOS and Android that let users build and publish apps by voice from a phone, asking AI agents to write code and following their progress, Geeky Gadgets reports. Conversation history carries across devices, so work can continue on a computer.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-22T16:17:39.240Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T16:17:39.240Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "New Google Antigravity Apps Put AI Code Agents on Your Phone",
+          "url": "https://www.geeky-gadgets.com/google-antigravity-mobile-apps/",
+          "publishedAt": "2026-12-22T14:15:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
       ]
     },
     {
@@ -2105,6 +2126,25 @@
       ]
     },
     {
+      "id": "f1967ba6-1919-4a12-96f4-83fe5035e983",
+      "title": "OpenAI is opening an office in Toronto",
+      "summary": "OpenAI announced it is opening an office in Toronto and hiring locally. The announcement highlights Canadian companies using its AI to manage inventory and review financial documents.",
+      "importanceScore": 0.25,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-22T16:17:36.852Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T16:17:36.852Z",
+      "sources": [
+        {
+          "providerName": "OpenAI News",
+          "title": "Opening an OpenAI Office in Canada",
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "publishedAt": "2026-12-22T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "f3b496f9-6b27-47d7-8c5b-7d5fa0c1724d",
       "title": "Nvidia's Microduck robot posts move from sim-to-real obstacle avoidance to prompt-driven agentic control",
       "summary": "Nvidia's Hugging Face blog series on the Microduck robot now covers agentic control: a new post, \"From Prompt to Action,\" takes it from a prompt to robot actions in Isaac Sim and on a Jetson Orin Nano. An earlier post covered a sim-to-real obstacle-avoidance workflow with Isaac Lab and the Newton physics engine. Neither feed item carried a description, so method details aren't available.",
@@ -2617,48 +2657,8 @@
       "tags": [
         "regulation"
       ]
-    },
-    {
-      "id": "2a23fe74-ccbe-41bf-9c9f-e0bacad898a6",
-      "title": "Claude Desktop workspaces can run recurring jobs as scheduled background tasks, a walkthrough shows",
-      "summary": "Claude Code can turn recurring jobs into scheduled tasks that run in the background, according to an AI Foundations walkthrough covered by Geeky Gadgets. The catch is that it needs reusable context: Claude reads reference files the user supplies and saves preferences, such as how they like information presented.",
-      "importanceScore": 0.2,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-22T08:10:39.485Z",
-      "lastMeaningfulUpdateAt": "2026-12-22T08:10:39.485Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "New Claude Desktop Workspaces Let You Schedule Background AI Tasks",
-          "url": "https://www.geeky-gadgets.com/claude-code-task-automation/",
-          "publishedAt": "2026-12-22T07:17:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "9ca5796c-6fdd-4087-abce-55ff35c65aa2",
-      "title": "House Democrats release an AI Bill of Rights, previewing their scrutiny of AI in the next Congress",
-      "summary": "House Democrats have put out an AI Bill of Rights, a framework for the scrutiny they are expected to bring to AI during the incoming Congress. Gizmodo notes that they still need laws to back it up.",
-      "importanceScore": 0.55,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-17T21:04:03.621Z",
-      "lastMeaningfulUpdateAt": "2026-12-17T21:04:03.621Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "House Democrats Have an AI Bill of Rights. Now They Need Some Laws",
-          "url": "https://gizmodo.com/house-democrats-ai-bill-of-rights-jeffries-2000853786",
-          "publishedAt": "2026-12-17T20:00:28.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "regulation"
-      ]
     }
   ],
-  "totalCount": 138,
+  "totalCount": 140,
   "hasMore": true
 }
