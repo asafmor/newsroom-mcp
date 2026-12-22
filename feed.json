@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T06:09:39.109Z",
+  "generatedAt": "2026-12-22T08:10:46.593Z",
   "stories": [
     {
       "id": "83ee2dc6-8c6f-4a6a-b7ca-edf7424118bb",
@@ -2471,6 +2471,25 @@
       ]
     },
     {
+      "id": "2a23fe74-ccbe-41bf-9c9f-e0bacad898a6",
+      "title": "Claude Desktop workspaces can run recurring jobs as scheduled background tasks, a walkthrough shows",
+      "summary": "Claude Code can turn recurring jobs into scheduled tasks that run in the background, according to an AI Foundations walkthrough covered by Geeky Gadgets. The catch is that it needs reusable context: Claude reads reference files the user supplies and saves preferences, such as how they like information presented.",
+      "importanceScore": 0.2,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-22T08:10:39.485Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T08:10:39.485Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "New Claude Desktop Workspaces Let You Schedule Background AI Tasks",
+          "url": "https://www.geeky-gadgets.com/claude-code-task-automation/",
+          "publishedAt": "2026-12-22T07:17:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "9ca5796c-6fdd-4087-abce-55ff35c65aa2",
       "title": "House Democrats release an AI Bill of Rights, previewing their scrutiny of AI in the next Congress",
       "summary": "House Democrats have put out an AI Bill of Rights, a framework for the scrutiny they are expected to bring to AI during the incoming Congress. Gizmodo notes that they still need laws to back it up.",
@@ -2665,27 +2684,8 @@
       "tags": [
         "model-release"
       ]
-    },
-    {
-      "id": "8ab3062e-b032-4198-a82a-bf06bb27da50",
-      "title": "Duolingo's \"AI first\" push drives some power users to quit, even as daily users grow",
-      "summary": "Some longtime Duolingo devotees are quitting over the app's \"AI first\" shift, complaining of AI-generated errors and more mandatory, time-wasting games. Its daily user base keeps growing anyway, Wired reports.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.65,
-      "firstSeenAt": "2026-12-18T13:15:44.513Z",
-      "lastMeaningfulUpdateAt": "2026-12-18T13:15:44.513Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-          "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-          "publishedAt": "2026-12-18T12:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 132,
+  "totalCount": 133,
   "hasMore": true
 }
