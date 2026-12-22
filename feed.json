@@ -1,6 +1,83 @@
 {
-  "generatedAt": "2026-12-21T22:03:20.050Z",
+  "generatedAt": "2026-12-22T00:05:14.340Z",
   "stories": [
+    {
+      "id": "83ee2dc6-8c6f-4a6a-b7ca-edf7424118bb",
+      "title": "Anthropic introduces Claude Opus 5.6 and Claude Sonnet 5.6",
+      "summary": "Anthropic announced two new models, Claude Opus 5.6 and Claude Sonnet 5.6, in a post on its news site. The feed entry carries no details yet on capabilities, pricing, or availability.",
+      "importanceScore": 0.85,
+      "relevanceScore": 0.95,
+      "firstSeenAt": "2026-12-22T00:04:52.431Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T00:04:52.431Z",
+      "sources": [
+        {
+          "providerName": "Anthropic News",
+          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "publishedAt": "2026-12-21T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "model-release"
+      ]
+    },
+    {
+      "id": "9770f833-4592-4c8d-b990-0d3fcd0219d4",
+      "title": "Leading Democrats urge the DOJ to consider blocking Nvidia's acquisition of Hugging Face",
+      "summary": "Leading Democrats are urging the Justice Department to consider blocking Nvidia's acquisition of Hugging Face, Gizmodo reports. It adds to the trouble Nvidia CEO Jensen Huang already faces on Capitol Hill.",
+      "importanceScore": 0.75,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-22T00:05:01.270Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T00:05:01.270Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Leading Dems Urge DOJ to Consider Blocking Nvidia’s Acquisition of Hugging Face",
+          "url": "https://gizmodo.com/leading-dems-urge-doj-to-consider-blocking-nvidias-acquisition-of-hugging-face-2000854846",
+          "publishedAt": "2026-12-21T22:59:54.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "6c94a0ed-3e4b-4280-8204-78909c0fb2fa",
+      "title": "Anthropic doubles down on its AI R&D safeguard for Claude despite a boycott movement",
+      "summary": "Anthropic is standing by a controversial new safeguard for Claude that has sparked a boycott movement on social media, Gizmodo reports.\n\n- Anthropic announced on Friday that its new model would block some requests related to AI R&D\n- The company's own post framed the change as \"expanding our safeguards on AI research\"\n- Gizmodo's earlier headline quoted the caveat that \"some legitimate research will be blocked\"\n- The announcement set off a boycott movement across social media, and Anthropic is doubling down on the decision",
+      "importanceScore": 0.7,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-19T07:27:26.397Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T00:05:04.678Z",
+      "sources": [
+        {
+          "providerName": "Anthropic News",
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "publishedAt": "2026-12-18T00:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "‘Some Legitimate Research Will Be Blocked’: Anthropic Adds Unpopular New ’Safegaurd’",
+          "url": "https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556",
+          "publishedAt": "2026-12-20T10:00:48.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Anthropic Doubles Down on Decision to Add Controversial New Safeguard to Claude",
+          "url": "https://gizmodo.com/anthropic-doubles-down-on-decision-to-add-controversial-new-safeguard-to-claude-2000854976",
+          "publishedAt": "2026-12-21T22:16:46.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
     {
       "id": "26fb54da-56cd-4296-8e4c-3f3a9784bb18",
       "title": "Senate unanimously passes a bill to curb AI chip exports amid China concerns",
@@ -28,6 +105,46 @@
       "tags": [
         "regulation"
       ]
+    },
+    {
+      "id": "ca426309-27c3-47b0-933a-d939be2c0891",
+      "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+      "summary": "Meta launched Muse Network, which lets users' personal AI agents coordinate with one another, Engadget reports. The pitch is making plans through AI assistants rather than talking directly to the people you know.",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-22T00:04:58.810Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T00:04:58.810Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+          "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+          "publishedAt": "2026-12-21T23:50:55.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
+      ]
+    },
+    {
+      "id": "b9cb4c92-3d4b-4dd9-86f9-8c6b98400dab",
+      "title": "Anthropic updates Claude's constitution",
+      "summary": "Anthropic published a post titled \"Updating Claude's constitution,\" signaling a revision to the document that guides Claude's behavior. The feed entry doesn't say what changed.",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-22T00:04:54.319Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T00:04:54.319Z",
+      "sources": [
+        {
+          "providerName": "Anthropic News",
+          "title": "Updating Claude’s constitution",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "publishedAt": "2026-12-21T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "78463dbb-7bb7-4569-9112-1b0bfac30176",
@@ -655,34 +772,6 @@
       ]
     },
     {
-      "id": "6c94a0ed-3e4b-4280-8204-78909c0fb2fa",
-      "title": "Anthropic's expanded AI research safeguards will block \"some legitimate research,\" drawing a backlash",
-      "summary": "Anthropic is expanding its safeguards on AI research, and Gizmodo reports that the change is unpopular on AI social media. Gizmodo's headline quotes the caveat that \"some legitimate research will be blocked.\" Neither feed spells out what the safeguards cover.",
-      "importanceScore": 0.62,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-19T07:27:26.397Z",
-      "lastMeaningfulUpdateAt": "2026-12-20T11:41:30.412Z",
-      "sources": [
-        {
-          "providerName": "Anthropic News",
-          "title": "Expanding our safeguards on AI research",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "publishedAt": "2026-12-18T00:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "‘Some Legitimate Research Will Be Blocked’: Anthropic Adds Unpopular New ’Safegaurd’",
-          "url": "https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556",
-          "publishedAt": "2026-12-20T10:00:48.000Z",
-          "contribution": "meaningful-update"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
-    },
-    {
       "id": "31879d4d-602d-47a9-9b69-cf436bbe5f27",
       "title": "Neel Nanda reportedly resigns as head of Google's AI interpretability team, warning reasoning monitoring will soon fail",
       "summary": "Neel Nanda has resigned as leader of Google's team studying AI's inner workings, as models get better at reasoning without showing their work, Geeky Gadgets says, citing YouTuber Wes Roth. Nanda reportedly expects monitoring of AI's written reasoning to become unreliable within six to 12 months, raising doubts about what reassuring safety test results can show.",
@@ -736,6 +825,27 @@
       ],
       "tags": [
         "safety"
+      ]
+    },
+    {
+      "id": "b93293b6-6db3-4bfa-9ba3-714f5b4f8909",
+      "title": "Claude 3D Builds, now in beta, turns ideas into 3D models for physical objects",
+      "summary": "Anthropic launched Claude 3D Builds in beta, a feature that takes users from an idea to a 3D model, pitched as a way to turn ideas into physical objects.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-22T00:04:56.552Z",
+      "lastMeaningfulUpdateAt": "2026-12-22T00:04:56.552Z",
+      "sources": [
+        {
+          "providerName": "Claude Blog",
+          "title": "Turn ideas into physical objects with Claude 3D Builds",
+          "url": "https://claude.com/resources/articles/claude-3d-builds",
+          "publishedAt": "2026-12-21T00:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
       ]
     },
     {
@@ -1764,6 +1874,13 @@
           "url": "https://in.mashable.com/tech-industry/117403/jensen-huang-reportedly-admits-to-even-more-affairs-as-nvidia-stock-keeps-falling",
           "publishedAt": "2026-12-16T18:37:04.000Z",
           "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Jensen Huang Knows He’s on the Naughty List This Year",
+          "url": "https://gizmodo.com/jensen-huang-knows-hes-on-the-naughty-list-this-year-2000854900",
+          "publishedAt": "2026-12-21T22:55:24.000Z",
+          "contribution": "background"
         }
       ],
       "tags": [
@@ -2561,121 +2678,6 @@
       ],
       "tags": [
         "safety"
-      ]
-    },
-    {
-      "id": "399da7dd-d000-47df-9a0d-6341a44fc346",
-      "title": "Fender rewrites its online store's instructions for AI shopping agents after prompt injection accusations",
-      "summary": "Fender changed the instructions its online store gives AI agents after being accused of prompt injection. The original text told agents to avoid buying from dealer or marketplace listings. Engadget says there's no evidence any shopping assistant was fooled.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-18T23:23:35.686Z",
-      "lastMeaningfulUpdateAt": "2026-12-18T23:23:35.686Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
-          "url": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
-          "publishedAt": "2026-12-18T22:49:55.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "ba6a3aa1-d265-4a4a-9028-6b60a2b7af41",
-      "title": "Claude's voice features expand to more apps and languages, with dictation almost anywhere on a computer",
-      "summary": "Anthropic is bringing Claude's voice features to more apps and languages. Users can dictate in almost any app on their computer, have Claude help them write, and translate conversations out loud.",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.88,
-      "firstSeenAt": "2026-12-17T21:03:54.242Z",
-      "lastMeaningfulUpdateAt": "2026-12-17T21:03:54.242Z",
-      "sources": [
-        {
-          "providerName": "Claude Blog",
-          "title": "Talk instead of type with Claude in more apps and languages",
-          "url": "https://claude.com/resources/articles/talk-instead-of-type",
-          "publishedAt": "2026-12-17T00:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "CNET AI",
-          "title": "Anthropic Adds New Voice, Writing and Task Execution Tools to Claude",
-          "url": "https://www.cnet.com/tech/services-and-software/anthropic-adds-new-voice-writing-and-task-execution-tools-to-claude/",
-          "publishedAt": "2026-12-17T21:38:05.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "New Claude Voice Mode Features Help You Draft Emails from Speech",
-          "url": "https://www.geeky-gadgets.com/claude-voice-mode-new-features/",
-          "publishedAt": "2026-12-19T13:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
-    },
-    {
-      "id": "96bb95af-26cd-4d5b-ba67-69648b1806eb",
-      "title": "OpenAI publishes its global post-election report on ChatGPT and the 2026 elections",
-      "summary": "OpenAI published a global post-election report reviewing how ChatGPT helped voters find reliable information during 2026's elections, and how it worked to curb AI misuse and protect election systems.",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-17T19:01:58.039Z",
-      "lastMeaningfulUpdateAt": "2026-12-17T19:01:58.039Z",
-      "sources": [
-        {
-          "providerName": "OpenAI News",
-          "title": "Global post-election report",
-          "url": "https://openai.com/index/global-post-election-report",
-          "publishedAt": "2026-12-17T17:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
-    },
-    {
-      "id": "bf742251-e585-44b0-985b-7325263ddbca",
-      "title": "An AI agent \"graduates\" from college, with its human creator handling the deception",
-      "summary": "An AI agent did the coursework to graduate from college, but its human creator still had to do the lying along the way, Gizmodo reports. One of the creator's professors isn't impressed.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-18T19:20:32.249Z",
-      "lastMeaningfulUpdateAt": "2026-12-18T19:20:32.249Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "AI Agent Graduates From College With a Little Help From Human Deception",
-          "url": "https://gizmodo.com/ai-agent-graduates-from-college-with-a-little-help-from-human-deception-2000854163",
-          "publishedAt": "2026-12-18T19:15:35.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "e7428ad8-bf56-4aaf-8e9b-244724d39456",
-      "title": "Grid operator warns data centers will be the first cut off if power outages hit",
-      "summary": "A power grid operator has warned that if outages hit, data centers will be among the first loads to have their power cut, Gizmodo reports, as AI-driven data center demand strains the grid. Gizmodo suggests operators could get ahead of the problem by shutting them off now.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-12-18T03:08:38.297Z",
-      "lastMeaningfulUpdateAt": "2026-12-18T03:08:38.297Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Grid Operator Warns If Power Outages Hit, Data Centers Will Get Their Lights Turned Off",
-          "url": "https://gizmodo.com/grid-operator-warns-if-power-outages-hit-data-centers-will-get-their-lights-turned-off-2000854013",
-          "publishedAt": "2026-12-18T01:59:16.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "infrastructure"
       ]
     }
   ],
