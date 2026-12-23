@@ -1,10 +1,73 @@
 {
-  "generatedAt": "2026-12-23T00:23:50.683Z",
+  "generatedAt": "2026-12-23T02:25:23.159Z",
   "stories": [
+    {
+      "id": "89e8856a-3184-4652-baeb-a46533fbb1c5",
+      "title": "S&P downgrades Nvidia to AA- over oversight failures, warning it may go lower as investigations continue",
+      "summary": "The Jensen Huang scandal has now cost Nvidia part of its credit rating, on top of official disclosures about how he returned as CEO.\n\n- New: S&P Global Ratings downgraded Nvidia to AA-, citing \"deficiencies in executive oversight, management accountability, and risk management,\" and warned the rating may go lower if investigators find more (Gizmodo)\n- In a letter to Congress, Nvidia's board disclosed that at least three Trump officials, including Treasury Secretary Scott Bessent, were involved in the decision to bring Huang back\n- Nvidia's delayed quarterly filing had already described government investigations and the White House's role in the reinstatement, and warned investors of potential financial fallout (WIRED)\n- The company missed its SEC deadline over \"material weaknesses\" in financial reporting and said it was investigating possible export control violations\n- The filing said \"Senior management failed to report their relationships as required...\"\n- The missed deadline wiped out roughly another $400 billion in market value, days after Huang admitted to senators he had a relationship with an alleged Chinese spy",
+      "importanceScore": 0.9,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-12-05T01:24:53.676Z",
+      "lastMeaningfulUpdateAt": "2026-12-23T02:25:06.994Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Nvidia Misses Deadline to File Quarterly Report Over ‘Material Weaknesses’ in Financial Reporting",
+          "url": "https://gizmodo.com/nvidia-misses-deadline-to-file-quarterly-report-over-material-weaknesses-in-financial-reporting-2000849397",
+          "publishedAt": "2026-12-04T23:41:42.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Nvidia Torches Another $400 Billion or So in Value as It Misses Quarterly SEC Deadline",
+          "url": "https://gizmodo.com/nvidia-torches-another-400-billion-or-so-in-value-as-it-misses-quarterly-sec-deadline-2000849358",
+          "publishedAt": "2026-12-05T00:19:20.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Wired AI",
+          "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+          "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+          "publishedAt": "2026-12-09T22:45:59.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Nvidia Reportedly Considers Delaying Its Already Delayed SEC Filing",
+          "url": "https://gizmodo.com/nvidia-reportedly-considers-delaying-its-already-delayed-sec-filing-2000850121",
+          "publishedAt": "2026-12-08T04:27:57.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Nvidia: We Had No Choice But to Bring Back Our Philandering CEO",
+          "url": "https://gizmodo.com/nvidia-we-had-no-choice-but-to-bring-back-its-philandering-ceo-2000854425",
+          "publishedAt": "2026-12-18T22:23:33.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Wired AI",
+          "title": "2026 Was the Year of ‘Too Big to Fire’",
+          "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+          "publishedAt": "2026-12-21T11:00:00.000Z",
+          "contribution": "background"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "S&P Downgrades Nvidia to AA-, Warns It May Go Lower If Investigators Find More Dirt",
+          "url": "https://gizmodo.com/sp-downgrades-nvidia-to-aa-warns-it-may-go-lower-if-investigators-find-more-dirt-2000855791",
+          "publishedAt": "2026-12-23T01:05:15.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "regulation"
+      ]
+    },
     {
       "id": "83ee2dc6-8c6f-4a6a-b7ca-edf7424118bb",
       "title": "Anthropic introduces Claude Opus 5.6 and Claude Sonnet 5.6",
-      "summary": "Anthropic announced two new models, Claude Opus 5.6 and Claude Sonnet 5.6, in a post on its news site. The feed entry carries no details yet on capabilities, pricing, or availability.",
+      "summary": "Anthropic released two new models, Claude Opus 5.6 and Claude Sonnet 5.6. CNET reports that select paid Claude plans will also get double the usage limit during the holidays. The feed entries carry no details yet on capabilities or pricing.",
       "importanceScore": 0.85,
       "relevanceScore": 0.95,
       "firstSeenAt": "2026-12-22T00:04:52.431Z",
@@ -15,6 +78,13 @@
           "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
           "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
           "publishedAt": "2026-12-21T00:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "CNET AI",
+          "title": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6",
+          "url": "https://www.cnet.com/tech/services-and-software/anthropic-releases-claude-opus-5-6-and-claude-sonnet-5-6/",
+          "publishedAt": "2026-12-22T20:31:25.000Z",
           "contribution": "supporting"
         }
       ],
@@ -484,62 +554,6 @@
       ],
       "tags": [
         "product-launch"
-      ]
-    },
-    {
-      "id": "89e8856a-3184-4652-baeb-a46533fbb1c5",
-      "title": "Nvidia's board tells Congress that Bessent and at least two other Trump officials were involved in reinstating Jensen Huang",
-      "summary": "Nvidia's official disclosures keep adding detail on how Jensen Huang returned as CEO and what the scandal could cost the company.\n\n- New: In a letter to Congress, Nvidia's board disclosed that at least three Trump officials, including Treasury Secretary Scott Bessent, were involved in the decision to bring Huang back (Gizmodo)\n- Nvidia's delayed quarterly filing had already described government investigations and the White House's role in the reinstatement, and warned investors of potential financial fallout (WIRED)\n- The company missed its SEC deadline over \"material weaknesses\" in financial reporting and said it was investigating possible export control violations\n- The filing said \"Senior management failed to report their relationships as required...\"\n- The missed deadline wiped out roughly another $400 billion in market value, days after Huang admitted to senators he had a relationship with an alleged Chinese spy",
-      "importanceScore": 0.9,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-12-05T01:24:53.676Z",
-      "lastMeaningfulUpdateAt": "2026-12-18T23:23:37.242Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Nvidia Misses Deadline to File Quarterly Report Over ‘Material Weaknesses’ in Financial Reporting",
-          "url": "https://gizmodo.com/nvidia-misses-deadline-to-file-quarterly-report-over-material-weaknesses-in-financial-reporting-2000849397",
-          "publishedAt": "2026-12-04T23:41:42.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Nvidia Torches Another $400 Billion or So in Value as It Misses Quarterly SEC Deadline",
-          "url": "https://gizmodo.com/nvidia-torches-another-400-billion-or-so-in-value-as-it-misses-quarterly-sec-deadline-2000849358",
-          "publishedAt": "2026-12-05T00:19:20.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Wired AI",
-          "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-          "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-          "publishedAt": "2026-12-09T22:45:59.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Nvidia Reportedly Considers Delaying Its Already Delayed SEC Filing",
-          "url": "https://gizmodo.com/nvidia-reportedly-considers-delaying-its-already-delayed-sec-filing-2000850121",
-          "publishedAt": "2026-12-08T04:27:57.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Nvidia: We Had No Choice But to Bring Back Our Philandering CEO",
-          "url": "https://gizmodo.com/nvidia-we-had-no-choice-but-to-bring-back-its-philandering-ceo-2000854425",
-          "publishedAt": "2026-12-18T22:23:33.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Wired AI",
-          "title": "2026 Was the Year of ‘Too Big to Fire’",
-          "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-          "publishedAt": "2026-12-21T11:00:00.000Z",
-          "contribution": "background"
-        }
-      ],
-      "tags": [
-        "regulation"
       ]
     },
     {
@@ -1501,7 +1515,7 @@
     {
       "id": "c32d9413-6450-4977-b7ff-28e53cf11ced",
       "title": "OpenAI introduces GPT-6.3 Astra, its new flagship model",
-      "summary": "OpenAI introduced GPT-6.3 Astra, calling it its new flagship model \"for your hardest work,\" and the first benchmark and hands-on results are now in.\n\n- New: On OpenAI's terminal-based coding benchmark it cost $4.40 per task versus $49.98 for Claude Fable, with effort settings that change what you pay; it also accepts audio and video recordings as input (Geeky Gadgets)\n- In a blind coding test it beat Claude Fable 5.2, finishing its builds in 13 hours 32 minutes for $60 in API costs\n- Reviewers report it built seven working apps from a single prompt, including a video editor with working imports and exports\n- It succeeds GPT-6.2 Astra, which drew scathing early reviews; OpenAI is pitching 6.3 as a way to win back users' trust",
+      "summary": "OpenAI introduced GPT-6.3 Astra, calling it its new flagship model \"for your hardest work,\" and benchmark and hands-on results have followed.\n\n- On OpenAI's terminal-based coding benchmark it cost $4.40 per task versus $49.98 for Claude Fable, with effort settings that change what you pay; it also accepts audio and video recordings as input (Geeky Gadgets)\n- In a blind coding test it beat Claude Fable 5.2, finishing its builds in 13 hours 32 minutes for $60 in API costs\n- Reviewers report it built seven working apps from a single prompt, including a video editor with working imports and exports\n- Viral videos show it apparently reconstructing shredded documents from scans, which CNET calls a \"creepier side\" of the model\n- It succeeds GPT-6.2 Astra, which drew scathing early reviews; OpenAI is pitching 6.3 as a way to win back users' trust",
       "importanceScore": 0.85,
       "relevanceScore": 0.95,
       "firstSeenAt": "2026-12-11T21:32:48.970Z",
@@ -1554,6 +1568,13 @@
           "title": "GPT-6.3 Astra Reportedly Reconstructs Shredded Documents from Scans",
           "url": "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-viral-claims/",
           "publishedAt": "2026-12-22T12:47:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "CNET AI",
+          "title": "OpenAI’s GPT-6.3-Astra Can Apparently Reconstruct Shredded Documents",
+          "url": "https://www.cnet.com/tech/services-and-software/openai-gpt-6-3-astra-reconstruct-shredded-documents/",
+          "publishedAt": "2026-12-22T21:18:00.000Z",
           "contribution": "supporting"
         }
       ],
@@ -2531,6 +2552,6 @@
       ]
     }
   ],
-  "totalCount": 133,
+  "totalCount": 131,
   "hasMore": true
 }
