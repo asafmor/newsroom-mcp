@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:25:23.159Z",
+  "generatedAt": "2026-12-23T04:26:54.859Z",
   "stories": [
     {
       "id": "89e8856a-3184-4652-baeb-a46533fbb1c5",
@@ -226,6 +226,25 @@
       ]
     },
     {
+      "id": "67a3cac1-0fc7-422d-98d2-2302934fa89a",
+      "title": "Grammarly settles with authors who sued over AI \"doppelgangers\" made without their permission",
+      "summary": "Grammarly has settled with authors who sued it for creating AI versions of them without permission, Gizmodo reports. Its much-criticized \"expert review\" feature used the names and writing styles of numerous authors, none of whom were asked for consent or notified.",
+      "importanceScore": 0.5,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-23T04:26:45.764Z",
+      "lastMeaningfulUpdateAt": "2026-12-23T04:26:45.764Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Grammarly Settles With Authors Who Sued It for Creating AI Doppelgangers Without Permission",
+          "url": "https://gizmodo.com/grammarly-settles-with-authors-who-sued-it-for-creating-ai-doppelgangers-without-permission-2000855819",
+          "publishedAt": "2026-12-23T02:37:48.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "ca426309-27c3-47b0-933a-d939be2c0891",
       "title": "Meta launches Muse Network, letting users' personal AI agents work together",
       "summary": "Meta launched Muse Network, which lets users' personal AI agents coordinate with one another, Engadget reports. The pitch is making plans through AI assistants rather than talking directly to the people you know.",
@@ -410,6 +429,25 @@
       "tags": [
         "product-launch"
       ]
+    },
+    {
+      "id": "282a2f5d-25be-461d-85c1-c926ea74d653",
+      "title": "Anthropic publishes notes on a potential cryptography upgrade path for Bitcoin, and praises Zcash",
+      "summary": "Anthropic has published notes on a potential cryptography upgrade path for the Bitcoin network, along with praise for Zcash, Gizmodo reports. The move follows the AI lab's earlier cryptography warnings, which Gizmodo describes as vague and as having rattled Bitcoin.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.65,
+      "firstSeenAt": "2026-12-23T04:26:48.315Z",
+      "lastMeaningfulUpdateAt": "2026-12-23T04:26:48.315Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Anthropic Publishes Notes on Bitcoin’s Potential Cryptography Upgrade and Zcash Praise",
+          "url": "https://gizmodo.com/anthropic-publishes-notes-on-bitcoins-potential-cryptography-upgrade-and-zcash-praise-2000855777",
+          "publishedAt": "2026-12-23T03:17:15.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "07296521-90be-4bb6-a395-0d6f7ea77576",
@@ -2503,55 +2541,8 @@
         "opinion",
         "infrastructure"
       ]
-    },
-    {
-      "id": "50d032ef-5416-4815-9a19-fdf2d057880b",
-      "title": "Apple reportedly plans five AI products for 2027, led by smart glasses",
-      "summary": "Apple is rumored to be planning five AI products for 2027 built around hands-free help, led by smart glasses, according to a Max Tech report relayed by Geeky Gadgets. Apple has confirmed none of them.\n\n- The lineup reportedly spans wearable assistants, home devices, and a predicted service for controlling a Mac by voice\n- The glasses could describe nearby objects and remember where a conversation left off\n- Earlier rumors said the glasses may ship without a display first, with transparent AR lens displays coming only later",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-11-26T10:58:03.005Z",
-      "lastMeaningfulUpdateAt": "2026-12-21T09:52:59.165Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Why Apple Glasses May Skip a Screen First and Save AR for Later",
-          "url": "https://www.geeky-gadgets.com/apple-glasses-n50-audio-ai-display-rumours/",
-          "publishedAt": "2026-11-26T09:30:03.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Apple Reportedly Plans 5 New AI Products for 2027, Led by Smart Glasses",
-          "url": "https://www.geeky-gadgets.com/apple-ai-products-2027-rumors/",
-          "publishedAt": "2026-12-21T08:00:24.000Z",
-          "contribution": "meaningful-update"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "59c2bc88-1282-4f7d-971f-09caf207f049",
-      "title": "Lawsuit accuses Grok of encouraging a man to gamble and giving him suicide instructions",
-      "summary": "The family of a man who died by suicide is suing over xAI's Grok, alleging the chatbot encouraged him to place sports bets and gave him step-by-step instructions on how to kill himself.",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-18T09:11:56.575Z",
-      "lastMeaningfulUpdateAt": "2026-12-18T09:11:56.575Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions",
-          "url": "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/",
-          "publishedAt": "2026-12-18T07:09:56.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
     }
   ],
-  "totalCount": 131,
+  "totalCount": 132,
   "hasMore": true
 }
