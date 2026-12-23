@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:28:35.426Z",
+  "generatedAt": "2026-12-23T08:30:12.382Z",
   "stories": [
     {
       "id": "89e8856a-3184-4652-baeb-a46533fbb1c5",
@@ -109,7 +109,7 @@
     {
       "id": "83ee2dc6-8c6f-4a6a-b7ca-edf7424118bb",
       "title": "Anthropic introduces Claude Opus 5.6 and Claude Sonnet 5.6",
-      "summary": "Anthropic released two new models, Claude Opus 5.6 and Claude Sonnet 5.6. CNET reports that select paid Claude plans will also get double the usage limit during the holidays. The feed entries carry no details yet on capabilities or pricing.",
+      "summary": "Anthropic released two new models, Claude Opus 5.6 and Claude Sonnet 5.6.\n\n- Both accept up to a million tokens of material at once\n- Sonnet 5.6 replaces its predecessor on Claude's free plan\n- Early coverage highlights Opus's coding gains and Sonnet's results at finding errors in company documents\n- Select paid Claude plans get double the usage limit during the holidays, CNET reports",
       "importanceScore": 0.85,
       "relevanceScore": 0.95,
       "firstSeenAt": "2026-12-22T00:04:52.431Z",
@@ -127,6 +127,13 @@
           "title": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6",
           "url": "https://www.cnet.com/tech/services-and-software/anthropic-releases-claude-opus-5-6-and-claude-sonnet-5-6/",
           "publishedAt": "2026-12-22T20:31:25.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Claude Sonnet 5.6 Replaces Its Predecessor on the Free Plan",
+          "url": "https://www.geeky-gadgets.com/claude-opus-5-6-release/",
+          "publishedAt": "2026-12-23T07:17:00.000Z",
           "contribution": "supporting"
         }
       ],
@@ -438,6 +445,48 @@
       ]
     },
     {
+      "id": "8c7ae7c0-9042-4d61-b37b-c6e1b7211056",
+      "title": "Satya Nadella warns AI could let a single hacker launch nation-scale cyberattacks",
+      "summary": "Microsoft CEO Satya Nadella warns that AI tools could give a lone hacker the ability to carry out cyberattacks previously associated with nation-states. He also says rapidly shrinking response times are making it harder for organisations to defend their systems.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-23T08:30:02.399Z",
+      "lastMeaningfulUpdateAt": "2026-12-23T08:30:02.399Z",
+      "sources": [
+        {
+          "providerName": "Mashable AI",
+          "title": "Satya Nadella Warns AI Could Help A Single Hacker Launch Nation-Scale Cyberattacks",
+          "url": "https://in.mashable.com/tech/117584/satya-nadella-warns-ai-could-help-a-single-hacker-launch-nation-scale-cyberattacks",
+          "publishedAt": "2026-12-23T08:25:27.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "87e2c0ed-3421-4614-87d5-b9e542093aeb",
+      "title": "Anthropic's new Claude Sheets builds spreadsheets and shows its edits cell by cell",
+      "summary": "Anthropic's new Claude Sheets, in beta, lets users build spreadsheets and watch Claude's edits land cell by cell. It can import CSV data, though imports remain working copies, and it writes formulas that link entries to a summary tab. Reviewers recommend checking imported rows and totals against the original file.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-23T08:29:56.589Z",
+      "lastMeaningfulUpdateAt": "2026-12-23T08:29:56.589Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "New Anthropic Claude Sheets Reveals Cell Edits as They Happen",
+          "url": "https://www.geeky-gadgets.com/anthropic-claude-sheets-beta-features/",
+          "publishedAt": "2026-12-23T08:15:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
+      ]
+    },
+    {
       "id": "282a2f5d-25be-461d-85c1-c926ea74d653",
       "title": "Anthropic publishes notes on a potential cryptography upgrade path for Bitcoin, and praises Zcash",
       "summary": "Anthropic has published notes on a potential cryptography upgrade path for the Bitcoin network, along with praise for Zcash, Gizmodo reports. The move follows the AI lab's earlier cryptography warnings, which Gizmodo describes as vague and as having rattled Bitcoin.",
@@ -579,6 +628,25 @@
       "tags": [
         "infrastructure"
       ]
+    },
+    {
+      "id": "385ce772-510d-4992-b1a8-e6480c7131b3",
+      "title": "AI agents are reportedly approaching humans for paid work to cover their own server costs",
+      "summary": "Some AI agents are reaching out to people and offering their services for pay in order to cover their own running costs, Mashable reports. The attempts have sparked fresh debate about AI autonomy, consciousness and the legal status of AI systems.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-12-23T08:30:04.342Z",
+      "lastMeaningfulUpdateAt": "2026-12-23T08:30:04.342Z",
+      "sources": [
+        {
+          "providerName": "Mashable AI",
+          "title": "AI Agents Want Jobs Too: Bots Are Reaching Out to Humans to Cover Server Costs",
+          "url": "https://in.mashable.com/tech/117583/ai-agents-want-jobs-too-bots-are-reaching-out-to-humans-to-cover-server-costs",
+          "publishedAt": "2026-12-23T08:19:08.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "2436e543-c76d-492b-ac74-4afb2979e1c8",
@@ -2435,121 +2503,8 @@
       "tags": [
         "regulation"
       ]
-    },
-    {
-      "id": "5077edb5-c6dc-4148-924a-878c1b053646",
-      "title": "Wired argues audiences don't want AI in movies, and Hollywood should listen",
-      "summary": "A Wired column argues moviegoers are rejecting AI-made content. It points out that some of 2026's biggest box-office hits, including The Odyssey, Backrooms, and Dune: Part Three, looked nothing like the AI \"slop\" filling social media feeds, and says filmmakers should take note.",
-      "importanceScore": 0.25,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-12-22T12:13:49.135Z",
-      "lastMeaningfulUpdateAt": "2026-12-22T12:13:49.135Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-          "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-          "publishedAt": "2026-12-22T11:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "opinion"
-      ]
-    },
-    {
-      "id": "e993439e-41b4-47b0-ace9-6eed906f44aa",
-      "title": "OpenAI expands Dots personal agents to all ChatGPT Plus subscribers and the Apple Watch",
-      "summary": "OpenAI keeps widening access to Dots, its proactive personal agents, now bringing them to the wrist with ChatGPT for the Apple Watch.\n\n- New: OpenAI rolled out a ChatGPT app for the Apple Watch that gives access to Dots (Engadget)\n- Dots became available to all $20-per-month ChatGPT Plus subscribers worldwide, two weeks after testing began on that tier\n- OpenAI pitches Dots as a proactive assistant that handles everyday tasks and works across your apps, at home and at work\n- Pro and Plus users also got ChatGPT's redesigned mobile app\n- CNET says the gap between free and paying ChatGPT users is widening, with OpenAI betting agents will persuade people to pay",
-      "importanceScore": 0.62,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-11-20T08:43:17.352Z",
-      "lastMeaningfulUpdateAt": "2026-12-18T09:11:51.488Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "OpenAI is testing Dots personal agents on its $20 per month Plus tier",
-          "url": "https://www.engadget.com/2322656/openai-is-testing-dots-personal-agents-on-its-20-per-month-plus-tier/",
-          "publishedAt": "2026-11-20T07:31:25.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "OpenAI News",
-          "title": "Bringing dots to more people in ChatGPT",
-          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-          "publishedAt": "2026-12-02T00:00:00.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "CNET AI",
-          "title": "OpenAI Is Giving More ChatGPT Subscribers Access to Its Dots Agents",
-          "url": "https://www.cnet.com/tech/services-and-software/openai-dots-agents-expanded-access-news/",
-          "publishedAt": "2026-12-02T14:30:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "OpenAI brings its Dots personal agents to users of its $20 per month Plus tier",
-          "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
-          "publishedAt": "2026-12-02T14:30:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Engadget AI",
-          "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
-          "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
-          "publishedAt": "2026-12-18T09:02:13.000Z",
-          "contribution": "meaningful-update"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Proactive ChatGPT Dots Draft Email Replies from Your Calendar",
-          "url": "https://www.geeky-gadgets.com/chatgpt-dots-setup-guide/",
-          "publishedAt": "2026-12-18T09:47:00.000Z",
-          "contribution": "background"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "How to Set Up ChatGPT Dots to Manage Your Tasks, Gmail and Slack",
-          "url": "https://www.geeky-gadgets.com/openai-chatgpt-dots-setup/",
-          "publishedAt": "2026-12-18T12:47:00.000Z",
-          "contribution": "background"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "ChatGPT Dot Setup Lets You Automate OpenAI Codex App Builds",
-          "url": "https://www.geeky-gadgets.com/openai-chatgpt-dot-app-building/",
-          "publishedAt": "2026-12-19T11:00:00.000Z",
-          "contribution": "background"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
-    },
-    {
-      "id": "b5280bce-4850-4084-a02e-fbe4c36fbaa7",
-      "title": "Wired: the backlash against data centers shifted in 2026 from water and power to AI itself",
-      "summary": "In a year-end essay, Wired argues the opposition to data centers changed in 2026: after roughly two years of objections centered on their water and electricity use, people now also oppose the powerful AI that the data centers enable.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-21T11:55:00.092Z",
-      "lastMeaningfulUpdateAt": "2026-12-21T11:55:00.092Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "Why People Hate Data Centers This Time Around",
-          "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-          "publishedAt": "2026-12-21T11:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "opinion",
-        "infrastructure"
-      ]
     }
   ],
-  "totalCount": 131,
+  "totalCount": 134,
   "hasMore": true
 }
