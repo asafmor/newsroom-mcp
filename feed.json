@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:31:57.001Z",
+  "generatedAt": "2026-12-23T12:34:08.744Z",
   "stories": [
     {
       "id": "89e8856a-3184-4652-baeb-a46533fbb1c5",
@@ -135,6 +135,13 @@
           "url": "https://www.geeky-gadgets.com/claude-opus-5-6-release/",
           "publishedAt": "2026-12-23T07:17:00.000Z",
           "contribution": "supporting"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Claude Opus 5.6 Replaces the Older Model with Mixed Hands-on Results",
+          "url": "https://www.geeky-gadgets.com/anthropic-claude-opus-5-6-review/",
+          "publishedAt": "2026-12-23T11:43:00.000Z",
+          "contribution": "supporting"
         }
       ],
       "tags": [
@@ -242,7 +249,7 @@
     {
       "id": "67a3cac1-0fc7-422d-98d2-2302934fa89a",
       "title": "Grammarly settles with authors who sued over AI \"doppelgangers\" made without their permission",
-      "summary": "Grammarly has settled with authors who sued it for creating AI versions of them without permission, Gizmodo reports. Its much-criticized \"expert review\" feature used the names and writing styles of numerous authors, none of whom were asked for consent or notified.",
+      "summary": "Grammarly and its parent company Superhuman will pay between $3 million and $3.5 million to settle a class-action lawsuit from authors over AI versions of them made without permission, Engadget and Gizmodo report. The much-criticized \"expert review\" feature used the names and writing styles of numerous authors, none of whom were asked for consent or notified.",
       "importanceScore": 0.5,
       "relevanceScore": 0.8,
       "firstSeenAt": "2026-12-23T04:26:45.764Z",
@@ -253,6 +260,13 @@
           "title": "Grammarly Settles With Authors Who Sued It for Creating AI Doppelgangers Without Permission",
           "url": "https://gizmodo.com/grammarly-settles-with-authors-who-sued-it-for-creating-ai-doppelgangers-without-permission-2000855819",
           "publishedAt": "2026-12-23T02:37:48.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool",
+          "url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
+          "publishedAt": "2026-12-23T07:12:08.000Z",
           "contribution": "supporting"
         }
       ],
@@ -1225,6 +1239,27 @@
       ]
     },
     {
+      "id": "eb34ceb0-bcde-4763-b722-0e4a00b7ec26",
+      "title": "Professor tricked by a former student for a New York Times AI story says the debate shouldn't just be about cheating",
+      "summary": "Writing in Wired, an educator says a former student tricked them for a New York Times story about AI, and argues the student missed the point: the conversation around AI and higher education shouldn't just be about cheating.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-23T12:33:47.327Z",
+      "lastMeaningfulUpdateAt": "2026-12-23T12:33:47.327Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+          "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+          "publishedAt": "2026-12-23T10:30:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
       "id": "00768418-745f-4b74-8f08-e9d2493cc5fe",
       "title": "Google's new Gemini Helium and Gemini 4 Hydrogen both ace a delegated-project agent test, but differ in solo speed and finish",
       "summary": "In hands-on agent tests reported by Geeky Gadgets, Google's new Gemini Helium and Gemini 4 Hydrogen both earned perfect scores on a delegated project but differed in solo speed and finish. The tests also showed that completion time alone doesn't reveal a job's full cost: a single round of corrections triggered extra coordination and checks.",
@@ -1246,7 +1281,7 @@
     {
       "id": "b93293b6-6db3-4bfa-9ba3-714f5b4f8909",
       "title": "Claude 3D Builds, now in beta, turns ideas into 3D models for physical objects",
-      "summary": "Anthropic launched Claude 3D Builds in beta, a feature that takes users from an idea to a 3D model, pitched as a way to turn ideas into physical objects.",
+      "summary": "Anthropic launched Claude 3D Builds in beta, a feature that turns an idea into a 3D model through conversation, with no CAD knowledge needed.\n\n- Users can start from a photo or sketch and adjust dimensions in chat\n- Models export as files for 3D printing\n- Exploded views show how parts fit together, and assembly instructions include measurements and cutting steps, per Geeky Gadgets",
       "importanceScore": 0.4,
       "relevanceScore": 0.85,
       "firstSeenAt": "2026-12-22T00:04:56.552Z",
@@ -1257,6 +1292,13 @@
           "title": "Turn ideas into physical objects with Claude 3D Builds",
           "url": "https://claude.com/resources/articles/claude-3d-builds",
           "publishedAt": "2026-12-21T00:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Anthropic Claude 3D Builds Lets You Create Files Without CAD",
+          "url": "https://www.geeky-gadgets.com/claude-3d-builds-modeling/",
+          "publishedAt": "2026-12-23T12:17:00.000Z",
           "contribution": "supporting"
         }
       ],
@@ -2489,29 +2531,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "cd0c48ab-a7fe-494e-ac9f-a28ce30b4046",
-      "title": "The US is weighing a mandate to remotely brick AI chips that reach blacklisted countries, and security experts and Nvidia hate it",
-      "summary": "The US government is considering a mandate that would build a kill switch into AI chips, bricking them if they cross into blacklisted territories. WIRED reports that security experts, and Nvidia, call the idea a security nightmare.",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-18T17:18:40.915Z",
-      "lastMeaningfulUpdateAt": "2026-12-18T17:18:40.915Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-          "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-          "publishedAt": "2026-12-18T16:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "regulation"
-      ]
     }
   ],
-  "totalCount": 130,
+  "totalCount": 129,
   "hasMore": true
 }
