@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T04:26:54.859Z",
+  "generatedAt": "2026-12-23T06:28:35.426Z",
   "stories": [
     {
       "id": "89e8856a-3184-4652-baeb-a46533fbb1c5",
@@ -65,6 +65,48 @@
       ]
     },
     {
+      "id": "26fb54da-56cd-4296-8e4c-3f3a9784bb18",
+      "title": "Trump may veto the AI chip export control bill Congress passed unanimously",
+      "summary": "President Trump may veto the AI chip export control bill that Congress sent to his desk without a single vote against, Gizmodo reports.\n\n- The House passed the bill 331 to 0, after the Senate had already passed it unanimously amid concerns about China\n- The bill tightens restrictions on exports of AI chips made by companies like Nvidia\n- Gizmodo frames a possible veto as a favor to Nvidia's stock price, and has said the unanimous passage is a sign a veto might not work\n- WIRED reports that the Jensen Huang scandal galvanized Congress to act, describing the measures as sweeping and designed to slow China's development of advanced AI",
+      "importanceScore": 0.8,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-21T13:56:48.274Z",
+      "lastMeaningfulUpdateAt": "2026-12-23T06:28:24.526Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
+          "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
+          "publishedAt": "2026-12-21T12:34:08.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Wired AI",
+          "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+          "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+          "publishedAt": "2026-12-21T21:52:38.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Chip Export Control Bill Goes to Trump’s Desk After 331-to-Zero Vote in House",
+          "url": "https://gizmodo.com/chip-export-control-bill-goes-to-trumps-desk-after-331-to-zero-vote-in-house-2000855095",
+          "publishedAt": "2026-12-22T01:25:16.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Trump May Veto Unanimously-Passed AI Chip Export Control Bill, Because That Worked With the Epstein Files, Right?",
+          "url": "https://gizmodo.com/trump-may-veto-unanimously-passed-ai-chip-export-control-bill-because-that-worked-with-the-epstein-files-right-2000855840",
+          "publishedAt": "2026-12-23T05:27:41.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "regulation"
+      ]
+    },
+    {
       "id": "83ee2dc6-8c6f-4a6a-b7ca-edf7424118bb",
       "title": "Anthropic introduces Claude Opus 5.6 and Claude Sonnet 5.6",
       "summary": "Anthropic released two new models, Claude Opus 5.6 and Claude Sonnet 5.6. CNET reports that select paid Claude plans will also get double the usage limit during the holidays. The feed entries carry no details yet on capabilities or pricing.",
@@ -90,41 +132,6 @@
       ],
       "tags": [
         "model-release"
-      ]
-    },
-    {
-      "id": "26fb54da-56cd-4296-8e4c-3f3a9784bb18",
-      "title": "AI chip export control bill heads to Trump's desk after a 331-0 House vote",
-      "summary": "The House passed a bill tightening AI chip export controls 331 to 0, sending it to President Trump's desk.\n\n- The Senate had already passed the legislation unanimously, amid concerns about China\n- The bill tightens restrictions on exports of AI chips made by companies like Nvidia\n- Gizmodo says the unanimous passage is a sign a veto might not work\n- WIRED reports that the Jensen Huang scandal galvanized Congress to act, describing the measures as sweeping and designed to slow China's development of advanced AI",
-      "importanceScore": 0.78,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-21T13:56:48.274Z",
-      "lastMeaningfulUpdateAt": "2026-12-22T02:06:42.606Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
-          "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
-          "publishedAt": "2026-12-21T12:34:08.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Wired AI",
-          "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-          "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-          "publishedAt": "2026-12-21T21:52:38.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Chip Export Control Bill Goes to Trump’s Desk After 331-to-Zero Vote in House",
-          "url": "https://gizmodo.com/chip-export-control-bill-goes-to-trumps-desk-after-331-to-zero-vote-in-house-2000855095",
-          "publishedAt": "2026-12-22T01:25:16.000Z",
-          "contribution": "meaningful-update"
-        }
-      ],
-      "tags": [
-        "regulation"
       ]
     },
     {
@@ -2543,6 +2550,6 @@
       ]
     }
   ],
-  "totalCount": 132,
+  "totalCount": 131,
   "hasMore": true
 }
