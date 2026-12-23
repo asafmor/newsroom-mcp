@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:35:43.829Z",
+  "generatedAt": "2026-12-23T16:36:39.343Z",
   "stories": [
     {
       "id": "89e8856a-3184-4652-baeb-a46533fbb1c5",
@@ -696,6 +696,46 @@
       "tags": [
         "product-launch"
       ]
+    },
+    {
+      "id": "4fcdf5dc-bcaf-447b-9eec-67b12ff380c1",
+      "title": "A $99 \"phone\" ships with six apps and lets owners vibe code the rest",
+      "summary": "Engadget covers a $99 \"phone\" that comes with just six apps and has owners vibe code any others they want. It can't make calls, which leads Engadget to ask whether it still counts as a phone.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-23T16:36:34.247Z",
+      "lastMeaningfulUpdateAt": "2026-12-23T16:36:34.247Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "This $99 'phone' comes with six apps and lets you vibe code the rest",
+          "url": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest/",
+          "publishedAt": "2026-12-23T16:00:54.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
+      ]
+    },
+    {
+      "id": "e928c24d-235a-475e-a8e7-10ad0d2df199",
+      "title": "Friend's AI pendant will now cost $999 a month, with \"free\" replacements and upgrades",
+      "summary": "Friend's AI wearable pendant will now cost $999 per month, Engadget reports, a price that includes \"free\" replacements and upgrades. Engadget frames it as the already-unpopular device getting worse again.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-23T16:36:31.948Z",
+      "lastMeaningfulUpdateAt": "2026-12-23T16:36:31.948Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "That AI wearable you don't like just got worse (again)",
+          "url": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
+          "publishedAt": "2026-12-23T16:14:04.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "3a7b3927-0bea-4ced-9636-15da6dcb574d",
@@ -2500,51 +2540,6 @@
         "regulation",
         "safety"
       ]
-    },
-    {
-      "id": "f1967ba6-1919-4a12-96f4-83fe5035e983",
-      "title": "OpenAI is opening an office in Toronto",
-      "summary": "OpenAI announced it is opening an office in Toronto and hiring locally. The announcement highlights Canadian companies using its AI to manage inventory and review financial documents.",
-      "importanceScore": 0.25,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-12-22T16:17:36.852Z",
-      "lastMeaningfulUpdateAt": "2026-12-22T16:17:36.852Z",
-      "sources": [
-        {
-          "providerName": "OpenAI News",
-          "title": "Opening an OpenAI Office in Canada",
-          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-          "publishedAt": "2026-12-22T00:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "f3b496f9-6b27-47d7-8c5b-7d5fa0c1724d",
-      "title": "Nvidia's Microduck robot posts move from sim-to-real obstacle avoidance to prompt-driven agentic control",
-      "summary": "Nvidia's Hugging Face blog series on the Microduck robot now covers agentic control: a new post, \"From Prompt to Action,\" takes it from a prompt to robot actions in Isaac Sim and on a Jetson Orin Nano. An earlier post covered a sim-to-real obstacle-avoidance workflow with Isaac Lab and the Newton physics engine. Neither feed item carried a description, so method details aren't available.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-11-24T18:24:03.287Z",
-      "lastMeaningfulUpdateAt": "2026-12-21T17:59:58.874Z",
-      "sources": [
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-          "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-          "publishedAt": "2026-11-24T16:34:13.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Hugging Face Blog",
-          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-          "publishedAt": "2026-12-21T17:08:49.000Z",
-          "contribution": "meaningful-update"
-        }
-      ],
-      "tags": []
     }
   ],
   "totalCount": 127,
