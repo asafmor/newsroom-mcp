@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:40:33.519Z",
+  "generatedAt": "2026-12-24T00:41:29.861Z",
   "stories": [
     {
       "id": "89e8856a-3184-4652-baeb-a46533fbb1c5",
@@ -737,6 +737,27 @@
           "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
           "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
           "publishedAt": "2026-12-21T10:45:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "f5eee22a-7f8a-4188-be0e-b4caf4332dbb",
+      "title": "Cloudflare splits out the tokenizer and vision encoder to serve open-weight multimodal LLMs at scale",
+      "summary": "Cloudflare says standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Its approach, called TEPD disaggregation, also separates the tokenizer and vision encoder, which it says enables more efficient routing and greater throughput.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-24T00:41:26.064Z",
+      "lastMeaningfulUpdateAt": "2026-12-24T00:41:26.064Z",
+      "sources": [
+        {
+          "providerName": "Cloudflare Blog",
+          "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+          "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+          "publishedAt": "2026-12-23T20:11:04.000Z",
           "contribution": "supporting"
         }
       ],
@@ -1742,36 +1763,8 @@
       "tags": [
         "regulation"
       ]
-    },
-    {
-      "id": "a7b040a7-8bb7-41ad-a538-86e0b69f1960",
-      "title": "Google releases Gemini Decision 2, a faster and more accurate decision model",
-      "summary": "Google released Gemini Decision 2, a new version of its decision model that returns probabilities instead of text answers.\n\n- Google says answers arrive in 120-170 milliseconds\n- Accepts text, images, audio, video and PDFs together, so mixed material can be sorted without converting everything to text\n- Engadget reports it is both faster and more accurate than Gemini Decision 1",
-      "importanceScore": 0.55,
-      "relevanceScore": 0.92,
-      "firstSeenAt": "2026-12-19T17:32:24.107Z",
-      "lastMeaningfulUpdateAt": "2026-12-19T17:32:24.107Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "Google released Gemini Decision 2 — here's what's new and better than before",
-          "url": "https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/",
-          "publishedAt": "2026-12-19T16:30:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Google Gemini Decision 2 Swaps Text Answers for Probabilities",
-          "url": "https://www.geeky-gadgets.com/gemini-decision-2-multimodal-triage/",
-          "publishedAt": "2026-12-21T10:17:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "model-release"
-      ]
     }
   ],
-  "totalCount": 120,
+  "totalCount": 117,
   "hasMore": true
 }
