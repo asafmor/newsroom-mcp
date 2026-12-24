@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-24T20:51:22.020Z",
+  "generatedAt": "2026-12-24T22:52:27.107Z",
   "stories": [
+    {
+      "id": "2ea09cfb-9fe9-4c73-b7bb-4f738ae87e73",
+      "title": "New York Gov. Hochul signs one of the nation's most stringent data center regulations into law",
+      "summary": "New York Gov. Kathy Hochul signed what Gizmodo calls one of the nation's most stringent data center regulations into law. The legislation extends and strengthens her own earlier executive order.",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-24T22:52:23.527Z",
+      "lastMeaningfulUpdateAt": "2026-12-24T22:52:23.527Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Hochul Signs One of Nation’s Most Stringent Data Center Regulations Into Law",
+          "url": "https://gizmodo.com/hochul-signs-one-of-nations-most-stringent-data-center-regulations-into-law-2000856660",
+          "publishedAt": "2026-12-24T22:20:40.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "regulation",
+        "infrastructure"
+      ]
+    },
     {
       "id": "89e8856a-3184-4652-baeb-a46533fbb1c5",
       "title": "S&P downgrades Nvidia to AA- over oversight failures, warning it may go lower as investigations continue",
@@ -1631,36 +1653,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "b93293b6-6db3-4bfa-9ba3-714f5b4f8909",
-      "title": "Claude 3D Builds, now in beta, turns ideas into 3D models for physical objects",
-      "summary": "Anthropic launched Claude 3D Builds in beta, a feature that turns an idea into a 3D model through conversation, with no CAD knowledge needed.\n\n- Users can start from a photo or sketch and adjust dimensions in chat\n- Models export as files for 3D printing\n- Exploded views show how parts fit together, and assembly instructions include measurements and cutting steps, per Geeky Gadgets",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-22T00:04:56.552Z",
-      "lastMeaningfulUpdateAt": "2026-12-22T00:04:56.552Z",
-      "sources": [
-        {
-          "providerName": "Claude Blog",
-          "title": "Turn ideas into physical objects with Claude 3D Builds",
-          "url": "https://claude.com/resources/articles/claude-3d-builds",
-          "publishedAt": "2026-12-21T00:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Anthropic Claude 3D Builds Lets You Create Files Without CAD",
-          "url": "https://www.geeky-gadgets.com/claude-3d-builds-modeling/",
-          "publishedAt": "2026-12-23T12:17:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
     }
   ],
-  "totalCount": 99,
+  "totalCount": 91,
   "hasMore": true
 }
