@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:47:38.308Z",
+  "generatedAt": "2026-12-24T14:48:30.377Z",
   "stories": [
     {
       "id": "89e8856a-3184-4652-baeb-a46533fbb1c5",
@@ -565,6 +565,27 @@
       ],
       "tags": [
         "model-release"
+      ]
+    },
+    {
+      "id": "07309d86-5033-46c2-a727-ede512a5c12e",
+      "title": "Gizmodo: 2026 was the year AI \"stopped making sense\"",
+      "summary": "In a year-end piece, Gizmodo's Webb Wright argues that AI has always been a black box, but never more so than it is today.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-24T14:48:28.340Z",
+      "lastMeaningfulUpdateAt": "2026-12-24T14:48:28.340Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "2026 Was the Year AI Stopped Making Sense",
+          "url": "https://gizmodo.com/2026-was-the-year-ai-stopped-making-sense-2000853651",
+          "publishedAt": "2026-12-24T13:00:46.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "opinion"
       ]
     },
     {
@@ -1574,6 +1595,25 @@
       ]
     },
     {
+      "id": "405b066a-272e-48b5-bb59-e93f1d322192",
+      "title": "Local runtimes Magnitude and llama.cpp run AI models too big for an RTX 4090's memory",
+      "summary": "Geeky Gadgets tests Magnitude and llama.cpp, two local runtimes that can run models too large for GPU memory, including a 250GB download on an RTX 4090. They spread model components across graphics memory, system RAM, and SSD storage.",
+      "importanceScore": 0.22,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-24T14:48:26.804Z",
+      "lastMeaningfulUpdateAt": "2026-12-24T14:48:26.804Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Qwen 3.8 Flash Next Gives You Fast Answers on Your RTX 4090",
+          "url": "https://www.geeky-gadgets.com/magnitude-llama-cpp-performance-tests/",
+          "publishedAt": "2026-12-24T13:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "b93293b6-6db3-4bfa-9ba3-714f5b4f8909",
       "title": "Claude 3D Builds, now in beta, turns ideas into 3D models for physical objects",
       "summary": "Anthropic launched Claude 3D Builds in beta, a feature that turns an idea into a 3D model through conversation, with no CAD knowledge needed.\n\n- Users can start from a photo or sketch and adjust dimensions in chat\n- Models export as files for 3D printing\n- Exploded views show how parts fit together, and assembly instructions include measurements and cutting steps, per Geeky Gadgets",
@@ -1619,48 +1659,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "d1da3745-40b7-4988-9fa8-4ee9ee4b7592",
-      "title": "Google Gemini adds a free tool to import chat history from ChatGPT and Claude",
-      "summary": "Google announced a free Gemini feature that lets ChatGPT and Claude users transfer their chat history into Gemini. It's open to users 18 and older who have Personalisation enabled, under Settings > Import memory to Gemini (Mashable).",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-22T06:09:34.453Z",
-      "lastMeaningfulUpdateAt": "2026-12-22T06:09:34.453Z",
-      "sources": [
-        {
-          "providerName": "Mashable AI",
-          "title": "Here's How Google Gemini's New Chat History Transfer Feature Works For ChatGPT And Claude Users",
-          "url": "https://in.mashable.com/tech/117535/heres-how-google-geminis-new-chat-history-transfer-feature-works-for-chatgpt-and-claude-users",
-          "publishedAt": "2026-12-22T04:32:31.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
-    },
-    {
-      "id": "ac32ceae-2a84-470f-8af9-860adfbfc05b",
-      "title": "Cryptography research group IACR calls for \"fair and non-discriminatory\" access to AI tools",
-      "summary": "The International Association for Cryptologic Research is calling for \"fair and non-discriminatory\" access to AI, Gizmodo reports. The group says existing inequalities will deepen if AI tools for cryptography research are not dispersed more broadly.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-12-22T02:06:44.611Z",
-      "lastMeaningfulUpdateAt": "2026-12-22T02:06:44.611Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Cryptography Group Calls for ‘Fair and Non-Discriminatory’ AI Access",
-          "url": "https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048",
-          "publishedAt": "2026-12-22T02:00:06.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 116,
+  "totalCount": 117,
   "hasMore": true
 }
