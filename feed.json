@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:59:21.432Z",
+  "generatedAt": "2026-12-25T13:00:32.665Z",
   "stories": [
     {
       "id": "78463dbb-7bb7-4569-9112-1b0bfac30176",
@@ -567,6 +567,25 @@
       "tags": [
         "safety"
       ]
+    },
+    {
+      "id": "9b9e62ca-c3d6-4435-9839-046d39d553fc",
+      "title": "Claude's desktop app uploads files, shares a folder, and emails the link in a multi-app walkthrough",
+      "summary": "In a Your AI Workflow walkthrough covered by Geeky Gadgets, Claude's desktop app uploaded 45 files, shared their folder, and emailed the recipient a link. Users can also ask from their phone to have downloads renamed and sorted into folders, as long as the desktop app stays open and online.",
+      "importanceScore": 0.25,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-25T13:00:30.591Z",
+      "lastMeaningfulUpdateAt": "2026-12-25T13:00:30.591Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Claude Desktop App Lets You Hand Off Work Across Open Tabs",
+          "url": "https://www.geeky-gadgets.com/anthropic-claude-desktop-workflow-automation/",
+          "publishedAt": "2026-12-25T11:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "3f5797fc-f976-4275-a8d8-1c9c13b913fe",
@@ -1648,25 +1667,6 @@
       "tags": [
         "opinion"
       ]
-    },
-    {
-      "id": "405b066a-272e-48b5-bb59-e93f1d322192",
-      "title": "Local runtimes Magnitude and llama.cpp run AI models too big for an RTX 4090's memory",
-      "summary": "Geeky Gadgets tests Magnitude and llama.cpp, two local runtimes that can run models too large for GPU memory, including a 250GB download on an RTX 4090. They spread model components across graphics memory, system RAM, and SSD storage.",
-      "importanceScore": 0.22,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-12-24T14:48:26.804Z",
-      "lastMeaningfulUpdateAt": "2026-12-24T14:48:26.804Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Qwen 3.8 Flash Next Gives You Fast Answers on Your RTX 4090",
-          "url": "https://www.geeky-gadgets.com/magnitude-llama-cpp-performance-tests/",
-          "publishedAt": "2026-12-24T13:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
   "totalCount": 83,
