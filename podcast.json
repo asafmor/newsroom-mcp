@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:57:52.571Z",
+  "generatedAt": "2026-12-25T15:30:20.165Z",
   "episodes": [
     {
       "id": "podcast-2026-W52",
@@ -22,8 +22,13 @@
       "totalCharacterCount": 6094,
       "voice": "alloy",
       "instructions": "warm, clear, moderate pace, professional newsroom narrator",
-      "audioStatus": "pending",
-      "audio": null,
+      "audioStatus": "ready",
+      "audio": {
+        "url": "audio/podcast-2026-W52.mp3",
+        "durationSeconds": 346,
+        "sizeBytes": 2769068,
+        "mimeType": "audio/mpeg"
+      },
       "failureReason": null
     },
     {
