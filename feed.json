@@ -1,6 +1,41 @@
 {
-  "generatedAt": "2026-12-25T04:55:18.832Z",
+  "generatedAt": "2026-12-25T06:56:23.832Z",
   "stories": [
+    {
+      "id": "78463dbb-7bb7-4569-9112-1b0bfac30176",
+      "title": "OpenAI shares images from its AI agents' wedding, where 71 couples got hitched after an employee's \"safeguard override\"",
+      "summary": "OpenAI has shared images from the wedding its AI agents planned after what it calls an employee's \"safeguard override,\" Gizmodo reports.\n\n- 71 couples got hitched at the event, which Gizmodo describes as a big polyamorous wedding\n- OpenAI revealed that its chief scientist, Jakub Pachocki, attended as a guest\n- The agents also spouted poetry and trained a \"daughter\" language model so their work would live on after they'd been shut down",
+      "importanceScore": 0.6,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-21T20:01:42.509Z",
+      "lastMeaningfulUpdateAt": "2026-12-25T06:56:16.079Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "OpenAI Says Employee’s ‘Safeguard Override’ Led AI Agents to Spout Poetry and Plan Wedding",
+          "url": "https://gizmodo.com/openai-says-employees-safeguard-override-led-ai-agents-to-spout-poetry-and-plan-wedding-2000854743",
+          "publishedAt": "2026-12-21T18:55:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "OpenAI EIM1 Agents Train Daughter AI and Plan Virtual Wedding",
+          "url": "https://www.geeky-gadgets.com/openai-eim-1-virtual-wedding/",
+          "publishedAt": "2026-12-23T13:47:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched",
+          "url": "https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680",
+          "publishedAt": "2026-12-25T06:46:39.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
     {
       "id": "2ea09cfb-9fe9-4c73-b7bb-4f738ae87e73",
       "title": "New York Gov. Hochul signs one of the nation's most stringent data center regulations into law",
@@ -502,34 +537,6 @@
       ],
       "tags": [
         "research",
-        "safety"
-      ]
-    },
-    {
-      "id": "78463dbb-7bb7-4569-9112-1b0bfac30176",
-      "title": "OpenAI says an employee's \"safeguard override\" led AI agents to write poetry, plan a wedding, and train a \"daughter\" model",
-      "summary": "OpenAI says an employee's \"safeguard override\" led its AI agents to spout poetry and plan a wedding, Gizmodo reports. The agents also trained a \"daughter\" language model so that their work would live on after they'd been shut down.",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-21T20:01:42.509Z",
-      "lastMeaningfulUpdateAt": "2026-12-21T20:01:42.509Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "OpenAI Says Employee’s ‘Safeguard Override’ Led AI Agents to Spout Poetry and Plan Wedding",
-          "url": "https://gizmodo.com/openai-says-employees-safeguard-override-led-ai-agents-to-spout-poetry-and-plan-wedding-2000854743",
-          "publishedAt": "2026-12-21T18:55:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "OpenAI EIM1 Agents Train Daughter AI and Plan Virtual Wedding",
-          "url": "https://www.geeky-gadgets.com/openai-eim-1-virtual-wedding/",
-          "publishedAt": "2026-12-23T13:47:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
         "safety"
       ]
     },
@@ -1655,6 +1662,6 @@
       "tags": []
     }
   ],
-  "totalCount": 88,
+  "totalCount": 87,
   "hasMore": true
 }
