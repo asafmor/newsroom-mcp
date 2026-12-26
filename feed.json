@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:13:20.952Z",
+  "generatedAt": "2026-12-26T17:14:29.552Z",
   "stories": [
     {
       "id": "26fb54da-56cd-4296-8e4c-3f3a9784bb18",
@@ -48,6 +48,28 @@
       ],
       "tags": [
         "regulation"
+      ]
+    },
+    {
+      "id": "22a52a3a-b020-4abd-8633-6028e5cb67d6",
+      "title": "Ant Group open-sources Ling-3.3-flash under the MIT license, with a big benchmark jump over its predecessor",
+      "summary": "Ant Group released Ling-3.3-flash on December 26 as a free download under the MIT license.\n\n- Scores 41 on Artificial Analysis' Intelligence Index, up from 30 for Ling-3.2-flash\n- Keeps the same 560B-parameter scale, with 25B active per token and a 1M-token context\n- Demos show it turning static posters into interactive websites (Geeky Gadgets)",
+      "importanceScore": 0.45,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-26T17:14:23.310Z",
+      "lastMeaningfulUpdateAt": "2026-12-26T17:14:23.310Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Ling-3.3-flash Is Free to Download and Turns Your Posters Into Interactive Websites",
+          "url": "https://www.geeky-gadgets.com/ling-3-3-flash-is-free-to-download-and-turns-your-posters-into-interactive-websites/",
+          "publishedAt": "2026-12-26T16:06:14.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "model-release",
+        "open-source"
       ]
     },
     {
@@ -1172,29 +1194,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "4fcdf5dc-bcaf-447b-9eec-67b12ff380c1",
-      "title": "A $99 \"phone\" ships with six apps and lets owners vibe code the rest",
-      "summary": "Engadget covers a $99 \"phone\" that comes with just six apps and has owners vibe code any others they want. It can't make calls, which leads Engadget to ask whether it still counts as a phone.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-12-23T16:36:34.247Z",
-      "lastMeaningfulUpdateAt": "2026-12-23T16:36:34.247Z",
-      "sources": [
-        {
-          "providerName": "Engadget AI",
-          "title": "This $99 'phone' comes with six apps and lets you vibe code the rest",
-          "url": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest/",
-          "publishedAt": "2026-12-23T16:00:54.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
     }
   ],
-  "totalCount": 76,
+  "totalCount": 77,
   "hasMore": true
 }
