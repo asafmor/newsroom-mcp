@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:10:19.073Z",
+  "generatedAt": "2026-12-26T11:11:38.860Z",
   "stories": [
     {
       "id": "26fb54da-56cd-4296-8e4c-3f3a9784bb18",
@@ -171,6 +171,46 @@
       ]
     },
     {
+      "id": "f1551bb8-d566-4b33-a5cf-843acd0dadae",
+      "title": "Stanford researcher claims Claude's misguided \"biosafety\" concerns undermined legitimate work",
+      "summary": "A Stanford researcher claims Claude's misguided \"biosafety\" concerns undermined legitimate work, calling it a \"serious warning,\" Gizmodo reports. It's not the first complaint that Claude's caution has interfered with someone's work.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-26T11:11:32.976Z",
+      "lastMeaningfulUpdateAt": "2026-12-26T11:11:32.976Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "‘Serious Warning’: Stanford Researcher Claims Claude’s Misguided ‘Biosafety’ Concerns Undermined Legitimate Work",
+          "url": "https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745",
+          "publishedAt": "2026-12-26T10:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "6a82b489-889f-4a39-98a1-1c40cd568ae0",
+      "title": "Phone updates are set to come more often as AI speeds up the discovery of software flaws",
+      "summary": "Apple, Google, and other mobile OS makers are changing the nature of their updates because AI tools are accelerating the discovery of software flaws, Wired reports. Users will need to update their phones more often, and it may get more annoying.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-26T11:11:31.320Z",
+      "lastMeaningfulUpdateAt": "2026-12-26T11:11:31.320Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "You’ll Need to Update Your Phone More Often Now",
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "publishedAt": "2026-12-26T10:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "18f3810d-d880-422d-9dd9-91b3c74da1cd",
       "title": "Anthropic researcher says Opus 5.6 helped him spot an apparent Chinese nuclear test in 1968 Apollo 8 photos",
       "summary": "An Anthropic researcher says Claude Opus 5.6 helped him locate what appear to be images of a Chinese nuclear test, taken from space during the Apollo 8 mission in 1968, Gizmodo reports.",
@@ -189,6 +229,27 @@
       ],
       "tags": [
         "research"
+      ]
+    },
+    {
+      "id": "b37c5f37-a185-43c5-8f12-0087acdcc8bc",
+      "title": "Google's Gemini Gems are becoming Skills, free for everyone to use",
+      "summary": "Google is turning Gemini's Gems into Skills, and they're available to everyone, including people who aren't on a paid Gemini plan, Wired reports in a how-to guide.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-26T11:11:29.140Z",
+      "lastMeaningfulUpdateAt": "2026-12-26T11:11:29.140Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+          "publishedAt": "2026-12-26T10:30:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
       ]
     },
     {
@@ -1136,71 +1197,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "3a7b3927-0bea-4ced-9636-15da6dcb574d",
-      "title": "Anthropic's new Claude Projects reportedly keep working in the cloud after you close your laptop",
-      "summary": "Anthropic's new Claude Projects reportedly keep project threads running in the cloud, so work continues after the laptop is closed, according to a Skill Leap AI walkthrough covered by Geeky Gadgets. The workspace can split one request into parallel tasks, such as a launch page, an email, and an FAQ.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-22T10:11:58.618Z",
-      "lastMeaningfulUpdateAt": "2026-12-22T10:11:58.618Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "New Claude Projects Reportedly Run After You Close Your Laptop",
-          "url": "https://www.geeky-gadgets.com/claude-projects-continuous-threads/",
-          "publishedAt": "2026-12-22T09:45:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
-    },
-    {
-      "id": "992cdbee-9536-4933-872a-d5812eabbfc3",
-      "title": "MIT Technology Review essay: AI is giving people an extreme case of \"future shock\"",
-      "summary": "In an MIT Technology Review book review, Lee Vinsel writes that AI is giving people an extreme case of future shock. It opens with Johns Hopkins historian Louis Hyman at the beach with his son while Claude organized what became a conference on AI with more than 1,600 people. The feed carried only the opening.",
-      "importanceScore": 0.25,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-12-24T10:46:26.898Z",
-      "lastMeaningfulUpdateAt": "2026-12-24T10:46:26.898Z",
-      "sources": [
-        {
-          "providerName": "MIT AI",
-          "title": "AI is giving people an extreme case of future shock",
-          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-          "publishedAt": "2026-12-24T10:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "opinion"
-      ]
-    },
-    {
-      "id": "31879d4d-602d-47a9-9b69-cf436bbe5f27",
-      "title": "Neel Nanda reportedly resigns as head of Google's AI interpretability team, warning reasoning monitoring will soon fail",
-      "summary": "Neel Nanda has resigned as leader of Google's team studying AI's inner workings, as models get better at reasoning without showing their work, Geeky Gadgets says, citing YouTuber Wes Roth. Nanda reportedly expects monitoring of AI's written reasoning to become unreliable within six to 12 months, raising doubts about what reassuring safety test results can show.",
-      "importanceScore": 0.5,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-21T09:52:55.663Z",
-      "lastMeaningfulUpdateAt": "2026-12-21T09:52:55.663Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Departing Google AI Lead Explains Why Chatbot Safety Rules May Fail",
-          "url": "https://www.geeky-gadgets.com/anthropic-model-7-reasoning-leap/",
-          "publishedAt": "2026-12-21T08:45:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
     }
   ],
-  "totalCount": 75,
+  "totalCount": 77,
   "hasMore": true
 }
