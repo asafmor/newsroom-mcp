@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:24:30.282Z",
+  "generatedAt": "2026-12-27T15:25:51.940Z",
   "stories": [
     {
       "id": "26fb54da-56cd-4296-8e4c-3f3a9784bb18",
@@ -48,6 +48,48 @@
       ],
       "tags": [
         "regulation"
+      ]
+    },
+    {
+      "id": "7d47699d-0386-43e5-a236-5b0b6a1974b3",
+      "title": "Google DeepMind adds dedicated cryptanalysis safeguards to Gemini",
+      "summary": "Google DeepMind published a post on dedicated cryptanalysis safeguards for Gemini, weeks after OpenAI and Anthropic said their own models had found weaknesses in some internet encryption. The feed carried only the title, so details on what the safeguards block and who they affect aren't available yet.",
+      "importanceScore": 0.55,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-27T15:25:42.035Z",
+      "lastMeaningfulUpdateAt": "2026-12-27T15:25:42.035Z",
+      "sources": [
+        {
+          "providerName": "Google DeepMind",
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "publishedAt": "2026-12-27T14:50:31.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "457abcef-9bb1-4115-a9b8-9a315cf1f87f",
+      "title": "Amazon claims its new Trainium3SR hardware makes coding models output nearly five times faster",
+      "summary": "Amazon claims its new Trainium3SR hardware can deliver nearly five times faster coding-model output, Geeky Gadgets reports. The design splits the work between separate chips for reading prompts and generating responses, with the response chip keeping model data in fast on-chip SRAM.",
+      "importanceScore": 0.45,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-27T15:25:44.137Z",
+      "lastMeaningfulUpdateAt": "2026-12-27T15:25:44.137Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Fresh Amazon Trainium3SR Tests Claim Five Times Faster Code",
+          "url": "https://www.geeky-gadgets.com/amazon-trainium-3-sr-sram-architecture/",
+          "publishedAt": "2026-12-27T15:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "infrastructure"
       ]
     },
     {
@@ -477,6 +519,27 @@
       ],
       "tags": [
         "regulation"
+      ]
+    },
+    {
+      "id": "4e469f00-8309-4826-9ca1-0d6e5b906b4a",
+      "title": "Engadget makes the case for using both Claude and ChatGPT",
+      "summary": "Engadget argues against staying loyal to a single chatbot, saying Claude and ChatGPT each shine in different areas and that knowing where could change how you get everyday work done.",
+      "importanceScore": 0.2,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2026-12-27T15:25:45.713Z",
+      "lastMeaningfulUpdateAt": "2026-12-27T15:25:45.713Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Claude Or ChatGPT? Here's why you should actually use both",
+          "url": "https://www.engadget.com/2353314/claude-chatgpt-why-you-should-use-both/",
+          "publishedAt": "2026-12-27T14:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "opinion"
       ]
     },
     {
@@ -1135,67 +1198,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "2436e543-c76d-492b-ac74-4afb2979e1c8",
-      "title": "Google's new Antigravity mobile apps put AI coding agents on your phone",
-      "summary": "Google released Antigravity mobile apps for iOS and Android that let users build and publish apps by voice from a phone, asking AI agents to write code and following their progress, Geeky Gadgets reports. Conversation history carries across devices, so work can continue on a computer.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-22T16:17:39.240Z",
-      "lastMeaningfulUpdateAt": "2026-12-22T16:17:39.240Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "New Google Antigravity Apps Put AI Code Agents on Your Phone",
-          "url": "https://www.geeky-gadgets.com/google-antigravity-mobile-apps/",
-          "publishedAt": "2026-12-22T14:15:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
-    },
-    {
-      "id": "b47360fc-39a8-4191-8a85-dc0846b150fe",
-      "title": "CNET: Google's SynthID tool can help spot AI-generated photos and video, though it's not foolproof",
-      "summary": "CNET walks through using Google's SynthID as an online check for photos and video that seem too good to be true, flagging ones that are AI-generated. It cautions that the tool is not foolproof.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.75,
-      "firstSeenAt": "2026-12-23T18:38:13.122Z",
-      "lastMeaningfulUpdateAt": "2026-12-23T18:38:13.122Z",
-      "sources": [
-        {
-          "providerName": "CNET AI",
-          "title": "Stop Falling for AI Photos: Google’s SynthID Spots AI-Generated Slop",
-          "url": "https://www.cnet.com/tech/services-and-software/google-synthid-tool-spots-ai-fake-photos-and-video/",
-          "publishedAt": "2026-12-23T15:00:10.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "3dc5d158-1032-49ab-af80-2d7855d301e9",
-      "title": "Silicon Valley is throwing \"papal parties\" to read Pope Leo XIV's encyclical on the perils of AI",
-      "summary": "People in Silicon Valley are gathering for \"papal parties,\" live readings of Pope Leo XIV's encyclical on the perils of AI. Wired sees the trend, which emerged this year, as a sign that tech workers are yearning for something bigger.",
-      "importanceScore": 0.25,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-24T12:47:30.259Z",
-      "lastMeaningfulUpdateAt": "2026-12-24T12:47:30.259Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-          "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-          "publishedAt": "2026-12-24T11:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 76,
+  "totalCount": 79,
   "hasMore": true
 }
