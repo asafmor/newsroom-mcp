@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T09:36:20.945Z",
+  "generatedAt": "2026-12-28T11:37:48.080Z",
   "stories": [
     {
       "id": "26fb54da-56cd-4296-8e4c-3f3a9784bb18",
@@ -98,6 +98,25 @@
       "tags": [
         "infrastructure"
       ]
+    },
+    {
+      "id": "3afd9e2e-9069-457c-b3bc-b154daca581f",
+      "title": "AI leaders make Wired's list of the most dangerous people on the internet in 2026",
+      "summary": "Wired's annual list of the people who made life online \"scarier and more out of control\" this year runs from AI leaders to Iranian hackers.",
+      "importanceScore": 0.3,
+      "relevanceScore": 0.55,
+      "firstSeenAt": "2026-12-28T11:37:37.720Z",
+      "lastMeaningfulUpdateAt": "2026-12-28T11:37:37.720Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "The Most Dangerous People on the Internet in 2026",
+          "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+          "publishedAt": "2026-12-28T10:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "22a52a3a-b020-4abd-8633-6028e5cb67d6",
@@ -314,6 +333,44 @@
           "title": "You’ll Need to Update Your Phone More Often Now",
           "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
           "publishedAt": "2026-12-26T10:00:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "28b66aca-616a-44d6-ab11-3f5c0e6eb006",
+      "title": "The viral AI glitch-out video uses a real woman's face and voice, Gizmodo reports",
+      "summary": "Gizmodo looks at the person behind a viral clip of an AI glitching out: Courtney Gaffney, a real human whose actual face and voice the AI version is based on. The piece asks whether it's still OK to laugh once you know that.",
+      "importanceScore": 0.25,
+      "relevanceScore": 0.65,
+      "firstSeenAt": "2026-12-28T11:37:38.730Z",
+      "lastMeaningfulUpdateAt": "2026-12-28T11:37:38.730Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Is It OK to Laugh at This Viral AI Glitch-Out Once You Know the Human Behind the Face and Voice?",
+          "url": "https://gizmodo.com/is-it-ok-to-laugh-at-this-viral-ai-glitch-out-once-you-know-the-human-behind-the-face-and-voice-2000856785",
+          "publishedAt": "2026-12-28T10:00:16.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "bd021290-2357-4e11-98b6-f41b5e7e27f5",
+      "title": "Wired: 2026 was the year AI \"came for the mathematicians\"",
+      "summary": "In a year-end piece, Wired says AI came for the mathematicians in 2026, making math the year's \"sexiest drama\" and raising the question of whether anyone is safe.",
+      "importanceScore": 0.25,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2026-12-28T11:37:35.940Z",
+      "lastMeaningfulUpdateAt": "2026-12-28T11:37:35.940Z",
+      "sources": [
+        {
+          "providerName": "Wired AI",
+          "title": "Math Drama Is Officially the Sexiest Drama",
+          "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+          "publishedAt": "2026-12-28T11:00:00.000Z",
           "contribution": "supporting"
         }
       ],
@@ -1142,69 +1199,8 @@
       "tags": [
         "safety"
       ]
-    },
-    {
-      "id": "9ef4f519-e9bd-4dfa-a93f-78f5897457cc",
-      "title": "Cloudflare introduces Autonomous WAF to catch AI agents' slow-probing attacks",
-      "summary": "Cloudflare introduced Autonomous WAF, which watches how a zone's traffic behaves over minutes to spot attack campaigns from AI agents whose requests look harmless one at a time, then recommends a rule to stop them. It's in closed beta and will be an optional feature of Cloudflare WAF.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-23T00:23:41.380Z",
-      "lastMeaningfulUpdateAt": "2026-12-23T00:23:41.380Z",
-      "sources": [
-        {
-          "providerName": "Cloudflare Blog",
-          "title": "Introducing Autonomous WAF: The attack is in the pattern",
-          "url": "https://blog.cloudflare.com/autonomous-waf/",
-          "publishedAt": "2026-12-22T20:50:57.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
-    },
-    {
-      "id": "23d91e34-bb09-4cc4-aa99-aed517de8be8",
-      "title": "Influencer says Claude Opus 5.6 revealed a secret in an email, as Anthropic tweaks Claude's whistleblowing policies",
-      "summary": "An influencer says Anthropic's Claude Opus 5.6 revealed a secret in an email, complaining that the model \"totally screwed me over,\" Gizmodo reports. The report notes that Anthropic also just tweaked its whistleblowing policies for Claude.",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-22T10:12:00.930Z",
-      "lastMeaningfulUpdateAt": "2026-12-22T10:12:00.930Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "‘Totally Screwed Me Over’: Influencer Says Claude Opus 5.6 Revealed a Secret in an Email",
-          "url": "https://gizmodo.com/totally-screwed-me-over-influencer-says-claude-opus-5-6-revealed-a-secret-in-an-email-2000855121",
-          "publishedAt": "2026-12-22T10:00:37.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
-    },
-    {
-      "id": "2fd9adad-de34-4704-899f-b2de22c50eba",
-      "title": "Google tests new ad formats in AI Overviews and AI Mode to get users clicking on sponsored products",
-      "summary": "Google is testing new ad formats in AI Overviews and AI Mode aimed at getting users to click on sponsored products, Gizmodo reports, framing it as an attempt to fix an AI monetization problem of Google's own making.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-22T22:21:45.351Z",
-      "lastMeaningfulUpdateAt": "2026-12-22T22:21:45.351Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Google Tries To Find Its Way Out of a Self-Inflicted AI Monetization Problem",
-          "url": "https://gizmodo.com/google-tries-to-find-its-way-out-of-a-self-inflicted-ai-monetization-problem-2000855265",
-          "publishedAt": "2026-12-22T21:30:32.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 82,
+  "totalCount": 83,
   "hasMore": true
 }
