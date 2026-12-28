@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:37:48.080Z",
+  "generatedAt": "2026-12-28T13:39:43.789Z",
   "stories": [
     {
       "id": "26fb54da-56cd-4296-8e4c-3f3a9784bb18",
@@ -79,6 +79,27 @@
       ]
     },
     {
+      "id": "c33327b5-39b0-4986-b920-35e99ab2db58",
+      "title": "MiniMax's new M4 model finishes tasks for about half what Kimi costs, a comparison finds",
+      "summary": "MiniMax's new M4 model completed tasks for $1.74 each in a comparison, roughly half of Kimi's cost, Geeky Gadgets reports.\n\n- Channel World of AI says M4 can build and publish games autonomously\n- It can also produce financial research with citations\n- Reasoning effort is adjustable, but extra thinking can mean longer waits",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-28T13:39:35.072Z",
+      "lastMeaningfulUpdateAt": "2026-12-28T13:39:35.072Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "MiniMax M4 Finishes AI Tasks for Roughly Half the Cost of Kimi",
+          "url": "https://www.geeky-gadgets.com/minimax-m4-performance-review/",
+          "publishedAt": "2026-12-28T13:00:14.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "model-release"
+      ]
+    },
+    {
       "id": "457abcef-9bb1-4115-a9b8-9a315cf1f87f",
       "title": "Amazon claims its new Trainium3SR hardware makes coding models output nearly five times faster",
       "summary": "Amazon claims its new Trainium3SR hardware can deliver nearly five times faster coding-model output, Geeky Gadgets reports. The design splits the work between separate chips for reading prompts and generating responses, with the response chip keeping model data in fast on-chip SRAM.",
@@ -98,6 +119,25 @@
       "tags": [
         "infrastructure"
       ]
+    },
+    {
+      "id": "df63f39b-fc46-4c23-9778-ebfe1b3192df",
+      "title": "Ars Technica: 2026 was the year AI \"changed security forever\"",
+      "summary": "In a year-end piece, Ars Technica's Dan Goodin says AI changed security forever in 2026, and sorts through the good, the bad, and the hype of its role in today's defenses.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-28T13:39:36.962Z",
+      "lastMeaningfulUpdateAt": "2026-12-28T13:39:36.962Z",
+      "sources": [
+        {
+          "providerName": "Ars Technica",
+          "title": "2026 was the year that AI changed security forever",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "publishedAt": "2026-12-28T13:00:38.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "3afd9e2e-9069-457c-b3bc-b154daca581f",
@@ -1157,48 +1197,6 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "07296521-90be-4bb6-a395-0d6f7ea77576",
-      "title": "OpenAI says GPT-Ada helped physicists make progress on decades-old problems",
-      "summary": "In two preprints, physicists describe how OpenAI's GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time, OpenAI says.",
-      "importanceScore": 0.55,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-21T15:58:37.327Z",
-      "lastMeaningfulUpdateAt": "2026-12-21T15:58:37.327Z",
-      "sources": [
-        {
-          "providerName": "OpenAI News",
-          "title": "GPT-Ada helps physicists make progress on decades-old problems",
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "publishedAt": "2026-12-21T06:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "research"
-      ]
-    },
-    {
-      "id": "1c016c56-904a-4be1-984c-4057415d15e6",
-      "title": "AI safety watchdog warns humans can't fully account for all the risks of AI misalignment",
-      "summary": "An AI safety watchdog is warning that humans cannot fully account for all the risks of AI misalignment, Gizmodo reports. The feed carried only the headline and a one-line quip, so which group issued the warning and what it's based on aren't available yet.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-23T00:23:43.602Z",
-      "lastMeaningfulUpdateAt": "2026-12-23T00:23:43.602Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "AI Safety Watchdog Warns Humans Cannot Fully Account for All the Risks of AI Misalignment",
-          "url": "https://gizmodo.com/ai-safety-watchdog-warns-humans-cannot-fully-account-for-all-the-risks-of-ai-misalignment-2000855673",
-          "publishedAt": "2026-12-22T22:30:37.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
     }
   ],
   "totalCount": 83,
