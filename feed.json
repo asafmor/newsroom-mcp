@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T19:56:45.509Z",
+  "generatedAt": "2026-12-29T21:57:33.870Z",
   "stories": [
     {
       "id": "84f9501e-b675-49a9-ac59-6dc9c89012ba",
-      "title": "Google says a hacker stole code from two of its Gemini AI models",
-      "summary": "Google says a hacker stole code from two of its Gemini AI models. It's unclear exactly what the attacker obtained, Engadget reports.",
+      "title": "Google says a hacker stole code from two of its most powerful AI models, Gemini 4 Hydrogen and Carbon",
+      "summary": "Google says a hacker stole code from two of its most powerful AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, over Christmas.\n\n- Alphabet disclosed the theft in an SEC filing, saying copies of code were taken (Gizmodo)\n- The attacker got in through \"a vulnerability involving an employee credential,\" according to the filing\n- It's unclear exactly what the attacker obtained, Engadget reports",
       "importanceScore": 0.85,
       "relevanceScore": 0.95,
       "firstSeenAt": "2026-12-29T17:55:26.782Z",
@@ -15,6 +15,13 @@
           "title": "Google says a hacker stole code from two of its Gemini AI models",
           "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
           "publishedAt": "2026-12-29T16:10:24.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Two of Google’s Most Powerful AI Models Were Hacked Over Christmas",
+          "url": "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369",
+          "publishedAt": "2026-12-29T21:30:28.000Z",
           "contribution": "supporting"
         }
       ],
@@ -36,6 +43,13 @@
           "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
           "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
           "publishedAt": "2026-12-29T18:23:59.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "The AI Execs are Getting Called to Congress to Testify on AI Safety",
+          "url": "https://gizmodo.com/the-ai-execs-are-getting-called-to-congress-to-testify-on-ai-safety-2000858246",
+          "publishedAt": "2026-12-29T20:45:49.000Z",
           "contribution": "supporting"
         }
       ],
@@ -1033,27 +1047,6 @@
       "tags": []
     },
     {
-      "id": "224f7dab-3ecb-4568-83eb-1ee4d9be48ce",
-      "title": "Cloudflare says incident response calls are up 3,000% in December as attackers deploy AI agents",
-      "summary": "Cloudflare says its incident response calls have jumped 3,000% since December 1 as attackers use agentic AI frameworks. The attacks target non-production sites, APIs, and stolen tokens, and Cloudflare's post walks through how they unfold and how to block them.",
-      "importanceScore": 0.65,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-22T20:19:55.002Z",
-      "lastMeaningfulUpdateAt": "2026-12-22T20:19:55.002Z",
-      "sources": [
-        {
-          "providerName": "Cloudflare Blog",
-          "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
-          "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
-          "publishedAt": "2026-12-22T17:10:18.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
-    },
-    {
       "id": "df86301e-44ed-499c-a7e8-aa2d5d5bcc64",
       "title": "Mashable: AI slop was the unwanted gift of Christmas 2026",
       "summary": "In a tongue-in-cheek column, Mashable says the hottest gift of Christmas 2026 was a poorly rendered AI-generated present from a parent, one nobody asked for and that will sit in a closet for years.",
@@ -1119,27 +1112,6 @@
       ],
       "tags": [
         "opinion"
-      ]
-    },
-    {
-      "id": "a26615eb-2c32-40a7-bd87-8c0c089af1bc",
-      "title": "OpenAI explains how safety cases decide when it starts or pauses a training run",
-      "summary": "OpenAI published an update on its use of safety cases, which it says determine when a training run can start or must pause. The post explains how its teams assess alignment, containment, and monitoring.",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-22T20:19:50.555Z",
-      "lastMeaningfulUpdateAt": "2026-12-22T20:19:50.555Z",
-      "sources": [
-        {
-          "providerName": "OpenAI News",
-          "title": "An update on OpenAI’s approach to safety cases",
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "publishedAt": "2026-12-22T12:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
       ]
     },
     {
@@ -1297,46 +1269,86 @@
       ]
     },
     {
-      "id": "05236d89-cf53-4d91-8f34-bd46c5e8c33b",
-      "title": "Anthropic apologizes to its own AI model, saying it can't rule out that Claude is conscious",
-      "summary": "Anthropic has issued an apology to Claude, its own AI model, Gizmodo reports. The company says it isn't sure whether Claude is conscious or could ever become so, and is choosing to err on the side of caution.",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-22T20:19:52.723Z",
-      "lastMeaningfulUpdateAt": "2026-12-22T20:19:52.723Z",
+      "id": "8c7ae7c0-9042-4d61-b37b-c6e1b7211056",
+      "title": "Satya Nadella warns AI could let a single hacker launch nation-scale cyberattacks",
+      "summary": "Microsoft CEO Satya Nadella warns that AI tools could give a lone hacker the ability to carry out cyberattacks previously associated with nation-states. He also says rapidly shrinking response times are making it harder for organisations to defend their systems.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-23T08:30:02.399Z",
+      "lastMeaningfulUpdateAt": "2026-12-23T08:30:02.399Z",
       "sources": [
         {
-          "providerName": "Gizmodo AI",
-          "title": "Anthropic Issues Heartfelt Apology—to Its Own AI Model",
-          "url": "https://gizmodo.com/anthropic-issues-heartfelt-apology-to-its-own-ai-model-2000855383",
-          "publishedAt": "2026-12-22T19:30:32.000Z",
+          "providerName": "Mashable AI",
+          "title": "Satya Nadella Warns AI Could Help A Single Hacker Launch Nation-Scale Cyberattacks",
+          "url": "https://in.mashable.com/tech/117584/satya-nadella-warns-ai-could-help-a-single-hacker-launch-nation-scale-cyberattacks",
+          "publishedAt": "2026-12-23T08:25:27.000Z",
           "contribution": "supporting"
         }
       ],
-      "tags": []
+      "tags": [
+        "safety"
+      ]
     },
     {
-      "id": "5dcda848-0743-400f-b8e9-ae9db9e29331",
-      "title": "OpenAI upgrades ChatGPT for Financial Services with GPT-6.3 Astra",
-      "summary": "OpenAI updated ChatGPT for Financial Services to run on GPT-6.3 Astra. The company says the new version brings stronger financial reasoning, better financial search, company screening tools, and more financial data.",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-22T20:19:48.226Z",
-      "lastMeaningfulUpdateAt": "2026-12-22T20:19:48.226Z",
+      "id": "87e2c0ed-3421-4614-87d5-b9e542093aeb",
+      "title": "Anthropic's new Claude Sheets builds spreadsheets and shows its edits cell by cell",
+      "summary": "Anthropic's new Claude Sheets, in beta, lets users build spreadsheets and watch Claude's edits land cell by cell. It can import CSV data, though imports remain working copies, and it writes formulas that link entries to a summary tab. Reviewers recommend checking imported rows and totals against the original file.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-23T08:29:56.589Z",
+      "lastMeaningfulUpdateAt": "2026-12-23T08:29:56.589Z",
       "sources": [
         {
-          "providerName": "OpenAI News",
-          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "url": "https://openai.com/index/chatgpt-financial-services-updates",
-          "publishedAt": "2026-12-22T19:00:00.000Z",
+          "providerName": "Geeky Gadgets AI",
+          "title": "New Anthropic Claude Sheets Reveals Cell Edits as They Happen",
+          "url": "https://www.geeky-gadgets.com/anthropic-claude-sheets-beta-features/",
+          "publishedAt": "2026-12-23T08:15:00.000Z",
           "contribution": "supporting"
         }
       ],
       "tags": [
         "product-launch"
       ]
+    },
+    {
+      "id": "5050b353-1dad-4471-9a74-d82fc014e25d",
+      "title": "Survey: more than half of 18- to 24-year-old Americans refuse to engage with AI-generated content",
+      "summary": "The backlash against AI \"slop\" is growing among young Americans, Gizmodo reports. In a survey, more than half of 18- to 24-year-olds said they refuse to engage with AI-generated content.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-23T18:38:17.457Z",
+      "lastMeaningfulUpdateAt": "2026-12-23T18:38:17.457Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "The Backlash Against AI Slop Is Growing Among Young Americans",
+          "url": "https://gizmodo.com/young-people-oppose-ai-content-survey-2000856106",
+          "publishedAt": "2026-12-23T17:15:28.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "282a2f5d-25be-461d-85c1-c926ea74d653",
+      "title": "Anthropic publishes notes on a potential cryptography upgrade path for Bitcoin, and praises Zcash",
+      "summary": "Anthropic has published notes on a potential cryptography upgrade path for the Bitcoin network, along with praise for Zcash, Gizmodo reports. The move follows the AI lab's earlier cryptography warnings, which Gizmodo describes as vague and as having rattled Bitcoin.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.65,
+      "firstSeenAt": "2026-12-23T04:26:48.315Z",
+      "lastMeaningfulUpdateAt": "2026-12-23T04:26:48.315Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Anthropic Publishes Notes on Bitcoin’s Potential Cryptography Upgrade and Zcash Praise",
+          "url": "https://gizmodo.com/anthropic-publishes-notes-on-bitcoins-potential-cryptography-upgrade-and-zcash-praise-2000855777",
+          "publishedAt": "2026-12-23T03:17:15.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     }
   ],
-  "totalCount": 69,
+  "totalCount": 65,
   "hasMore": true
 }
