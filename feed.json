@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:52:01.039Z",
+  "generatedAt": "2026-12-29T13:53:26.970Z",
   "stories": [
     {
       "id": "26fb54da-56cd-4296-8e4c-3f3a9784bb18",
@@ -383,6 +383,28 @@
       ],
       "tags": [
         "safety"
+      ]
+    },
+    {
+      "id": "f5fed59a-7c2c-4dd6-a077-0df9b75181b3",
+      "title": "OpenCode 2.0 lets AI subagents code in the background, and claims up to 100x the speed of its old app",
+      "summary": "Anomaly's open-source coding agent OpenCode 2.0 lets you keep working in your main session while other agents run in the background. The company says it is up to 100 times faster than its previous Electron desktop app.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-29T13:53:24.217Z",
+      "lastMeaningfulUpdateAt": "2026-12-29T13:53:24.217Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "New OpenCode 2.0 Lets AI Subagents Code in the Background",
+          "url": "https://www.geeky-gadgets.com/opencode-2-0-rust-app/",
+          "publishedAt": "2026-12-29T12:43:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch",
+        "open-source"
       ]
     },
     {
@@ -1308,29 +1330,8 @@
       "tags": [
         "safety"
       ]
-    },
-    {
-      "id": "87e2c0ed-3421-4614-87d5-b9e542093aeb",
-      "title": "Anthropic's new Claude Sheets builds spreadsheets and shows its edits cell by cell",
-      "summary": "Anthropic's new Claude Sheets, in beta, lets users build spreadsheets and watch Claude's edits land cell by cell. It can import CSV data, though imports remain working copies, and it writes formulas that link entries to a summary tab. Reviewers recommend checking imported rows and totals against the original file.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-23T08:29:56.589Z",
-      "lastMeaningfulUpdateAt": "2026-12-23T08:29:56.589Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "New Anthropic Claude Sheets Reveals Cell Edits as They Happen",
-          "url": "https://www.geeky-gadgets.com/anthropic-claude-sheets-beta-features/",
-          "publishedAt": "2026-12-23T08:15:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
     }
   ],
-  "totalCount": 72,
+  "totalCount": 71,
   "hasMore": true
 }
