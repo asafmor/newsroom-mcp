@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-29T15:54:42.879Z",
+  "generatedAt": "2026-12-29T17:55:34.335Z",
   "stories": [
+    {
+      "id": "84f9501e-b675-49a9-ac59-6dc9c89012ba",
+      "title": "Google says a hacker stole code from two of its Gemini AI models",
+      "summary": "Google says a hacker stole code from two of its Gemini AI models. It's unclear exactly what the attacker obtained, Engadget reports.",
+      "importanceScore": 0.85,
+      "relevanceScore": 0.95,
+      "firstSeenAt": "2026-12-29T17:55:26.782Z",
+      "lastMeaningfulUpdateAt": "2026-12-29T17:55:26.782Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Google says a hacker stole code from two of its Gemini AI models",
+          "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+          "publishedAt": "2026-12-29T16:10:24.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "safety"
+      ]
+    },
     {
       "id": "26fb54da-56cd-4296-8e4c-3f3a9784bb18",
       "title": "Trump refuses to sign the AI chip export control bill, warning it could spark World War III",
@@ -292,7 +313,7 @@
     {
       "id": "c2e63552-b4e6-4b3a-801f-ce707c13359c",
       "title": "Anthropic pulls a hidden device-check module from Claude Desktop after backlash",
-      "summary": "Anthropic has removed a hidden module from its Claude Desktop app after a backlash, Gizmodo reports, describing the module as \"spyware-like.\" The company called the hidden device check a test targeted at unauthorized account farms.",
+      "summary": "Anthropic has removed a hidden device-fingerprinting module from its Claude Desktop app after a public backlash.\n\n- Gizmodo described the module as \"spyware-like\"\n- Anthropic called it a test targeted at unauthorized account farms\n- The company says fewer than 10 percent of Claude Desktop users on personal plans were enrolled, per Engadget",
       "importanceScore": 0.7,
       "relevanceScore": 0.9,
       "firstSeenAt": "2026-12-28T19:42:23.917Z",
@@ -303,6 +324,13 @@
           "title": "Anthropic Pulls Hidden Spyware-Like Module From Claude Desktop After Backlash",
           "url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
           "publishedAt": "2026-12-28T18:45:08.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+          "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+          "publishedAt": "2026-12-29T16:40:41.000Z",
           "contribution": "supporting"
         }
       ],
@@ -1309,29 +1337,8 @@
       "tags": [
         "safety"
       ]
-    },
-    {
-      "id": "87e2c0ed-3421-4614-87d5-b9e542093aeb",
-      "title": "Anthropic's new Claude Sheets builds spreadsheets and shows its edits cell by cell",
-      "summary": "Anthropic's new Claude Sheets, in beta, lets users build spreadsheets and watch Claude's edits land cell by cell. It can import CSV data, though imports remain working copies, and it writes formulas that link entries to a summary tab. Reviewers recommend checking imported rows and totals against the original file.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-23T08:29:56.589Z",
-      "lastMeaningfulUpdateAt": "2026-12-23T08:29:56.589Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "New Anthropic Claude Sheets Reveals Cell Edits as They Happen",
-          "url": "https://www.geeky-gadgets.com/anthropic-claude-sheets-beta-features/",
-          "publishedAt": "2026-12-23T08:15:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
     }
   ],
-  "totalCount": 69,
+  "totalCount": 68,
   "hasMore": true
 }
