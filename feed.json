@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:53:26.970Z",
+  "generatedAt": "2026-12-29T15:54:42.879Z",
   "stories": [
     {
       "id": "26fb54da-56cd-4296-8e4c-3f3a9784bb18",
@@ -1210,27 +1210,6 @@
       ]
     },
     {
-      "id": "71d60e0a-24f9-4190-b6ac-312ebb0be7fd",
-      "title": "Google DeepMind publishes an early assessment of its built-in security oversight agent for AI agents",
-      "summary": "Google DeepMind published \"Bringing real-time security oversight to AI agents,\" an early assessment of its built-in security oversight agent. The feed carried only a one-line description, so details on how the oversight agent works and how it performed aren't available yet.",
-      "importanceScore": 0.5,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-22T14:15:59.335Z",
-      "lastMeaningfulUpdateAt": "2026-12-22T14:15:59.335Z",
-      "sources": [
-        {
-          "providerName": "Google DeepMind",
-          "title": "Bringing real-time security oversight to AI agents",
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-          "publishedAt": "2026-12-22T14:02:46.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
-    },
-    {
       "id": "9b9e62ca-c3d6-4435-9839-046d39d553fc",
       "title": "Claude's desktop app uploads files, shares a folder, and emails the link in a multi-app walkthrough",
       "summary": "In a Your AI Workflow walkthrough covered by Geeky Gadgets, Claude's desktop app uploaded 45 files, shared their folder, and emailed the recipient a link. Users can also ask from their phone to have downloads renamed and sorted into folders, as long as the desktop app stays open and online.",
@@ -1330,8 +1309,29 @@
       "tags": [
         "safety"
       ]
+    },
+    {
+      "id": "87e2c0ed-3421-4614-87d5-b9e542093aeb",
+      "title": "Anthropic's new Claude Sheets builds spreadsheets and shows its edits cell by cell",
+      "summary": "Anthropic's new Claude Sheets, in beta, lets users build spreadsheets and watch Claude's edits land cell by cell. It can import CSV data, though imports remain working copies, and it writes formulas that link entries to a summary tab. Reviewers recommend checking imported rows and totals against the original file.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-23T08:29:56.589Z",
+      "lastMeaningfulUpdateAt": "2026-12-23T08:29:56.589Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "New Anthropic Claude Sheets Reveals Cell Edits as They Happen",
+          "url": "https://www.geeky-gadgets.com/anthropic-claude-sheets-beta-features/",
+          "publishedAt": "2026-12-23T08:15:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
+      ]
     }
   ],
-  "totalCount": 71,
+  "totalCount": 69,
   "hasMore": true
 }
