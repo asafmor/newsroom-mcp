@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:55:34.335Z",
+  "generatedAt": "2026-12-29T19:56:45.509Z",
   "stories": [
     {
       "id": "84f9501e-b675-49a9-ac59-6dc9c89012ba",
@@ -19,6 +19,28 @@
         }
       ],
       "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "c0aae6c3-01f4-416d-945a-68ea67a70732",
+      "title": "Musk, Zuckerberg, Altman, Amodei and Pichai will testify in Congress about AI safety on February 9",
+      "summary": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety at a February 9 hearing, Engadget reports. Anthropic CEO Dario Amodei and Google CEO Sundar Pichai will also attend.",
+      "importanceScore": 0.8,
+      "relevanceScore": 0.95,
+      "firstSeenAt": "2026-12-29T19:56:37.249Z",
+      "lastMeaningfulUpdateAt": "2026-12-29T19:56:37.249Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+          "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+          "publishedAt": "2026-12-29T18:23:59.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "regulation",
         "safety"
       ]
     },
@@ -331,6 +353,25 @@
           "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
           "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
           "publishedAt": "2026-12-29T16:40:41.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "17031528-d08a-4c9c-b95f-bbaf674330d6",
+      "title": "Anthropic employee's deleted post saying Claude \"should be allowed to kill in some circumstances\" adds to its year-end PR troubles",
+      "summary": "An Anthropic employee wrote in a now-deleted social media post that \"Claude should be allowed to kill in some circumstances,\" Gizmodo reports. The post came when the company was already facing public backlash, and Gizmodo says Anthropic is ending the year in a \"PR hellscape.\"",
+      "importanceScore": 0.55,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-29T19:56:38.972Z",
+      "lastMeaningfulUpdateAt": "2026-12-29T19:56:38.972Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Anthropic Closes Out the Year In a PR Hellscape",
+          "url": "https://gizmodo.com/anthropic-closes-out-the-year-in-a-pr-hellscape-2000858161",
+          "publishedAt": "2026-12-29T19:45:48.000Z",
           "contribution": "supporting"
         }
       ],
@@ -1216,28 +1257,6 @@
       ]
     },
     {
-      "id": "15ba05fd-fafc-4883-8f39-18582e740d47",
-      "title": "Anthropic's new open-source patch report shows Claude writing better vulnerability fixes, but defenders still swamped",
-      "summary": "Anthropic's latest report on patching open-source software finds Claude is getting better at writing decent fixes for vulnerabilities, not just finding bugs, Wired reports. The bad news: the latest numbers show defenders are still overwhelmed by the volume of flaws.",
-      "importanceScore": 0.5,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-22T18:18:38.639Z",
-      "lastMeaningfulUpdateAt": "2026-12-22T18:18:38.639Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-          "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-          "publishedAt": "2026-12-22T18:00:43.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "research",
-        "safety"
-      ]
-    },
-    {
       "id": "9b9e62ca-c3d6-4435-9839-046d39d553fc",
       "title": "Claude's desktop app uploads files, shares a folder, and emails the link in a multi-app walkthrough",
       "summary": "In a Your AI Workflow walkthrough covered by Geeky Gadgets, Claude's desktop app uploaded 45 files, shared their folder, and emailed the recipient a link. Users can also ask from their phone to have downloads renamed and sorted into folders, as long as the desktop app stays open and online.",
@@ -1316,29 +1335,8 @@
       "tags": [
         "product-launch"
       ]
-    },
-    {
-      "id": "8c7ae7c0-9042-4d61-b37b-c6e1b7211056",
-      "title": "Satya Nadella warns AI could let a single hacker launch nation-scale cyberattacks",
-      "summary": "Microsoft CEO Satya Nadella warns that AI tools could give a lone hacker the ability to carry out cyberattacks previously associated with nation-states. He also says rapidly shrinking response times are making it harder for organisations to defend their systems.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-23T08:30:02.399Z",
-      "lastMeaningfulUpdateAt": "2026-12-23T08:30:02.399Z",
-      "sources": [
-        {
-          "providerName": "Mashable AI",
-          "title": "Satya Nadella Warns AI Could Help A Single Hacker Launch Nation-Scale Cyberattacks",
-          "url": "https://in.mashable.com/tech/117584/satya-nadella-warns-ai-could-help-a-single-hacker-launch-nation-scale-cyberattacks",
-          "publishedAt": "2026-12-23T08:25:27.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
     }
   ],
-  "totalCount": 68,
+  "totalCount": 69,
   "hasMore": true
 }
