@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:48:23.273Z",
+  "generatedAt": "2026-12-29T09:49:50.616Z",
   "stories": [
     {
       "id": "26fb54da-56cd-4296-8e4c-3f3a9784bb18",
@@ -838,6 +838,25 @@
       "tags": []
     },
     {
+      "id": "c37c3c90-2c19-4a29-9c5e-92b2c6938c85",
+      "title": "Maker turns a cheap BC250 board into an always-on local AI smart home assistant",
+      "summary": "Maker Wyatt H used a low-cost BC250 computer board to run a local AI assistant that answers spoken questions and controls smart home devices, handling a lights-off request in about two seconds, Geeky Gadgets reports. It can be managed remotely, with no monitor attached.",
+      "importanceScore": 0.15,
+      "relevanceScore": 0.55,
+      "firstSeenAt": "2026-12-29T09:49:42.434Z",
+      "lastMeaningfulUpdateAt": "2026-12-29T09:49:42.434Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Cheap BC250 Boards Give You an Always-on Smart Home Brain",
+          "url": "https://www.geeky-gadgets.com/bc250-local-ai-pc-build/",
+          "publishedAt": "2026-12-29T09:43:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "224f7dab-3ecb-4568-83eb-1ee4d9be48ce",
       "title": "Cloudflare says incident response calls are up 3,000% in December as attackers deploy AI agents",
       "summary": "Cloudflare says its incident response calls have jumped 3,000% since December 1 as attackers use agentic AI frameworks. The attacks target non-production sites, APIs, and stolen tokens, and Cloudflare's post walks through how they unfold and how to block them.",
@@ -1302,27 +1321,6 @@
       ],
       "tags": [
         "safety"
-      ]
-    },
-    {
-      "id": "9ef4f519-e9bd-4dfa-a93f-78f5897457cc",
-      "title": "Cloudflare introduces Autonomous WAF to catch AI agents' slow-probing attacks",
-      "summary": "Cloudflare introduced Autonomous WAF, which watches how a zone's traffic behaves over minutes to spot attack campaigns from AI agents whose requests look harmless one at a time, then recommends a rule to stop them. It's in closed beta and will be an optional feature of Cloudflare WAF.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-23T00:23:41.380Z",
-      "lastMeaningfulUpdateAt": "2026-12-23T00:23:41.380Z",
-      "sources": [
-        {
-          "providerName": "Cloudflare Blog",
-          "title": "Introducing Autonomous WAF: The attack is in the pattern",
-          "url": "https://blog.cloudflare.com/autonomous-waf/",
-          "publishedAt": "2026-12-22T20:50:57.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
       ]
     }
   ],
