@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-30T18:09:18.942Z",
+  "generatedAt": "2026-12-30T20:10:42.452Z",
   "stories": [
+    {
+      "id": "cefd7822-6e05-4d40-a9f0-cbbdca542805",
+      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+      "summary": "SpaceX reportedly used Anthropic's AI models to train Grok, Engadget reports. Anthropic has yet to comment publicly on the allegations.",
+      "importanceScore": 0.68,
+      "relevanceScore": 0.95,
+      "firstSeenAt": "2026-12-30T20:10:33.697Z",
+      "lastMeaningfulUpdateAt": "2026-12-30T20:10:33.697Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+          "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+          "publishedAt": "2026-12-30T18:56:55.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
     {
       "id": "84f9501e-b675-49a9-ac59-6dc9c89012ba",
       "title": "Google says a hacker stole code from two of its most powerful AI models, Gemini 4 Hydrogen and Carbon",
@@ -378,6 +397,27 @@
         }
       ],
       "tags": []
+    },
+    {
+      "id": "5435b141-52b8-4e4e-8836-a6d5b04d64c0",
+      "title": "Microsoft's AI chief shares bleak 2027 predictions: \"It's humanity vs. AI\"",
+      "summary": "Microsoft's AI chief has outlined a set of 2027 predictions that Gizmodo calls \"pretty bleak,\" writing that \"it's humanity vs. AI.\" Gizmodo notes that Microsoft is itself racing to build superintelligent AI.",
+      "importanceScore": 0.45,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2026-12-30T20:10:35.444Z",
+      "lastMeaningfulUpdateAt": "2026-12-30T20:10:35.444Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Microsoft’s AI Chief Just Outlined His 2027 Predictions. They’re Pretty Bleak",
+          "url": "https://gizmodo.com/microsofts-ai-chief-just-outlined-his-2027-predictions-theyre-pretty-bleak-2000858875",
+          "publishedAt": "2026-12-30T18:15:42.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "opinion"
+      ]
     },
     {
       "id": "c2e63552-b4e6-4b3a-801f-ce707c13359c",
@@ -1109,27 +1149,6 @@
       ]
     },
     {
-      "id": "cac64ab5-85aa-4d5b-b819-6c41f994402c",
-      "title": "Canadian banks run out of cash after the government warns AI could hobble the financial system",
-      "summary": "Banks in Canada ran out of cash after the government warned that AI could hobble the financial system, Gizmodo reports. The outlet notes that in such a scenario small bills like $5 and $10 notes would be more useful than a stack of $100s.",
-      "importanceScore": 0.6,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-23T18:38:15.347Z",
-      "lastMeaningfulUpdateAt": "2026-12-23T18:38:15.347Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Banks in Canada Run Out of Cash After Government Warns AI Could Hobble Financial System",
-          "url": "https://gizmodo.com/banks-in-canada-run-out-of-cash-after-government-warns-ai-could-hobble-financial-system-2000856257",
-          "publishedAt": "2026-12-23T18:15:15.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "safety"
-      ]
-    },
-    {
       "id": "f516d6e5-dfc8-4d5a-879d-f029ad34d8e2",
       "title": "Wired: \"vibe printing\" took off in 2026 as people paired AI chatbots with 3D printers at home",
       "summary": "A new movement spent 2026 using AI chatbots and 3D printers to make toys, props, and housewares at home, Wired reports. The piece pitches \"vibe printing\" as the future of manufacturing and an alternative to goods made in China.",
@@ -1294,34 +1313,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "a4e12d3d-88ef-45ef-a95a-8bec6b03ecca",
-      "title": "MIT Technology Review investigates migrant deaths in heavily surveilled stretches of the US-Mexico border",
-      "summary": "An MIT Technology Review investigation, filed under its AI coverage, asks why people are dying where some of the country's most advanced surveillance technology watches the US-Mexico border.\n\n- Federal surveillance video could show how migrants died and who was responsible, but local death investigators don't get to see it\n- The reporting opens with Edson Ramírez, who crossed on foot in September 2022 and was found dead by Border Patrol agents\n- The publication is releasing the data behind the investigation so others can analyze and build on it",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.5,
-      "firstSeenAt": "2026-12-23T18:38:10.789Z",
-      "lastMeaningfulUpdateAt": "2026-12-23T18:38:10.789Z",
-      "sources": [
-        {
-          "providerName": "MIT AI",
-          "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-          "publishedAt": "2026-12-23T17:00:00.000Z",
-          "contribution": "supporting"
-        },
-        {
-          "providerName": "MIT AI",
-          "title": "See the data behind our investigation of deaths at the border",
-          "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-          "publishedAt": "2026-12-23T17:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 63,
+  "totalCount": 60,
   "hasMore": true
 }
