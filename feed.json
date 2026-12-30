@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:05:55.344Z",
+  "generatedAt": "2026-12-30T14:07:38.633Z",
   "stories": [
     {
       "id": "84f9501e-b675-49a9-ac59-6dc9c89012ba",
@@ -432,6 +432,48 @@
       "tags": []
     },
     {
+      "id": "681bcec5-cd1d-42ba-b7b0-b75679472435",
+      "title": "Nvidia's Dory 2.0 text model lets you set reasoning depth for each request",
+      "summary": "Nvidia's new Dory 2.0 text model lets you choose between one and four reasoning passes per request, so you can spend more computation only where you want it. That avoids running a separate model instance for each depth setting.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.85,
+      "firstSeenAt": "2026-12-30T14:07:30.584Z",
+      "lastMeaningfulUpdateAt": "2026-12-30T14:07:30.584Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "NVIDIA Dory 2.0 Lets You Pick Reasoning Depth for Every Prompt",
+          "url": "https://www.geeky-gadgets.com/nvidia-dory-2-0-loop-control/",
+          "publishedAt": "2026-12-30T13:15:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "model-release"
+      ]
+    },
+    {
+      "id": "69c682bc-ca15-4438-bcb7-72ee8339649d",
+      "title": "Microsoft 365 Copilot Cowork will be able to use websites you're signed into, on by default in January",
+      "summary": "Microsoft's Copilot Cowork can now take on website tasks through Edge, using accounts you're already signed into. The browser access is set to turn on by default in January, per T-Minus365. Credentials and session details stay on your device rather than going to Cowork's servers.",
+      "importanceScore": 0.4,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-30T14:07:28.386Z",
+      "lastMeaningfulUpdateAt": "2026-12-30T14:07:28.386Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Microsoft 365 Copilot Cowork Gets Automated Edge Browser Access",
+          "url": "https://www.geeky-gadgets.com/microsoft-365-copilot-cowork-browser-access/",
+          "publishedAt": "2026-12-30T13:47:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
+      ]
+    },
+    {
       "id": "8a8b2f1c-a737-4331-8ef9-c225562ad859",
       "title": "Satya Nadella questions whether more powerful AI is actually benefiting society",
       "summary": "Microsoft CEO Satya Nadella has questioned whether increasingly advanced AI systems are delivering meaningful benefits to society, Mashable reports. He called for stronger human oversight, better safeguards and more focus on turning AI breakthroughs into real-world improvements.",
@@ -471,6 +513,27 @@
       ],
       "tags": [
         "infrastructure"
+      ]
+    },
+    {
+      "id": "d0844fe9-0e58-4b52-8ca1-917a3351ea13",
+      "title": "OpenCode maker Anomaly releases Blood, a programming language designed for AI coding agents",
+      "summary": "Anomaly's new programming language, Blood, gives coding agents a matching language guide and skips tests that an edit can't affect. Its developers say a one-line compiler change took about 0.2 seconds to check.",
+      "importanceScore": 0.35,
+      "relevanceScore": 0.8,
+      "firstSeenAt": "2026-12-30T14:07:32.151Z",
+      "lastMeaningfulUpdateAt": "2026-12-30T14:07:32.151Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Anomaly Blood Release Lets You Skip Tests After Small AI Edits",
+          "url": "https://www.geeky-gadgets.com/opencode-blood-ai-coding-agents/",
+          "publishedAt": "2026-12-30T12:45:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
       ]
     },
     {
@@ -1260,69 +1323,8 @@
         "safety",
         "opinion"
       ]
-    },
-    {
-      "id": "f18825ca-6053-4ae5-9be4-b52de03de851",
-      "title": "OpenAI previews AI tools that let artists create and refine fully editable animations",
-      "summary": "OpenAI published \"Animating worlds,\" which it describes as a deeper preview of how artists can use AI to create and refine fully editable animations. The post is filed under OpenAI's research coverage; the feed carried only that one-line description, so details on the tooling and availability aren't available yet.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-23T18:38:07.661Z",
-      "lastMeaningfulUpdateAt": "2026-12-23T18:38:07.661Z",
-      "sources": [
-        {
-          "providerName": "OpenAI News",
-          "title": "Animating worlds",
-          "url": "https://openai.com/index/animating-worlds",
-          "publishedAt": "2026-12-23T00:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "research"
-      ]
-    },
-    {
-      "id": "9b9e62ca-c3d6-4435-9839-046d39d553fc",
-      "title": "Claude's desktop app uploads files, shares a folder, and emails the link in a multi-app walkthrough",
-      "summary": "In a Your AI Workflow walkthrough covered by Geeky Gadgets, Claude's desktop app uploaded 45 files, shared their folder, and emailed the recipient a link. Users can also ask from their phone to have downloads renamed and sorted into folders, as long as the desktop app stays open and online.",
-      "importanceScore": 0.25,
-      "relevanceScore": 0.6,
-      "firstSeenAt": "2026-12-25T13:00:30.591Z",
-      "lastMeaningfulUpdateAt": "2026-12-25T13:00:30.591Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Claude Desktop App Lets You Hand Off Work Across Open Tabs",
-          "url": "https://www.geeky-gadgets.com/anthropic-claude-desktop-workflow-automation/",
-          "publishedAt": "2026-12-25T11:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "07309d86-5033-46c2-a727-ede512a5c12e",
-      "title": "Gizmodo: 2026 was the year AI \"stopped making sense\"",
-      "summary": "In a year-end piece, Gizmodo's Webb Wright argues that AI has always been a black box, but never more so than it is today.",
-      "importanceScore": 0.3,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-24T14:48:28.340Z",
-      "lastMeaningfulUpdateAt": "2026-12-24T14:48:28.340Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "2026 Was the Year AI Stopped Making Sense",
-          "url": "https://gizmodo.com/2026-was-the-year-ai-stopped-making-sense-2000853651",
-          "publishedAt": "2026-12-24T13:00:46.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "opinion"
-      ]
     }
   ],
-  "totalCount": 62,
+  "totalCount": 64,
   "hasMore": true
 }
