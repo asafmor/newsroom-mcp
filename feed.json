@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:02:40.095Z",
+  "generatedAt": "2026-12-30T08:03:40.089Z",
   "stories": [
     {
       "id": "84f9501e-b675-49a9-ac59-6dc9c89012ba",
@@ -672,6 +672,27 @@
       "tags": []
     },
     {
+      "id": "5e53fc47-55c3-434a-aa45-d0577e90339f",
+      "title": "Things 3 adds Model Context Protocol support, letting AI assistants create projects and to-dos",
+      "summary": "The Things 3 task manager now works with AI assistants through the Model Context Protocol, so users can turn spoken notes into projects and checkable tasks. On a Mac, a connected assistant can also read existing lists, Geeky Gadgets reports.",
+      "importanceScore": 0.22,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2026-12-30T08:03:33.494Z",
+      "lastMeaningfulUpdateAt": "2026-12-30T08:03:33.494Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Things 3 Adds Model Context Protocol for AI Task Management",
+          "url": "https://www.geeky-gadgets.com/things-3-mcp-ai-integration/",
+          "publishedAt": "2026-12-30T07:17:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": [
+        "product-launch"
+      ]
+    },
+    {
       "id": "3afd9e2e-9069-457c-b3bc-b154daca581f",
       "title": "AI leaders make Wired's list of the most dangerous people on the internet in 2026",
       "summary": "Wired's annual list of the people who made life online \"scarier and more out of control\" this year runs from AI leaders to Iranian hackers.",
@@ -1302,27 +1323,8 @@
       "tags": [
         "product-launch"
       ]
-    },
-    {
-      "id": "5050b353-1dad-4471-9a74-d82fc014e25d",
-      "title": "Survey: more than half of 18- to 24-year-old Americans refuse to engage with AI-generated content",
-      "summary": "The backlash against AI \"slop\" is growing among young Americans, Gizmodo reports. In a survey, more than half of 18- to 24-year-olds said they refuse to engage with AI-generated content.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.8,
-      "firstSeenAt": "2026-12-23T18:38:17.457Z",
-      "lastMeaningfulUpdateAt": "2026-12-23T18:38:17.457Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "The Backlash Against AI Slop Is Growing Among Young Americans",
-          "url": "https://gizmodo.com/young-people-oppose-ai-content-survey-2000856106",
-          "publishedAt": "2026-12-23T17:15:28.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 62,
+  "totalCount": 63,
   "hasMore": true
 }
