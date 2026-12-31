@@ -1,6 +1,119 @@
 {
-  "generatedAt": "2026-12-31T02:13:22.066Z",
+  "generatedAt": "2026-12-31T04:14:29.935Z",
   "stories": [
+    {
+      "id": "3dc49035-8d7b-49ca-8c7e-174143707140",
+      "title": "NSA says AI-driven encryption discoveries affect the widely used P-256 algorithm, among others",
+      "summary": "The NSA has disclosed that this month's AI-fueled encryption discoveries affect P-256, a widely used algorithm, along with others, Gizmodo reports. Officials hadn't named the algorithms in their earlier warning.\n\n- OpenAI and Anthropic said in early December that their models had found weaknesses in some of the cryptography used online\n- Both labs back faster adoption of NIST's post-quantum standards, which they say are unaffected\n- Eight of the world's biggest tech companies and US security agencies have urged the shift, and the NSA advised an immediate move to quantum-safe crypto\n- The NSA has also asked AI labs to stop trying to break cryptography, per Gizmodo\n- Cloudflare CEO Matthew Prince warned the threat reaches passwords and bank accounts\n- Anthropic CEO Dario Amodei said AI didn't break encryption, it was already broken, and that AI will ultimately help build more secure infrastructure",
+      "importanceScore": 0.88,
+      "relevanceScore": 0.92,
+      "firstSeenAt": "2026-12-03T08:54:36.023Z",
+      "lastMeaningfulUpdateAt": "2026-12-31T04:14:19.468Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Tech giants advise shift to new encryption methods over impending AI threat",
+          "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+          "publishedAt": "2026-12-03T08:32:47.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Anthropic News",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Eight of the World’s Biggest Tech Companies Just Issued a Cryptic Warning About Encryption",
+          "url": "https://gizmodo.com/eight-of-the-worlds-biggest-tech-companies-just-issued-a-cryptic-warning-about-encryption-2000848558",
+          "publishedAt": "2026-12-03T13:51:36.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Ars Technica",
+          "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+          "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+          "publishedAt": "2026-12-03T19:28:02.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "NSA Asks AI Labs to Please Stop Trying to Break Cryptography",
+          "url": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817",
+          "publishedAt": "2026-12-04T00:13:33.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "OpenAI News",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "publishedAt": "2026-12-05T09:00:00.000Z",
+          "contribution": "meaningful-update"
+        },
+        {
+          "providerName": "Anthropic News",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "publishedAt": "2026-12-05T00:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
+          "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+          "publishedAt": "2026-12-05T19:44:38.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Mashable AI",
+          "title": "Cloudflare CEO Flags AI Threats To Passwords And Bank Accounts, Google And Others Issue Warning",
+          "url": "https://in.mashable.com/tech/116962/cloudflare-ceo-flags-ai-threats-to-passwords-and-bank-accounts-google-and-others-issue-warning",
+          "publishedAt": "2026-12-07T06:30:02.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "MIT AI",
+          "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+          "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+          "publishedAt": "2026-12-07T18:28:21.000Z",
+          "contribution": "background"
+        },
+        {
+          "providerName": "Hugging Face Blog",
+          "title": "Post-quantum SSH on the Hub",
+          "url": "https://huggingface.co/blog/ssh-post-quantum",
+          "publishedAt": "2026-12-08T00:00:00.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Wired AI",
+          "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+          "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+          "publishedAt": "2026-12-12T13:00:00.000Z",
+          "contribution": "background"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Dario Amodei Says AI Didn’t Break Encryption, It Was Already Broken",
+          "url": "https://gizmodo.com/dario-amodei-says-ai-didnt-break-encryption-it-was-already-broken-2000852413",
+          "publishedAt": "2026-12-14T18:45:21.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Gizmodo AI",
+          "title": "NSA Discloses AI-Fueled Encryption Discoveries Affect Widely Used P-256 Algorithm, Others",
+          "url": "https://gizmodo.com/nsa-discloses-ai-fueled-encryption-discoveries-affect-widely-used-p-256-algorithm-others-2000859164",
+          "publishedAt": "2026-12-31T02:48:24.000Z",
+          "contribution": "meaningful-update"
+        }
+      ],
+      "tags": [
+        "safety",
+        "research"
+      ]
+    },
     {
       "id": "cefd7822-6e05-4d40-a9f0-cbbdca542805",
       "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
@@ -1301,27 +1414,8 @@
       "tags": [
         "opinion"
       ]
-    },
-    {
-      "id": "384dad04-ea76-4fdb-ae7d-ece330cc4eaa",
-      "title": "World Economic Forum report forecasts 89 million extra jobs by 2032, with AI literacy in demand",
-      "summary": "The World Economic Forum's Future of Jobs Report 2027 forecasts an extra 89 million jobs by 2032. Employers' priorities include AI literacy, cybersecurity, and human skills such as collaboration, per Geeky Gadgets.",
-      "importanceScore": 0.4,
-      "relevanceScore": 0.65,
-      "firstSeenAt": "2026-12-24T12:47:31.909Z",
-      "lastMeaningfulUpdateAt": "2026-12-24T12:47:31.909Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "WEF Future of Jobs Report 2027 Forecasts 89 Million New Roles",
-          "url": "https://www.geeky-gadgets.com/wef-future-jobs-report-2027-ai/",
-          "publishedAt": "2026-12-24T11:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 59,
+  "totalCount": 60,
   "hasMore": true
 }
