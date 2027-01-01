@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T16:33:32.519Z",
+  "generatedAt": "2027-01-01T18:34:28.924Z",
   "stories": [
     {
       "id": "3db5bfba-7551-4353-a543-19ea776b7633",
@@ -134,6 +134,25 @@
         "safety",
         "research"
       ]
+    },
+    {
+      "id": "0a96232e-eb0c-413c-b622-7adba7e9cf7a",
+      "title": "Plaud breach exposed users' recordings, transcriptions and AI summaries",
+      "summary": "Recordings, transcriptions and AI-generated summaries belonging to users of Plaud, the AI note-taking device maker, were accessed in a recent cybersecurity incident. The breach was discovered on December 15.",
+      "importanceScore": 0.58,
+      "relevanceScore": 0.75,
+      "firstSeenAt": "2027-01-01T18:34:26.146Z",
+      "lastMeaningfulUpdateAt": "2027-01-01T18:34:26.146Z",
+      "sources": [
+        {
+          "providerName": "Engadget AI",
+          "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "publishedAt": "2027-01-01T16:50:29.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "cefd7822-6e05-4d40-a9f0-cbbdca542805",
@@ -1389,29 +1408,8 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "b37c5f37-a185-43c5-8f12-0087acdcc8bc",
-      "title": "Google's Gemini Gems are becoming Skills, free for everyone to use",
-      "summary": "Google is turning Gemini's Gems into Skills, and they're available to everyone, including people who aren't on a paid Gemini plan, Wired reports in a how-to guide.",
-      "importanceScore": 0.35,
-      "relevanceScore": 0.85,
-      "firstSeenAt": "2026-12-26T11:11:29.140Z",
-      "lastMeaningfulUpdateAt": "2026-12-26T11:11:29.140Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-          "publishedAt": "2026-12-26T10:30:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "product-launch"
-      ]
     }
   ],
-  "totalCount": 57,
+  "totalCount": 58,
   "hasMore": true
 }
