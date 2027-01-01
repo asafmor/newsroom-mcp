@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:32:39.744Z",
+  "generatedAt": "2027-01-01T16:33:32.519Z",
   "stories": [
     {
       "id": "3db5bfba-7551-4353-a543-19ea776b7633",
@@ -672,6 +672,25 @@
       "tags": [
         "infrastructure"
       ]
+    },
+    {
+      "id": "c559e6a2-48e6-4426-a8b6-f89bb1c5cc71",
+      "title": "Inco AI's DFlash 2 claims up to 4.62x faster text generation for language models you run yourself",
+      "summary": "Inco AI's DFlash 2 sped up local text generation by as much as 4.62 times in its maker's own published tests. It works with Ollama and llama.cpp, but it needs extra memory, and the gains depend on your hardware and workload, Geeky Gadgets reports.",
+      "importanceScore": 0.25,
+      "relevanceScore": 0.7,
+      "firstSeenAt": "2027-01-01T16:33:29.962Z",
+      "lastMeaningfulUpdateAt": "2027-01-01T16:33:29.962Z",
+      "sources": [
+        {
+          "providerName": "Geeky Gadgets AI",
+          "title": "Local Inco AI DFlash 2 Lets You Speed Up Language Models on Your GPU",
+          "url": "https://www.geeky-gadgets.com/inco-ai-dflash-2-speedups/",
+          "publishedAt": "2027-01-01T15:00:05.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "72306f17-2fe5-4c3b-989c-b59b06f4d5a7",
@@ -1391,27 +1410,8 @@
       "tags": [
         "product-launch"
       ]
-    },
-    {
-      "id": "f516d6e5-dfc8-4d5a-879d-f029ad34d8e2",
-      "title": "Wired: \"vibe printing\" took off in 2026 as people paired AI chatbots with 3D printers at home",
-      "summary": "A new movement spent 2026 using AI chatbots and 3D printers to make toys, props, and housewares at home, Wired reports. The piece pitches \"vibe printing\" as the future of manufacturing and an alternative to goods made in China.",
-      "importanceScore": 0.25,
-      "relevanceScore": 0.7,
-      "firstSeenAt": "2026-12-27T11:23:31.600Z",
-      "lastMeaningfulUpdateAt": "2026-12-27T11:23:31.600Z",
-      "sources": [
-        {
-          "providerName": "Wired AI",
-          "title": "Vibe Printing Is the Future of Manufacturing",
-          "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-          "publishedAt": "2026-12-27T11:00:00.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     }
   ],
-  "totalCount": 56,
+  "totalCount": 57,
   "hasMore": true
 }
