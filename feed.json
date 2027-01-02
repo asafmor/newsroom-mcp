@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T16:45:34.083Z",
+  "generatedAt": "2027-01-02T18:46:32.823Z",
   "stories": [
     {
       "id": "78f819de-c219-44e6-8f4c-7c568e921c81",
@@ -69,6 +69,25 @@
       "tags": [
         "model-release"
       ]
+    },
+    {
+      "id": "a920204d-aadb-4ff4-84e6-e6f00f9baa15",
+      "title": "Malfunctioning Tesla Cybercabs cause New Year's Eve traffic jams in at least four cities",
+      "summary": "Technical issues caused Tesla's self-driving Cybercab and Robotaxi vehicles to stop in the middle of roads in at least four cities on New Year's Eve, snarling traffic.",
+      "importanceScore": 0.5,
+      "relevanceScore": 0.6,
+      "firstSeenAt": "2027-01-02T18:46:28.116Z",
+      "lastMeaningfulUpdateAt": "2027-01-02T18:46:28.116Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "‘Not great at all:’ Malfunctioning Cybercabs Cause New Year’s Eve Traffic Jams",
+          "url": "https://gizmodo.com/not-great-at-all-malfunctioning-cybercabs-cause-new-years-eve-traffic-jams-2000859482",
+          "publishedAt": "2027-01-02T18:05:19.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
     },
     {
       "id": "3dc49035-8d7b-49ca-8c7e-174143707140",
@@ -1278,28 +1297,6 @@
         }
       ],
       "tags": []
-    },
-    {
-      "id": "22a52a3a-b020-4abd-8633-6028e5cb67d6",
-      "title": "Ant Group open-sources Ling-3.3-flash under the MIT license, with a big benchmark jump over its predecessor",
-      "summary": "Ant Group released Ling-3.3-flash on December 26 as a free download under the MIT license.\n\n- Scores 41 on Artificial Analysis' Intelligence Index, up from 30 for Ling-3.2-flash\n- Keeps the same 560B-parameter scale, with 25B active per token and a 1M-token context\n- Demos show it turning static posters into interactive websites (Geeky Gadgets)",
-      "importanceScore": 0.45,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2026-12-26T17:14:23.310Z",
-      "lastMeaningfulUpdateAt": "2026-12-26T17:14:23.310Z",
-      "sources": [
-        {
-          "providerName": "Geeky Gadgets AI",
-          "title": "Ling-3.3-flash Is Free to Download and Turns Your Posters Into Interactive Websites",
-          "url": "https://www.geeky-gadgets.com/ling-3-3-flash-is-free-to-download-and-turns-your-posters-into-interactive-websites/",
-          "publishedAt": "2026-12-26T16:06:14.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": [
-        "model-release",
-        "open-source"
-      ]
     },
     {
       "id": "857b3362-2ef7-436c-b36b-35d55699594b",
