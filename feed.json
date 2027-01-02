@@ -1,6 +1,32 @@
 {
-  "generatedAt": "2027-01-01T22:36:36.472Z",
+  "generatedAt": "2027-01-02T00:37:34.947Z",
   "stories": [
+    {
+      "id": "e26e9021-67ed-4d13-b95a-93d0b3a408d8",
+      "title": "Anthropic apologizes after some Claude user data was \"unintentionally\" sent to a fraud detection vendor",
+      "summary": "Anthropic says some Claude user data was \"unintentionally\" sent to a fraud detection vendor, and has apologized for its latest privacy mishap.\n\n- The data includes chat titles, page addresses and device locations from various Claude apps, per Engadget\n- Its chief technology officer and head of engineering admitted the company was too slow to communicate about recent incidents, Gizmodo reports\n- The apology comes days after Anthropic pulled a hidden device-check module from Claude Desktop",
+      "importanceScore": 0.7,
+      "relevanceScore": 0.9,
+      "firstSeenAt": "2027-01-01T22:36:31.438Z",
+      "lastMeaningfulUpdateAt": "2027-01-01T22:36:31.438Z",
+      "sources": [
+        {
+          "providerName": "Gizmodo AI",
+          "title": "Anthropic Apologizes for Another Privacy Mishap While Everyone’s Celebrating the New Year",
+          "url": "https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371",
+          "publishedAt": "2027-01-01T21:46:14.000Z",
+          "contribution": "supporting"
+        },
+        {
+          "providerName": "Engadget AI",
+          "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "publishedAt": "2027-01-01T22:36:00.000Z",
+          "contribution": "supporting"
+        }
+      ],
+      "tags": []
+    },
     {
       "id": "3db5bfba-7551-4353-a543-19ea776b7633",
       "title": "SpaceX introduces Grok 5, its new frontier model for coding and knowledge work",
@@ -21,25 +47,6 @@
       "tags": [
         "model-release"
       ]
-    },
-    {
-      "id": "e26e9021-67ed-4d13-b95a-93d0b3a408d8",
-      "title": "Anthropic apologizes for another privacy mishap, admitting it was too slow to communicate about recent incidents",
-      "summary": "Anthropic has apologized for another privacy mishap, Gizmodo reports, with its chief technology officer and head of engineering admitting the company communicated too slowly about recent incidents. The apology comes days after Anthropic pulled a hidden device-check module from Claude Desktop.",
-      "importanceScore": 0.65,
-      "relevanceScore": 0.9,
-      "firstSeenAt": "2027-01-01T22:36:31.438Z",
-      "lastMeaningfulUpdateAt": "2027-01-01T22:36:31.438Z",
-      "sources": [
-        {
-          "providerName": "Gizmodo AI",
-          "title": "Anthropic Apologizes for Another Privacy Mishap While Everyone’s Celebrating the New Year",
-          "url": "https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371",
-          "publishedAt": "2027-01-01T21:46:14.000Z",
-          "contribution": "supporting"
-        }
-      ],
-      "tags": []
     },
     {
       "id": "3dc49035-8d7b-49ca-8c7e-174143707140",
